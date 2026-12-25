@@ -1,0 +1,677 @@
+{
+  "slug": "open-source-property-management-audit-2026",
+  "title": "2026 年开源物业管理软件核查指南",
+  "subtitle": "逐一核对全部 19 个已验证开源房地产、HOA、酒店、租赁与商业地产仓库的许可证、星标、功能边界及三年自建总成本对比。",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "本文仅为公开技术资料与价格信息的整理对比，所有开源仓库名称、SPDX 许可证、GitHub 星标数及商业软件基准价均来自 2026 年已核实快照；自建服务器与运维人工费用属于演示性工程估算，并非厂商报价。本文不构成开源许可法律意见、HOA 法律管理意见、公平住房合规指导、网络安全认证、税务、会计或经纪建议。修改、关联调用或对外重新分发任何开源项目前，请先咨询专业律师。",
+  "sections": [
+    {
+      "heading": "核查范围说明：为什么只看 GitHub 星标数容易选错系统",
+      "paragraphs": [
+        "不少房东、软件创业者与社区董事会在寻找免费物业软件时，常把专用房东应用、酒店前台系统、通用企业资源平台、电子签名工具与个人记账工具混在同一张按星标排序的名单里。这种混杂很容易带来昂贵的试错成本：部署完成才发现，某个高星标项目根本不支持租金账单、押金专户核算或报税导出。",
+        "本次 2026 年核查完整覆盖目录内全部 19 个已验证开源仓库，合计 234,629 个 GitHub 星标，分布在五个业务类别：住宅物业管理（7 个）、HOA 与社区（3 个）、短租与酒店（3 个）、租赁与背景审查配套（3 个），以及商业地产与运维（3 个）。下文所有仓库名称、类别标签、SPDX 许可证与仓库地址均按已核实登记表原样保留，未作任何增删或修改。",
+        "阅读这批项目最有效的方法，是把“专用垂直物业软件”和“高星标通用配套工具”明确分开。七个通用配套工具——odoo（56,670 星）、cal.diy（51,078 星）、actual（31,034 星）、firefly-iii（25,575 星）、docuseal（19,405 星）、documenso（16,183 星）和 snipe-it（15,426 星）——合计占了 215,371 星（91.8%）；而真正专注于物业、社区与酒店业务的垂直仓库只占 19,258 星（8.2%）。若不作区分，很容易高估专用开源物业软件的生态规模。"
+      ],
+      "bullets": [
+        "本次严格核查 19 个已验证仓库，不包含未经核实的派生项目、废弃演示或臆测的许可证。",
+        "配套工具非常适合组合使用（看房预约、合同电子签署、设备钥匙资产管理与记账），但不能替代核心房源与租金总账。",
+        "许可证合规与功能同样重要：19 个仓库里有 7 个采用网络强著佐权 AGPL-3.0，2 个采用 OSL-3.0，改造后对外提供网络服务前需先做法律审查。",
+        "软件授权费为 0 并不代表长期总成本为 0，服务器、备份、加密证书、邮件通道、安全补丁与工程维护都需计入预算。"
+      ]
+    },
+    {
+      "heading": "全部 19 个已核实开源仓库完整清单",
+      "paragraphs": [
+        "下表完整列出了 2026 年已核查目录中的全部 19 个仓库，按类别分组并在组内按星标从高到低排列。技术团队在拉取源码前，可直接用此表核对精确名称、SPDX 许可证及对应地址。",
+        "值得注意的是，这 19 个项目的许可证分布相当均衡：宽松许可占 9 个（6 个 MIT + 3 个 Apache-2.0），强约束或网络著佐权许可占 9 个（7 个 AGPL-3.0 + 2 个 OSL-3.0），弱库约束许可占 1 个（LGPL-3.0 的 odoo）。这意味着将近一半项目在修改并对外提供网络服务时，都涉及严格的源码公开义务。"
+      ],
+      "table": {
+        "headers": [
+          "索引键名",
+          "精确仓库名",
+          "所属类别",
+          "SPDX 许可证",
+          "GitHub 星标",
+          "定位与职责",
+          "已核实 GitHub 地址"
+        ],
+        "rows": [
+          [
+            "actual-budget",
+            "actual",
+            "pms-residential",
+            "MIT",
+            "31,034",
+            "配套工具：本地优先个人财务与预算账本",
+            "https://github.com/actualbudget/actual"
+          ],
+          [
+            "firefly-iii",
+            "firefly-iii",
+            "pms-residential",
+            "AGPL-3.0",
+            "25,575",
+            "配套工具：自建个人财务管理",
+            "https://github.com/firefly-iii/firefly-iii"
+          ],
+          [
+            "microrealestate",
+            "microrealestate",
+            "pms-residential",
+            "MIT",
+            "1,252",
+            "核心 PMS：房东自建租赁合同、租金与收据管理",
+            "https://github.com/microrealestate/microrealestate"
+          ],
+          [
+            "real-estate-mgmt",
+            "real-estate-management",
+            "pms-residential",
+            "Apache-2.0",
+            "308",
+            "核心/门户：连接物业经理与潜在买家",
+            "https://github.com/eevan7a9/real-estate-management"
+          ],
+          [
+            "residencecms",
+            "ResidenceCMS",
+            "pms-residential",
+            "MIT",
+            "184",
+            "核心 PMS：基于 Symfony 7 的物业管理系统",
+            "https://github.com/Coderberg/ResidenceCMS"
+          ],
+          [
+            "online-rental-pm",
+            "online-rental-property-manager",
+            "pms-residential",
+            "MIT",
+            "180",
+            "核心 PMS：房源、单元、申请、合同与租客管理",
+            "https://github.com/bigprof-software/online-rental-property-manager"
+          ],
+          [
+            "navari-utility-billing",
+            "utility-billing",
+            "pms-residential",
+            "AGPL-3.0",
+            "75",
+            "扩展模块：ERPNext 水电账单与物业管理插件",
+            "https://github.com/navariltd/utility-billing"
+          ],
+          [
+            "microcommunity",
+            "MicroCommunity",
+            "hoa-community",
+            "Apache-2.0",
+            "976",
+            "核心 HOA：开源物业管理 SaaS 平台",
+            "https://github.com/java110/MicroCommunity"
+          ],
+          [
+            "open-condo",
+            "condo",
+            "hoa-community",
+            "MIT",
+            "440",
+            "核心 HOA：工单、居民通讯录、房产与缴费",
+            "https://github.com/open-condo-software/condo"
+          ],
+          [
+            "hausverwaltung",
+            "hausverwaltung",
+            "hoa-community",
+            "AGPL-3.0",
+            "32",
+            "核心 HOA/WEG：多租户、分权、德英双语",
+            "https://github.com/fgilde/hausverwaltung"
+          ],
+          [
+            "qloapps",
+            "QloApps",
+            "short-term-rental",
+            "OSL-3.0",
+            "14,700",
+            "核心酒店/短租：酒店管理与在线预订系统",
+            "https://github.com/Qloapps/QloApps"
+          ],
+          [
+            "kamra-pms",
+            "kamra-pms",
+            "short-term-rental",
+            "Apache-2.0",
+            "145",
+            "核心酒店/短租：前台、预订引擎与账单",
+            "https://github.com/Kamra-PMS/kamra-pms"
+          ],
+          [
+            "qloapps-hotel-booking",
+            "qloapps-hotel-booking",
+            "short-term-rental",
+            "OSL-3.0",
+            "60",
+            "核心酒店/短租：预订引擎、渠道库存与收款",
+            "https://github.com/antonkarasbiz/qloapps-hotel-booking"
+          ],
+          [
+            "cal-com",
+            "cal.diy",
+            "leasing-screening",
+            "MIT",
+            "51,078",
+            "配套工具：通用日程预约（适用于看房与检查预约）",
+            "https://github.com/calcom/cal.diy"
+          ],
+          [
+            "docuseal",
+            "docuseal",
+            "leasing-screening",
+            "AGPL-3.0",
+            "19,405",
+            "配套工具：开源电子签名（DocuSign 替代）",
+            "https://github.com/docusealco/docuseal"
+          ],
+          [
+            "documenso",
+            "documenso",
+            "leasing-screening",
+            "AGPL-3.0",
+            "16,183",
+            "配套工具：开源电子签名（DocuSign 替代）",
+            "https://github.com/documenso/documenso"
+          ],
+          [
+            "odoo-oss",
+            "odoo",
+            "commercial-cre",
+            "LGPL-3.0",
+            "56,670",
+            "平台 ERP：模块化商业与财务套件",
+            "https://github.com/odoo/odoo"
+          ],
+          [
+            "snipe-it",
+            "snipe-it",
+            "commercial-cre",
+            "AGPL-3.0",
+            "15,426",
+            "配套工具：IT 资产与许可管理（可借用于钥匙与设备登记）",
+            "https://github.com/grokability/snipe-it"
+          ],
+          [
+            "atlas-cmms",
+            "cmms",
+            "commercial-cre",
+            "AGPL-3.0",
+            "906",
+            "核心运维：自建网页与移动端企业设备维保系统",
+            "https://github.com/Grashjs/cmms"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "五大业务类别统计与成熟度缺口",
+      "paragraphs": [
+        "按类别汇总星标数后，可以清楚看到开源生态哪里成熟、哪里明显留白。租赁与审查类别星标合计最高（86,666 星，3 个项目），但这三个仓库都不具备征信报告、诉讼与清退记录查询或收入核验能力，只解决看房日程预约（cal.diy）与电子签署（docuseal、documenso）。",
+        "商业地产与运维位居第二（73,002 星，3 个项目），由 odoo（56,670 星）、snipe-it（15,426 星）和维保平台 cmms（906 星）构成。但机构级投资人分红瀑布计算、商业租赁公共费用分摊和现金流估值引擎在本次核查的开源项目中并不存在，仍需借助 Agora（每月 750 美元起）或 PropertyMetrics（年付折合每月 107.50 美元）等商业软件。",
+        "短租与酒店是最扎实的专用垂直领域，以 QloApps（14,700 星）领衔，辅以 kamra-pms（145 星）和 qloapps-hotel-booking（60 星）。住宅长租的核心代表是 microrealestate（1,252 星），社区物业则集中在 MicroCommunity（976 星）、condo（440 星）和 hausverwaltung（32 星）。"
+      ],
+      "table": {
+        "headers": [
+          "类别名称",
+          "仓库数量",
+          "星标合计",
+          "许可证构成",
+          "核心垂直与配套比例",
+          "相对商业 SaaS 的主要缺口"
+        ],
+        "rows": [
+          [
+            "pms-residential",
+            "7",
+            "58,608",
+            "4 MIT、2 AGPL-3.0、1 Apache-2.0",
+            "5 个核心或插件 + 2 个财务工具",
+            "原生银行转账清分、税务申报表单与合规信托审计"
+          ],
+          [
+            "hoa-community",
+            "3",
+            "1,448",
+            "1 Apache-2.0、1 MIT、1 AGPL-3.0",
+            "3 个专用社区/HOA 应用",
+            "北美储备金标准报表、纸质挂号催缴与违规信函代发"
+          ],
+          [
+            "short-term-rental",
+            "3",
+            "14,905",
+            "2 OSL-3.0、1 Apache-2.0",
+            "3 个专用酒店/短租系统",
+            "Airbnb/Vrbo 官方认证直连与动态调价算法"
+          ],
+          [
+            "leasing-screening",
+            "3",
+            "86,666",
+            "2 AGPL-3.0、1 MIT",
+            "3 个配套流程工具",
+            "信用局征信报告、犯罪记录与收入核验合规对接"
+          ],
+          [
+            "commercial-cre",
+            "3",
+            "73,002",
+            "1 LGPL-3.0、2 AGPL-3.0",
+            "1 个通用 ERP + 1 个维保 + 1 个资产工具",
+            "投资人分红瀑布、租赁合同条款摘要与商业估值模型"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "开源许可证义务对比矩阵（MIT / Apache-2.0 / GPL-3.0 / AGPL-3.0 / LGPL-3.0 / OSL-3.0）",
+      "paragraphs": [
+        "选定代码库之前，团队必须分清两种完全不同的使用情景：其一是原样内部部署自用；其二是修改源代码后，打包对外销售或托管成在线服务给其他房东、物业公司与业主使用。前一种风险较低，后一种在不同许可证下的合规义务天差地别。",
+        "下表把六种最具代表性的开源许可证放在一起对比。需要如实说明的是，本次 19 个已核实仓库里没有采用 GPL-3.0 的项目（数量为 0）；将其列入表格是因为物业行业外围插件（如建站预订插件）经常采用 GPL-3.0，方便读者横向参考。",
+        "MIT（6 个）与 Apache-2.0（3 个）允许闭源商业化改造，只需保留版权与许可声明，其中 Apache-2.0 还提供明确的专利授权并要求标注重大修改。AGPL-3.0（7 个）与 OSL-3.0（2 个）的约束最强：一旦修改代码并向外部用户提供网络访问服务，即会触发向用户公开相应源代码的义务（部分上游项目可能另售商业授权，须单独核实）。odoo 采用的 LGPL-3.0 允许独立编写的扩展模块保留自有许可，但对核心库文件的修改仍须遵守相应开源要求。"
+      ],
+      "table": {
+        "headers": [
+          "SPDX 许可证",
+          "19 仓库占比",
+          "商业内部使用",
+          "闭源修改并做 SaaS",
+          "网络交互触发源码公开",
+          "专利授权与关键约束",
+          "本次核查代表仓库"
+        ],
+        "rows": [
+          [
+            "MIT",
+            "6",
+            "允许",
+            "允许（宽松）",
+            "不触发",
+            "无明确专利条款；保留版权声明",
+            "actual、cal.diy、microrealestate、condo、ResidenceCMS、online-rental-property-manager"
+          ],
+          [
+            "Apache-2.0",
+            "3",
+            "允许",
+            "允许（宽松）",
+            "不触发",
+            "含明确专利授权；须注明重要修改",
+            "MicroCommunity、real-estate-management、kamra-pms"
+          ],
+          [
+            "GPL-3.0",
+            "0（基准参考）",
+            "允许",
+            "对外分发修改版须公开源码",
+            "通常不因纯网页调用触发",
+            "含专利授权与反硬件锁定条款",
+            "本次 19 个仓库中无（仅供横向参考）"
+          ],
+          [
+            "AGPL-3.0",
+            "7",
+            "允许",
+            "除非公开修改源码或购买商业授权",
+            "触发（远程交互即须提供源码）",
+            "最强网络约束；含明确专利授权",
+            "firefly-iii、docuseal、documenso、snipe-it、cmms、utility-billing、hausverwaltung"
+          ],
+          [
+            "LGPL-3.0",
+            "1",
+            "允许",
+            "独立调用模块可闭源，核心改动须公开",
+            "仅调用未改核心时不触发",
+            "库级别约束；须核查模块边界",
+            "odoo"
+          ],
+          [
+            "OSL-3.0",
+            "2",
+            "允许",
+            "外部部署衍生作品须开放源码",
+            "触发（外部部署即触发公开义务）",
+            "含专利授权、署名与免责条款",
+            "QloApps、qloapps-hotel-booking"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "三年自建运维总成本 vs 2026 已核实商业 SaaS 报价",
+      "paragraphs": [
+        "开源宣传最容易忽略的一点，是把 0 元授权费等同于 0 元持有成本。真实业务上线后，异地加密备份、系统安全补丁、域名证书、通知邮件送达率与人工排障都是刚性支出。下表把三档演示性自建工程预算，与 2026 年已核实的商业 SaaS 报价直接放到 36 个月周期里对比。",
+        "三档自建估算分别为：轻量单机档（运行 microrealestate 或 online-rental-property-manager 等单个项目，演示性托管与备份约 600 美元/年，外加每月 2 小时维护按每小时 75 美元折算为 1,800 美元/年）；多服务组合档（核心物业或维保系统配合 docuseal 与 cal.diy，约 1,800 美元/年云资源与每月 4 小时维护）；高可用企业档（部署 odoo 或 MicroCommunity，含测试环境与每月 10 小时工程支持）。",
+        "对比商业基准后结论一目了然。Rentec Direct Starter 年费 300 美元（三年 900 美元）、RunHOA 固定年费 399 美元（三年 1,197 美元）、Buildium Essential 年费 780 美元（三年 2,340 美元）、Neigbrs by Vinteum 100 户年费 948 美元（三年 2,844 美元）。哪怕算上很轻量的人工维护，自建单机方案三年也要约 7,200 美元——因此小规模团队选择开源的意义在于数据主权与高度定制，而不是单纯省现金。"
+      ],
+      "table": {
+        "headers": [
+          "部署方案",
+          "首年软件授权",
+          "演示性云资源/备份/邮件*",
+          "演示性人工维护预算*",
+          "首年估算合计",
+          "三年估算总额",
+          "核心取舍价值"
+        ],
+        "rows": [
+          [
+            "自建第 1 档（单机单应用）*",
+            "0 美元",
+            "600 美元/年（50/月）",
+            "1,800 美元/年（2h/月×75）",
+            "2,400 美元",
+            "7,200 美元",
+            "数据完全自主、无厂商绑定"
+          ],
+          [
+            "自建第 2 档（多服务组合）*",
+            "0 美元",
+            "1,800 美元/年（150/月）",
+            "3,600 美元/年（4h/月×75）",
+            "5,400 美元",
+            "16,200 美元",
+            "同时替代电子签、预约与维保订阅"
+          ],
+          [
+            "自建第 3 档（高可用 ERP/HOA）*",
+            "0 美元",
+            "4,800 美元/年（400/月）",
+            "9,000 美元/年（10h/月×75）",
+            "13,800 美元",
+            "41,400 美元",
+            "深度定制与多主体权限管理"
+          ],
+          [
+            "Rentec Direct Starter（SaaS）",
+            "300 美元/年",
+            "0 美元额外主机费",
+            "仅基础业务上手时间",
+            "300 美元",
+            "900 美元",
+            "低门槛房东定额起步价"
+          ],
+          [
+            "RunHOA 固定年费（SaaS）",
+            "399 美元/年",
+            "0 美元额外主机费",
+            "仅基础业务上手时间",
+            "399 美元",
+            "1,197 美元",
+            "已核实最低固定年费 HOA 方案"
+          ],
+          [
+            "Buildium Essential（SaaS）",
+            "780 美元/年",
+            "0 美元额外主机费",
+            "仅基础业务上手时间",
+            "780 美元",
+            "2,340 美元",
+            "成熟住宅与社区财务起步方案"
+          ],
+          [
+            "Neigbrs by Vinteum 100 户（SaaS）",
+            "948 美元/年",
+            "0 美元额外主机费",
+            "仅基础业务上手时间",
+            "948 美元",
+            "2,844 美元",
+            "100 户规模下单位成本极佳"
+          ],
+          [
+            "AppFolio Core 300 户公式（SaaS）‡",
+            "5,364 美元/年",
+            "0 美元额外主机费",
+            "厂商负责托管与补丁",
+            "5,364 美元",
+            "16,092 美元",
+            "300×1.49 美元/月线性基准（核查最低额）"
+          ],
+          [
+            "RealNex 5 席位公式（SaaS）‡",
+            "11,940 美元/年",
+            "0 美元额外主机费",
+            "厂商负责托管与补丁",
+            "11,940 美元",
+            "35,820 美元",
+            "5×199 美元/席位/月商业地产基准"
+          ]
+        ]
+      },
+      "bullets": [
+        "* 全部自建云资源、备份、邮件中继与维护工时均为演示性估算；实际预算请将每小时 75 美元替换为您团队真实的薪资或外包运维单价。",
+        "‡ AppFolio Core（300 户）与 RealNex（5 席位）按 2026 年已核实单价线性乘算，不含可能的最低组合要求与增值模块费用。",
+        "现金盈亏平衡点很清晰：自建第 2 档三年约 16,200 美元，刚好与 300 户规模的 AppFolio Core（三年 16,092 美元）基本持平。因此只有在房源规模较大、多品牌并管，或同时替代多种高单价电子签名与商业席位软件时，专人自建才会开始省钱。"
+      ]
+    },
+    {
+      "heading": "四套可组合的开源系统搭配方案",
+      "paragraphs": [
+        "真正把开源方案用成功的团队，很少强求某一个项目包揽全部业务。更稳妥的做法是用一个核心垂直系统处理房源、合同或维保，再配合两到三个成熟的配套工具，最后把受监管或依赖外部合作网络的环节（银行清分、征信查询、OTA 房态直连）交给合规的付费接口。",
+        "下表整理了四类常见经营者的搭配蓝图，涉及的开源工具全部来自本次 19 个已核实仓库。实践里，先用 docuseal、documenso 或 cal.diy 替代按席位收费的电子签与预约软件，往往比强行替换核心财务系统见效更快、风险更低。"
+      ],
+      "table": {
+        "headers": [
+          "经营者类型",
+          "核心仓库选型",
+          "配套开源仓库",
+          "仍需采购的外部服务",
+          "部署前重点提醒"
+        ],
+        "rows": [
+          [
+            "小型房东（5–30 套）",
+            "microrealestate（MIT）或 online-rental-property-manager（MIT）",
+            "actual（MIT）或 firefly-iii（AGPL-3.0）；docuseal（AGPL-3.0）",
+            "银行转账收款通道、租客征信与背景调查",
+            "人工复核报税报表及各地押金计息法规"
+          ],
+          [
+            "自管社区或区域公司（50–250+ 户）",
+            "condo（MIT）、MicroCommunity（Apache-2.0）或 hausverwaltung（AGPL-3.0）",
+            "cal.diy（MIT）管公共设施预约；documenso（AGPL-3.0）",
+            "物业费在线收款通道、法定纸质催缴邮寄服务",
+            "至少指定两名固定技术负责人防止换届断档"
+          ],
+          [
+            "独立酒店/精品短租（10–50 间）",
+            "QloApps（OSL-3.0）、kamra-pms（Apache-2.0）或 qloapps-hotel-booking（OSL-3.0）",
+            "cal.diy（MIT）管巡检与接送预约；cmms（AGPL-3.0）",
+            "收单接口、OTA 渠道同步与动态定价工具",
+            "修改并外部署前先评估 OSL-3.0 开源义务"
+          ],
+          [
+            "商业地产与资产运维团队",
+            "odoo（LGPL-3.0）配合 cmms（AGPL-3.0）工单维保",
+            "snipe-it（AGPL-3.0）登记钥匙与设备；utility-billing（AGPL-3.0）",
+            "企业银行直连、投资人分红报表工具（如需）",
+            "将自研扩展与 LGPL-3.0 核心代码严格隔离"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "正式上线与迁移前 12 项核查清单",
+      "paragraphs": [
+        "把真实租客身份信息、业主缴费明细与电子签署合同迁移到自建服务器，安全与合规门槛远高于测试环境演示。下面 12 项核查逐一针对实际运维中最常见的故障点：丢数据、通知邮件进垃圾箱、许可证违约以及账目不平。",
+        "建议先在隔离的测试环境中用脱敏数据把 12 项全部验证通过，再切换正式域名并迁入真实账目。备份必须定期在新机器上做真实恢复演练——未经恢复测试的备份等于没有备份。"
+      ],
+      "table": {
+        "headers": [
+          "序号",
+          "核查环节",
+          "必须完成的动作",
+          "验收方式",
+          "跳过后的主要风险"
+        ],
+        "rows": [
+          [
+            "1",
+            "SPDX 许可证复核",
+            "登记核心仓库及依赖许可，标出 AGPL-3.0 与 OSL-3.0",
+            "书面留存拟改造范围的律师意见",
+            "被迫公开自有代码或违约纠纷"
+          ],
+          [
+            "2",
+            "复式记账核对",
+            "用样例租金表、押金与托管专户试算账目",
+            "试算平衡表与会计模板分毫不差",
+            "审计不通过或报税数字出错"
+          ],
+          [
+            "3",
+            "支付安全范围缩减",
+            "不在自建库保存完整卡号或未加密银行敏感字段",
+            "统一跳转托管支付页完成令牌化扣款",
+            "盗刷风险与支付合规处罚"
+          ],
+          [
+            "4",
+            "异地自动加密备份",
+            "每日定时备份数据库与已上传合同附件到异地存储",
+            "在空白测试服务器上实际恢复验证",
+            "永久丢失合同与财务收据"
+          ],
+          [
+            "5",
+            "网络与加密加固",
+            "强制 HTTPS、收紧防火墙端口、禁用弱口令远程登录",
+            "外部端口扫描与证书评级检查",
+            "遭勒索攻击或租客隐私泄露"
+          ],
+          [
+            "6",
+            "权限分离与双因素认证",
+            "区分业主、租客、财务、维修角色并强制开启 MFA",
+            "逐个角色测试越权访问是否被拒",
+            "账目被误改或敏感信息外泄"
+          ],
+          [
+            "7",
+            "通知邮件送达率",
+            "接入专业发信通道并配齐 SPF、DKIM 与 DMARC 记录",
+            "实测主流邮箱是否正常进收件箱",
+            "账单与逾期通知落入垃圾箱"
+          ],
+          [
+            "8",
+            "电子签证据效力",
+            "确认签署时间戳、IP、同意记录与防篡改校验完整",
+            "复核签署后的 PDF 校验值及当地法律",
+            "电子租赁合同效力受质疑"
+          ],
+          [
+            "9",
+            "补丁与升级节奏",
+            "固定容器版本并按月评估安全更新",
+            "每次升级前写明回退步骤",
+            "公网暴露老旧组件遭漏洞利用"
+          ],
+          [
+            "10",
+            "数据留存与独立导出",
+            "验证不依赖软件界面也能导出 CSV、SQL 与 PDF 归档",
+            "离线打开导出包核对字段完整性",
+            "上游项目停更后数据难以迁出"
+          ],
+          [
+            "11",
+            "人员离任风险防控",
+            "把部署文档与密钥存入多人共享密码库",
+            "由第二位管理员独立完成重启与恢复",
+            "唯一管理员离开后系统失联"
+          ],
+          [
+            "12",
+            "双轨并行切换",
+            "旧表格/旧 SaaS 与新系统并行核对 30 至 60 天",
+            "连续两个收租周期金额零差异",
+            "月初集中扣款日出现大规模错单"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "什么时候不建议自建开源物业软件",
+      "paragraphs": [
+        "负责任的核查必须说清边界。如果你名下不足 50 套住宅、所在 HOA 没有专职技术人员，或者自己招租与谈供应商的每小时回报远高于折腾服务器，那么每月花 25 至 65 美元直接采购成熟的商业 SaaS，综合收益高得多。",
+        "真正明确适合自建开源方案的情况有三类：第一，区域软件开发商基于宽松的 MIT 或 Apache-2.0 项目（如 condo、microrealestate、kamra-pms）打造本地化产品；第二，本身已有常驻工程团队的酒店或商业资产公司，希望深度整合 odoo、cmms 与 QloApps 而免去按户累进订阅费；第三，受限于特定地区的数据本地化要求或缺乏可用商业软件的市场。"
+      ],
+      "bullets": [
+        "全年软件订阅费低于 2,000 美元且团队没有现成运维人员时，优先选用商业 SaaS。",
+        "先从低风险配套环节试点：用 cal.diy 预约看房或用 docuseal 处理内部签署，比直接更换核心总账安全得多。",
+        "把核心收费业务交给星标低于 200 的项目之前，务必先连续观察一个季度的新增提交与安全修复频率。"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "本次 2026 年核查共包含多少个开源仓库？许可证信息都经过核实吗？",
+      "a": "共涵盖 19 个已核实开源仓库，合计 234,629 个 GitHub 星标，全部按登记表原样保留，包括 6 个 MIT、3 个 Apache-2.0、7 个 AGPL-3.0、2 个 OSL-3.0 和 1 个 LGPL-3.0。GPL-3.0 在对照表中仅作横向基准（本批 19 个仓库中为 0 个）。"
+    },
+    {
+      "q": "actual、firefly-iii、cal.diy、docuseal、documenso 和 snipe-it 不是专业物业系统，为什么也要纳入？",
+      "a": "因为真实运营团队常把它们作为配套模块与物业数据库组合使用，分别承担记账预算、看房预约、合同电子签以及钥匙设备登记。把它们和核心垂直物业软件区分清楚，可以避免读者误选了一个财务或签名软件却期待内置收租总账。"
+    },
+    {
+      "q": "MIT、Apache-2.0 与 AGPL-3.0、OSL-3.0 对物业软件最大的实际区别是什么？",
+      "a": "MIT 与 Apache-2.0 较为宽松，允许修改代码后闭源商用托管，只需保留必要声明（Apache-2.0 另含专利授权）。AGPL-3.0 与 OSL-3.0 约束严格，一旦修改代码并向外部用户提供网络访问服务，就会触发开放相应源码的义务。商业化改造这两类项目前请务必咨询专业律师。"
+    },
+    {
+      "q": "小型长租房东最适合重点评估哪几个开源仓库？",
+      "a": "microrealestate（MIT，1,252 星）是本批名单里星标最高的专用房东管理软件，涵盖租赁、收租与收据。另外还有 online-rental-property-manager（MIT，180 星）和 ResidenceCMS（MIT，184 星）。但需注意，它们都不自带开户即用的银行自动清分、征信报告和税务表申报，需要自行对接外部服务。"
+    },
+    {
+      "q": "把自建运维成本全算上，开源方案要到什么规模才会比商业 SaaS 省钱？",
+      "a": "按演示性估算（云主机、备份、邮件及每小时 75 美元维护工时），轻量单机方案三年约 7,200 美元，多服务组合档三年约 16,200 美元。这明显高于 Rentec Direct（三年 900 美元）或 RunHOA（三年 1,197 美元），通常要到商业订阅超过每月 450 美元左右（例如 300 户规模的 AppFolio Core 约 5,364 美元/年，或多席位商业地产套件）才会接近盈亏平衡。"
+    },
+    {
+      "q": "使用 LGPL-3.0 的 odoo 时，可以开发闭源的商业房产扩展模块吗？",
+      "a": "LGPL-3.0 通常允许把独立编写的专有模块与未修改的 LGPL-3.0 核心配合使用，但如果直接改动核心文件，改动部分仍须遵守相应开源条款。由于模块交互边界存在法律细节，对外出售扩展前建议请软件许可律师复核架构。"
+    },
+    {
+      "q": "QloApps 或 kamra-pms 自带 Airbnb 与 Booking.com 官方实时双向同步吗？",
+      "a": "开源软件本身不会自动替代主流平台认证的合作接口。QloApps 与 qloapps-hotel-booking（均为 OSL-3.0）提供了预订引擎、库存与渠道扩展能力，但要接入实时双向房态与订单同步，一般仍需采购付费连接模块、申请平台认证或配合第三方渠道管理器。"
+    },
+    {
+      "q": "物业公司想安全地试水开源软件，最稳妥的第一步是什么？",
+      "a": "不要第一天就替换核心租金与押金总账。先从风险较低的配套环节开始，例如自建 cal.diy（MIT）管看房预约、docuseal 或 documenso（AGPL-3.0）管内部电子签，或用 cmms（AGPL-3.0）管维修工单，既能快速省下按席位费用，又能顺带验证团队的备份、安全加固与升级能力。"
+    }
+  ],
+  "sources": [
+    { "label": "Qloapps/QloApps（OSL-3.0，14,700 星）", "url": "https://github.com/Qloapps/QloApps" },
+    { "label": "java110/MicroCommunity（Apache-2.0，976 星）", "url": "https://github.com/java110/MicroCommunity" },
+    { "label": "open-condo-software/condo（MIT，440 星）", "url": "https://github.com/open-condo-software/condo" },
+    { "label": "eevan7a9/real-estate-management（Apache-2.0，308 星）", "url": "https://github.com/eevan7a9/real-estate-management" },
+    { "label": "Coderberg/ResidenceCMS（MIT，184 星）", "url": "https://github.com/Coderberg/ResidenceCMS" },
+    { "label": "bigprof-software/online-rental-property-manager（MIT，180 星）", "url": "https://github.com/bigprof-software/online-rental-property-manager" },
+    { "label": "Kamra-PMS/kamra-pms（Apache-2.0，145 星）", "url": "https://github.com/Kamra-PMS/kamra-pms" },
+    { "label": "navariltd/utility-billing（AGPL-3.0，75 星）", "url": "https://github.com/navariltd/utility-billing" },
+    { "label": "antonkarasbiz/qloapps-hotel-booking（OSL-3.0，60 星）", "url": "https://github.com/antonkarasbiz/qloapps-hotel-booking" },
+    { "label": "fgilde/hausverwaltung（AGPL-3.0，32 星）", "url": "https://github.com/fgilde/hausverwaltung" },
+    { "label": "microrealestate/microrealestate（MIT，1,252 星）", "url": "https://github.com/microrealestate/microrealestate" },
+    { "label": "firefly-iii/firefly-iii（AGPL-3.0，25,575 星）", "url": "https://github.com/firefly-iii/firefly-iii" },
+    { "label": "actualbudget/actual（MIT，31,034 星）", "url": "https://github.com/actualbudget/actual" },
+    { "label": "docusealco/docuseal（AGPL-3.0，19,405 星）", "url": "https://github.com/docusealco/docuseal" },
+    { "label": "documenso/documenso（AGPL-3.0，16,183 星）", "url": "https://github.com/documenso/documenso" },
+    { "label": "Grashjs/cmms（AGPL-3.0，906 星）", "url": "https://github.com/Grashjs/cmms" },
+    { "label": "odoo/odoo（LGPL-3.0，56,670 星）", "url": "https://github.com/odoo/odoo" },
+    { "label": "grokability/snipe-it（AGPL-3.0，15,426 星）", "url": "https://github.com/grokability/snipe-it" },
+    { "label": "calcom/cal.diy（MIT，51,078 星）", "url": "https://github.com/calcom/cal.diy" },
+    { "label": "Rentec Direct 官网价格（总成本参考）", "url": "https://www.rentecdirect.com/pricing" },
+    { "label": "RunHOA 官网价格（总成本参考）", "url": "https://www.runhoa.com/pricing/" },
+    { "label": "Buildium 官网价格（总成本参考）", "url": "https://www.buildium.com/pricing/" },
+    { "label": "Neigbrs by Vinteum 官网价格（总成本参考）", "url": "https://www.vinteum.io/pricing/" },
+    { "label": "AppFolio 官网价格（总成本参考）", "url": "https://www.appfolio.com/pricing" },
+    { "label": "RealNex 官网价格（总成本参考）", "url": "https://www.realnex.com/pricing" }
+  ]
+}

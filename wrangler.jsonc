@@ -1,0 +1,46 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "rent-stilt-dir",
+  "main": "src/worker/index.ts",
+  "compatibility_date": "2025-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": { "enabled": true },
+  "assets": { "directory": "dist/client", "binding": "ASSETS" },
+  "env": {
+    "dev": {
+      "name": "rent-stilt-dir-dev",
+      "routes": [{ "pattern": "rentstilt-dev.windseed.app/*", "zone_name": "windseed.app" }],
+      "vars": {
+        "SITE_STAGE": "dev",
+        "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
+        "INDEXNOW_KEY": "e2bfa1ff2aa6278c8ff9b6f01c51c723"
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "rent-stilt-dir-db-dev",
+          "database_id": "5dfc4aa7-898f-4b35-a3b1-03b981c3475b"
+        }
+      ],
+      "services": [{ "binding": "WINDSEED_AUTH", "service": "windseed-app-dev" }]
+    },
+    "prod": {
+      "name": "rent-stilt-dir",
+      "routes": [{ "pattern": "rentstilt.windseed.app/*", "zone_name": "windseed.app" }],
+      "triggers": { "crons": ["41 8 * * *"] },
+      "vars": {
+        "SITE_STAGE": "prod",
+        "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
+        "INDEXNOW_KEY": "e2bfa1ff2aa6278c8ff9b6f01c51c723"
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "rent-stilt-dir-db",
+          "database_id": "a749041e-7383-4fba-abf1-2c5b8ca36f00"
+        }
+      ],
+      "services": [{ "binding": "WINDSEED_AUTH", "service": "windseed-app" }]
+    }
+  }
+}

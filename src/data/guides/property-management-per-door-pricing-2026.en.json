@@ -1,0 +1,356 @@
+{
+  "slug": "property-management-per-door-pricing-2026",
+  "title": "Property Management Software Per-Door Pricing Analysis (2026): Break-Even Tables, Minimum Fees & Full-Stack Costs",
+  "subtitle": "Verified 2026 USD rate cards across flat-tier, per-door, and hybrid residential platforms—plus break-even math from 5 to 500 doors, minimum-bill traps, and three worked portfolio budgets.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational software pricing comparison only. All rates reflect verified 2026 published starting USD schedules and may change without notice; confirm live quotes, unit caps, contract terms, onboarding fees, and payment-processing charges directly with each vendor before purchasing. This guide does not constitute landlord-tenant legal advice, fair-housing compliance counsel, tax advice, accounting advice, trust-account certification, or real-estate brokerage advice. Consult qualified licensed professionals in your jurisdiction for lease enforcement, applicant screening compliance, statutory escrow rules, and tax filings.",
+  "sections": [
+    {
+      "heading": "Executive Summary: Why Headline Per-Door Rates Mislead Buyers",
+      "paragraphs": [
+        "Most residential landlords and fee-based property managers start comparing software by reading a single headline price such as \"$1/unit/mo\" or \"$1.49/unit/mo.\" That single figure rarely equals what hits your card or bank account every month. Vendors pair low per-unit rates with monthly minimum bills, unit-count floors, base platform charges, annual billing discounts, and separate fees for leasing automation, tenant screening, or maintenance coordination.",
+        "Across our 2026 audit of 26 verified commercial residential, leasing, and maintenance rate cards, software pricing falls into four distinct billing models: pure flat-tier plans, pure linear per-door rates, hybrid base-plus-door formulas, and per-door schedules wrapped in minimum monthly bills or minimum unit counts. Choosing the wrong model routinely overcharges small portfolios by 2x to 50x per door while creating unexpected renewal jumps for growing teams.",
+        "This guide compares published 2026 starting prices on a strict apples-to-apples basis. Every dollar rate comes directly from verified vendor pricing disclosures, and every derived monthly or annual total shows its underlying formula. Unverified line items such as card-processing percentages, NSF fees, SMS usage, or one-time data-migration quotes are explicitly flagged for direct vendor verification rather than estimated."
+      ],
+      "bullets": [
+        "Under 25 doors, fixed-tier investor platforms ($5/mo to $34/mo) beat every minimum-bill enterprise tool by $66/mo to $245/mo.",
+        "Yardi Breeze ($1.00/unit/mo, $100/mo minimum) does not actually cost $1.00 per door until your portfolio reaches 100 doors.",
+        "Propertyware Basic ($1.00/unit/mo, $250/mo minimum) behaves like a flat $250/mo bill all the way to 250 doors—equivalent to $5.00/door/mo at 50 doors.",
+        "RentPost ($29/mo base + $1.00/unit/mo) ties Yardi Breeze at exactly 71 doors ($100.00/mo) and ties Propertyware Basic at 221 doors ($250.00/mo).",
+        "Specialized leasing and maintenance add-ons (Tenant Turner, Showdigs, Property Meld) can easily double or triple your total software bill above the core PMS subscription."
+      ]
+    },
+    {
+      "heading": "Verified 2026 Residential PMS & Operations Rate Cards",
+      "paragraphs": [
+        "The table below consolidates the verified 2026 starting USD pricing schedules used throughout this analysis. Annual and monthly columns show exact published figures where both billing cycles are verified; where only one starting rate is published, that rate is shown consistently without extrapolating unverified discounts.",
+        "Pay close attention to the Billing Model and Floor / Cap Notes columns. Entry rates for AppFolio ($1.49/unit/mo Core) and RentVine ($1.50/unit/mo) carry eligibility conditions or custom quotes above entry tiers. Similarly, Buildium's $65/mo, $202/mo, and $420/mo starting rates and ManageCasa's $45/mo to $175/mo ladder depend on tier features and unit-count bands that buyers must verify on the vendor's live pricing calculator."
+      ],
+      "table": {
+        "headers": [
+          "Platform",
+          "Category",
+          "Billing Model",
+          "Verified Annual Rate",
+          "Verified Monthly Rate",
+          "Floor, Cap & Verified Notes"
+        ],
+        "rows": [
+          ["AppFolio", "Core PMS", "Per-door", "$1.49/unit/mo (Core)", "$1.49/unit/mo (Core)", "Plus $3.20, Max $5.00/unit/mo; portfolio minimums apply (confirm quote)"],
+          ["Buildium", "Core PMS", "Flat tier (starting)", "$65/mo (Essential)", "$65/mo (Essential)", "Starting rates: Essential $65, Growth $202, Premium $420/mo"],
+          ["DoorLoop", "Core PMS", "Flat tier", "$199/mo (One)", "$199/mo (ref.)", "DoorLoop One covers up to 10 units billed annually"],
+          ["Yardi Breeze", "Core PMS", "Per-door + min bill", "$1.00/unit/mo", "$1.00/unit/mo", "$100/mo minimum bill (break-even at 100 doors)"],
+          ["Propertyware", "Core PMS", "Per-door + min bill", "$1.00/unit/mo (Basic)", "$1.00/unit/mo (Basic)", "$250/mo minimum bill (break-even at 250 doors)"],
+          ["RentPost", "Core PMS", "Hybrid (base + door)", "$29 + $1.00/unit/mo", "$29 + $1.00/unit/mo", "Linear formula with $29/mo base and no separate minimum bill"],
+          ["RentVine", "Core PMS", "Per-door", "$1.50/unit/mo", "$1.50/unit/mo", "Listed as low as $1.50/unit/mo; custom quote above entry tier"],
+          ["MagicDoor", "Core PMS", "Per-door", "$2.50/unit/mo (Adv.)", "$3.50/unit/mo (Adv.)", "Higher AI/workflow tiers published up to $4.50/unit/mo"],
+          ["Avail", "Landlord PMS", "Per-door", "$9.00/unit/mo (Plus)", "$9.00/unit/mo (Plus)", "Unlimited plan $0/unit/mo; Unlimited Plus $9/unit/mo"],
+          ["Rentec Direct", "Core PMS", "Flat tier (starting)", "$25/mo (Starter)", "$25/mo (Starter)", "Verified flat $25/mo Rentec Starter rate"],
+          ["Hemlane", "Landlord PMS", "Flat tier (starting)", "$34/mo (Essential)", "$34/mo (Essential)", "Includes $0 ACH rent collection on verified Essential plan"],
+          ["ManageCasa", "Core PMS", "Flat tier ladder", "$45/mo (Starter)", "$45/mo (Starter)", "Published tiers scale to $80, $130, and $175/mo"],
+          ["UnitConnect", "Core PMS", "Flat tier ladder", "$99/mo (Starter)", "$99/mo (Starter)", "Starter covers up to 50 units; higher tiers $179 and $279/mo"],
+          ["TenantCloud", "Landlord PMS", "Flat tier", "$12.42/mo (Ess.)", "$15.00/mo (Ess.)", "Free $0 tier; Pro starting annual rate $16.58/mo"],
+          ["TurboTenant", "Landlord PMS", "Flat tier", "$12.42/mo (Ess.)", "$12.42/mo (Ess.)", "Free $0 tier; Pro starting rate $16.58/mo"],
+          ["Stessa", "Accounting / PMS", "Flat tier", "$12/mo (Manage)", "$15/mo (Manage)", "Pro tier $28/mo annual ($35/mo monthly)"],
+          ["Baselane", "Banking / PMS", "Flat tier", "$20/mo (Smart)", "$20/mo (ref.)", "Core $0/mo; Smart $20/mo on annual billing"],
+          ["Landlord Studio", "Accounting / PMS", "Flat tier", "$12/mo (Pro)", "$12/mo (Pro)", "Pro $12/mo ($144/yr); higher tier $28/mo ($336/yr)"],
+          ["Azibo", "Banking / PMS", "Core + add-ons", "$4.99/mo (low add-on)", "$4.99/mo (low add-on)", "Free core ACH/rent tools; paid add-ons $4.99 to $29.99/mo"],
+          ["Rentastic", "Accounting / PMS", "Flat tier", "$5/mo (Core)", "$7/mo (Core)", "Core $60/yr; Pro $19.83/mo ($238/yr)"],
+          ["Tenant Turner", "Leasing", "Per-door", "$1.17/unit/mo", "$1.17/unit/mo", "Pro Annual plans starting at $1.17/unit/mo"],
+          ["Showdigs", "Leasing", "Per-door + min bill", "$1.20/unit/mo", "$1.20/unit/mo", "$120/mo minimum bill (break-even at 100 doors)"],
+          ["LeadSimple", "CRM / Process", "Flat tier", "$199/mo (One)", "$199/mo (One)", "One plan includes up to 50 doors"],
+          ["Property Meld", "Maintenance", "Per-door + unit min", "$1.50/unit/mo", "$2.00/unit/mo", "150-unit minimum ($225/mo annual or $300/mo monthly floor)"],
+          ["RentSpree", "Screening", "Per-report / tier", "$39.99/report", "$39.99/report", "Basic $0/mo, Pro $6.99/mo; reports $39.99 to $49.99/report"],
+          ["Leaserunner", "Screening", "Per-applicant", "$17/applicant (Basic)", "$17/applicant (Basic)", "Expanded bundles published at $40, $54, and $64"]
+        ]
+      }
+    },
+    {
+      "heading": "The Four Pricing Architectures Explained",
+      "paragraphs": [
+        "Understanding the algebraic shape of a vendor's pricing curve matters more than memorizing a single tier price. Two platforms that both advertise affordability can diverge by thousands of dollars a year once you cross a door-count threshold or turn on a second operational workflow.",
+        "Flat-tier investor software works best when door counts are low and workflows stay unified inside one account. Per-door professional systems align vendor revenue with portfolio growth, but minimum monthly bills flip the economics upside down for small managers. Hybrid formulas split the difference by charging a modest base fee alongside a low marginal rate per door."
+      ],
+      "bullets": [
+        "Pure Flat-Tier Plans (Stessa, Landlord Studio, TenantCloud, TurboTenant, Baselane, Rentec Direct, Hemlane, Buildium starting tiers, UnitConnect, DoorLoop One, LeadSimple One): Predictable billing within a unit cap, dropping effective cost per door as you grow toward the cap—then stepping sharply upward when you upgrade tiers.",
+        "Pure Linear Per-Door Plans (Avail Unlimited Plus, AppFolio tiers where minimums are met, RentVine entry, MagicDoor): Every added door increases your bill immediately by a constant amount, keeping per-door margins identical from 50 to 500 doors.",
+        "Hybrid Base-Plus-Door Plans (RentPost): The formula $29/mo + $1.00/unit/mo yields a smooth downward curve in effective cost per door without imposing a harsh $100 or $250 minimum cliff.",
+        "Minimum-Bill or Minimum-Unit Per-Door Plans (Yardi Breeze, Propertyware, Showdigs, Property Meld): Fixed flat cost below the break-even door count, transitioning abruptly to linear per-door billing above it. Below the floor, every unleased or missing door pushes effective unit cost higher."
+      ]
+    },
+    {
+      "heading": "Monthly Cost Ladder: 5 to 500 Doors (With Effective $/Door)",
+      "paragraphs": [
+        "The matrix below evaluates every verified per-door, hybrid, and minimum-bill residential PMS schedule across seven benchmark portfolio sizes: 5, 10, 25, 50, 100, 250, and 500 doors. Each cell shows the calculated monthly invoice followed by the effective monthly cost per door.",
+        "Important methodological note on AppFolio: our verified rate card confirms Core ($1.49/unit/mo), Plus ($3.20/unit/mo), and Max ($5.00/unit/mo) along with the disclosure that portfolio minimums apply, but does not record a specific dollar floor. Values marked with an asterisk (*) display pure unit-rate arithmetic (doors × rate) before any vendor-imposed minimum bill; smaller portfolios must confirm whether they meet AppFolio's live minimum requirement before relying on those sub-100-door figures."
+      ],
+      "table": {
+        "headers": [
+          "Platform / Formula",
+          "5 Doors",
+          "10 Doors",
+          "25 Doors",
+          "50 Doors",
+          "100 Doors",
+          "250 Doors",
+          "500 Doors"
+        ],
+        "rows": [
+          ["Yardi Breeze ($1.00/d, $100 min)", "$100.00 ($20.00/d)", "$100.00 ($10.00/d)", "$100.00 ($4.00/d)", "$100.00 ($2.00/d)", "$100.00 ($1.00/d)", "$250.00 ($1.00/d)", "$500.00 ($1.00/d)"],
+          ["Propertyware Basic ($1.00/d, $250 min)", "$250.00 ($50.00/d)", "$250.00 ($25.00/d)", "$250.00 ($10.00/d)", "$250.00 ($5.00/d)", "$250.00 ($2.50/d)", "$250.00 ($1.00/d)", "$500.00 ($1.00/d)"],
+          ["RentPost ($29 + $1.00/d)", "$34.00 ($6.80/d)", "$39.00 ($3.90/d)", "$54.00 ($2.16/d)", "$79.00 ($1.58/d)", "$129.00 ($1.29/d)", "$279.00 ($1.12/d)", "$529.00 ($1.06/d)"],
+          ["AppFolio Core* ($1.49/d)", "$7.45* ($1.49/d)", "$14.90* ($1.49/d)", "$37.25* ($1.49/d)", "$74.50* ($1.49/d)", "$149.00 ($1.49/d)", "$372.50 ($1.49/d)", "$745.00 ($1.49/d)"],
+          ["RentVine Entry ($1.50/d)", "$7.50 ($1.50/d)", "$15.00 ($1.50/d)", "$37.50 ($1.50/d)", "$75.00 ($1.50/d)", "$150.00 ($1.50/d)", "$375.00 ($1.50/d)", "$750.00 ($1.50/d)"],
+          ["MagicDoor Adv. Annual ($2.50/d)", "$12.50 ($2.50/d)", "$25.00 ($2.50/d)", "$62.50 ($2.50/d)", "$125.00 ($2.50/d)", "$250.00 ($2.50/d)", "$625.00 ($2.50/d)", "$1,250.00 ($2.50/d)"],
+          ["AppFolio Plus* ($3.20/d)", "$16.00* ($3.20/d)", "$32.00* ($3.20/d)", "$80.00* ($3.20/d)", "$160.00* ($3.20/d)", "$320.00 ($3.20/d)", "$800.00 ($3.20/d)", "$1,600.00 ($3.20/d)"],
+          ["MagicDoor Adv. Monthly ($3.50/d)", "$17.50 ($3.50/d)", "$35.00 ($3.50/d)", "$87.50 ($3.50/d)", "$175.00 ($3.50/d)", "$350.00 ($3.50/d)", "$875.00 ($3.50/d)", "$1,750.00 ($3.50/d)"],
+          ["AppFolio Max* ($5.00/d)", "$25.00* ($5.00/d)", "$50.00* ($5.00/d)", "$125.00* ($5.00/d)", "$250.00* ($5.00/d)", "$500.00 ($5.00/d)", "$1,250.00 ($5.00/d)", "$2,500.00 ($5.00/d)"],
+          ["Avail Unlimited Plus ($9.00/d)", "$45.00 ($9.00/d)", "$90.00 ($9.00/d)", "$225.00 ($9.00/d)", "$450.00 ($9.00/d)", "$900.00 ($9.00/d)", "$2,250.00 ($9.00/d)", "$4,500.00 ($9.00/d)"]
+        ]
+      }
+    },
+    {
+      "heading": "Annualized Cost Ladder & Flat-Tier Comparison (12-Month Budget View)",
+      "paragraphs": [
+        "Viewing software on a 12-month horizon sharpens budget decisions because small monthly gaps compound into multi-thousand-dollar annual variances. At 500 doors, choosing AppFolio Max ($5.00/unit/mo) over Yardi Breeze ($1.00/unit/mo) creates a $24,000.00/yr gap before counting add-on modules; choosing Avail Unlimited Plus ($9.00/unit/mo) at 100 doors costs $10,800.00/yr compared with $1,200.00/yr on Yardi Breeze.",
+        "Annualizing flat-tier starting plans establishes a baseline for small operators. Stessa Manage billed annually ($12.00/mo) totals $144.00/yr; Landlord Studio Pro ($12.00/mo) totals $144.00/yr; TenantCloud Essentials billed annually ($12.42/mo) totals $149.04/yr; Baselane Smart billed annually ($20.00/mo) totals $240.00/yr; Rentec Starter ($25.00/mo) totals $300.00/yr; Hemlane Essential ($34.00/mo) totals $408.00/yr; ManageCasa Starter ($45.00/mo) totals $540.00/yr; Buildium Essential ($65.00/mo) totals $780.00/yr; UnitConnect Starter up to 50 units ($99.00/mo) totals $1,188.00/yr; and DoorLoop One up to 10 units ($199.00/mo) totals $2,388.00/yr."
+      ],
+      "table": {
+        "headers": [
+          "Platform / Plan",
+          "5 Doors / Yr",
+          "10 Doors / Yr",
+          "25 Doors / Yr",
+          "50 Doors / Yr",
+          "100 Doors / Yr",
+          "250 Doors / Yr",
+          "500 Doors / Yr"
+        ],
+        "rows": [
+          ["Yardi Breeze ($1.00/d, $100 min)", "$1,200.00", "$1,200.00", "$1,200.00", "$1,200.00", "$1,200.00", "$3,000.00", "$6,000.00"],
+          ["Propertyware Basic ($1.00/d, $250 min)", "$3,000.00", "$3,000.00", "$3,000.00", "$3,000.00", "$3,000.00", "$3,000.00", "$6,000.00"],
+          ["RentPost ($29 + $1.00/d)", "$408.00", "$468.00", "$648.00", "$948.00", "$1,548.00", "$3,348.00", "$6,348.00"],
+          ["AppFolio Core* ($1.49/d)", "$89.40*", "$178.80*", "$447.00*", "$894.00*", "$1,788.00", "$4,470.00", "$8,940.00"],
+          ["RentVine Entry ($1.50/d)", "$90.00", "$180.00", "$450.00", "$900.00", "$1,800.00", "$4,500.00", "$9,000.00"],
+          ["MagicDoor Adv. Annual ($2.50/d)", "$150.00", "$300.00", "$750.00", "$1,500.00", "$3,000.00", "$7,500.00", "$15,000.00"],
+          ["Avail Unlimited Plus ($9.00/d)", "$540.00", "$1,080.00", "$2,700.00", "$5,400.00", "$10,800.00", "$27,000.00", "$54,000.00"]
+        ]
+      }
+    },
+    {
+      "heading": "Minimum Fee & Unit-Floor Traps: Effective Rates Below Break-Even",
+      "paragraphs": [
+        "Minimum monthly bills and unit floors distort vendor comparisons more than any other pricing clause. A manager running 25 single-family rentals might compare Yardi Breeze ($1.00/unit/mo), Propertyware ($1.00/unit/mo), Showdigs ($1.20/unit/mo), and Property Meld ($1.50/unit/mo annual) and assume the combined stack costs $4.70/door/mo ($117.50/mo total). In reality, all four vendors enforce minimums—pushing the actual combined monthly bill to $100.00 + $250.00 + $120.00 + $225.00 = $695.00/mo ($27.80/door/mo), nearly six times the nominal headline sum.",
+        "Unit-capped flat tiers work in reverse: if you buy DoorLoop One ($199/mo billed annually, up to 10 units) with only 5 doors, your effective cost is $39.80/door/mo ($2,388.00/yr). Reaching the 10-door cap cuts that in half to $19.90/door/mo. Buying UnitConnect Starter ($99/mo, up to 50 units) for 10 doors yields $9.90/door/mo, whereas filling all 50 units brings it down to $1.98/door/mo."
+      ],
+      "table": {
+        "headers": [
+          "Platform",
+          "Headline Rate",
+          "Published Floor / Cap",
+          "Monthly Floor Bill",
+          "Break-Even Doors",
+          "Eff. $/Door at 10 Doors",
+          "Eff. $/Door at 25 Doors",
+          "Eff. $/Door at 50 Doors"
+        ],
+        "rows": [
+          ["Yardi Breeze", "$1.00/unit/mo", "$100/mo minimum", "$100.00/mo", "100 doors", "$10.00/d", "$4.00/d", "$2.00/d"],
+          ["Propertyware Basic", "$1.00/unit/mo", "$250/mo minimum", "$250.00/mo", "250 doors", "$25.00/d", "$10.00/d", "$5.00/d"],
+          ["Showdigs", "$1.20/unit/mo", "$120/mo minimum", "$120.00/mo", "100 doors", "$12.00/d", "$4.80/d", "$2.40/d"],
+          ["Property Meld (annual)", "$1.50/unit/mo", "150-unit minimum", "$225.00/mo", "150 doors", "$22.50/d", "$9.00/d", "$4.50/d"],
+          ["Property Meld (monthly)", "$2.00/unit/mo", "150-unit minimum", "$300.00/mo", "150 doors", "$30.00/d", "$12.00/d", "$6.00/d"],
+          ["DoorLoop One (annual)", "$199/mo flat", "Up to 10 units", "$199.00/mo", "10 units (cap)", "$19.90/d", "Exceeds cap", "Exceeds cap"],
+          ["UnitConnect Starter", "$99/mo flat", "Up to 50 units", "$99.00/mo", "50 units (cap)", "$9.90/d", "$3.96/d", "$1.98/d"],
+          ["LeadSimple One", "$199/mo flat", "Up to 50 doors", "$199.00/mo", "50 doors (cap)", "$19.90/d", "$7.96/d", "$3.98/d"],
+          ["AppFolio Core", "$1.49/unit/mo", "Portfolio minimum applies", "Confirm quote", "Confirm quote", "Confirm quote", "Confirm quote", "Confirm quote"]
+        ]
+      }
+    },
+    {
+      "heading": "Exact Head-to-Head Break-Even Thresholds",
+      "paragraphs": [
+        "When comparing any two rate cards with different slopes or floors, solve for the exact door count where total monthly cost crosses over. That crossover point eliminates guesswork when your team expects to add 20, 50, or 100 doors over the next 18 months.",
+        "Note that starting-rate comparisons involving flat tiers (such as Buildium Growth at $202/mo or Buildium Premium at $420/mo) hold only if your portfolio remains inside that tier's published unit band. Always pair the arithmetic crossover with the vendor's tier-limit table before signing an annual term."
+      ],
+      "table": {
+        "headers": [
+          "Comparison Pair",
+          "Formula A vs. Formula B",
+          "Exact Break-Even Point",
+          "Cheaper Below Threshold",
+          "Cheaper Above Threshold"
+        ],
+        "rows": [
+          ["RentPost vs. Yardi Breeze", "$29 + $1.00d vs. max($100, $1.00d)", "71 doors ($100.00/mo)", "RentPost (saves up to $66/mo at 5d)", "Yardi Breeze (saves $29/mo / $348/yr)"],
+          ["RentPost vs. Propertyware Basic", "$29 + $1.00d vs. max($250, $1.00d)", "221 doors ($250.00/mo)", "RentPost (saves up to $216/mo at 5d)", "Propertyware (saves $29/mo / $348/yr)"],
+          ["RentPost vs. RentVine (entry)", "$29 + $1.00d vs. $1.50d", "58 doors ($87.00/mo)", "RentVine entry", "RentPost (saves $0.50/door above 58d)"],
+          ["RentPost vs. AppFolio Core*", "$29 + $1.00d vs. $1.49d", "59–60 doors (59d: $88.00 vs. $87.91)", "AppFolio Core* (if min met)", "RentPost (saves $0.49/door above 60d)"],
+          ["Avail Plus vs. Stessa Manage (ann.)", "$9.00d vs. $12.00 flat", "2 doors ($18.00 vs. $12.00)", "Avail Plus (1 door = $9.00)", "Stessa Manage (if features suffice)"],
+          ["Avail Plus vs. Baselane Smart (ann.)", "$9.00d vs. $20.00 flat", "3 doors ($27.00 vs. $20.00)", "Avail Plus (1–2 doors)", "Baselane Smart (flat annual rate)"],
+          ["Avail Plus vs. Hemlane Essential", "$9.00d vs. $34.00 flat", "4 doors ($36.00 vs. $34.00)", "Avail Plus (1–3 doors)", "Hemlane Essential (check tier cap)"],
+          ["MagicDoor Adv. (ann.) vs. Buildium Ess.", "$2.50d vs. $65.00 starting", "26 doors ($65.00/mo)", "MagicDoor Adv. annual", "Buildium Essential (within unit cap)"],
+          ["MagicDoor Adv. (ann.) vs. Buildium Growth", "$2.50d vs. $202.00 starting", "81 doors ($202.50 vs. $202.00)", "MagicDoor Adv. annual", "Buildium Growth (within unit cap)"],
+          ["Buildium Growth vs. Propertyware Basic", "$202.00 starting vs. $250.00 min", "250 doors (below floor)", "Buildium Growth ($48/mo lower if eligible)", "Verify Growth tier cap vs. $1.00d"]
+        ]
+      }
+    },
+    {
+      "heading": "ACH, Card, Screening, Leasing & Onboarding Add-On Checklist",
+      "paragraphs": [
+        "Core PMS subscriptions represent only one layer of total operating software spend. Before issuing a purchase order, run every shortlisted vendor through a written fee-disclosure checklist covering payments, screening, leasing automation, maintenance dispatch, and onboarding.",
+        "This table strictly records verified dollar figures from 2026 published rate cards. Where a specific vendor surcharge—such as credit-card percentages, NSF return fees, outgoing owner wires, SMS credits, or custom data-migration fees—does not appear on the verified starting rate card, we mark it as requiring direct vendor confirmation rather than guessing an unverified figure."
+      ],
+      "table": {
+        "headers": [
+          "Cost Category",
+          "Verified 2026 Benchmark / Published Rate",
+          "Who Usually Pays",
+          "What to Confirm in Written Quote"
+        ],
+        "rows": [
+          ["ACH Rent Collection", "Hemlane Essential includes $0 ACH rent collection; Azibo offers free core ACH/rent tools (paid add-ons $4.99–$29.99/mo)", "Landlord or tenant", "Whether ACH is free on both entry and scaled tiers, plus per-payout speed and NSF/chargeback fees"],
+          ["Credit / Debit Card Fees", "Not listed on verified PMS starting rate cards (verify directly with vendor)", "Usually tenant; verify surcharge rules", "Exact percentage plus flat transaction fee, and local legal rules governing convenience surcharges"],
+          ["Tenant Screening Reports", "Leaserunner Basic $17/applicant (bundles $40, $54, $64); RentSpree $39.99–$49.99/report (Basic $0/mo, Pro $6.99/mo)", "Typically applicant (check state caps)", "Whether vendor marks up bureau fees, allows landlord-paid option, and handles local screening limits"],
+          ["Leasing & Tour Automation", "Tenant Turner Pro Annual from $1.17/unit/mo; Showdigs from $1.20/unit/mo ($120/mo min); LeadSimple One $199/mo (up to 50 doors)", "Property manager", "Whether self-showing lockbox hardware, call-center answering, or agent showings incur extra per-event fees"],
+          ["Maintenance Dispatch", "Property Meld $1.50/unit/mo annual or $2.00/unit/mo monthly (150-unit minimum = $225/mo or $300/mo floor)", "Property manager", "Whether native PMS work-order tools replace a paid add-on, plus SMS and vendor-portal limits"],
+          ["Banking & Bookkeeping Tiers", "Stessa Manage $12/mo ann. ($15 mo.) / Pro $28/mo ann. ($35 mo.); Landlord Studio Pro $12/mo / $28/mo higher; Rentastic Core $5/mo ann. ($7 mo.) / Pro $19.83/mo; Baselane Smart $20/mo ann.", "Landlord / owner", "Three-way trust-account reconciliation requirements, Schedule E exports, and external CPA seat fees"],
+          ["Onboarding & Data Migration", "Not listed on verified residential PMS rate cards (verify directly with vendor)", "Property manager", "One-time setup fees, historical ledger import scope, mandatory training hours, and contract termination notice"],
+          ["Owner Statements & e-Sign", "Verify bundled vs. add-on status directly with vendor (OSS alternative: DocuSeal / Documenso for e-signature)", "Property manager", "Whether bulk 1099 generation, owner packet customization, and e-sign envelopes carry per-document fees"]
+        ]
+      }
+    },
+    {
+      "heading": "Three Worked Portfolio Scenarios (Exact Arithmetic)",
+      "paragraphs": [
+        "Below are three concrete residential portfolios spanning independent investing, growing fee-management, and scaled operations. Every total uses verified 2026 published rates with exact multiplication and addition so you can substitute your own door count or turnover frequency."
+      ],
+      "bullets": [
+        "Scenario A — 18-Door Independent Landlord (6 annual tenant turnovers, self-managed): Stessa Manage annual is $12.00/mo ($144.00/yr, $0.67/door/mo). Baselane Smart annual is $20.00/mo ($240.00/yr, $1.11/door/mo). Hemlane Essential with $0 ACH is $34.00/mo ($408.00/yr, $1.89/door/mo). RentPost ($29 + 18 × $1.00) is $47.00/mo ($564.00/yr, $2.61/door/mo). MagicDoor Advanced annual (18 × $2.50) is $45.00/mo ($540.00/yr). RentVine entry (18 × $1.50) is $27.00/mo ($324.00/yr). By contrast, Yardi Breeze hits its $100.00/mo floor ($1,200.00/yr, $5.56/door/mo), Avail Unlimited Plus (18 × $9.00) reaches $162.00/mo ($1,944.00/yr), and Propertyware Basic hits its $250.00/mo floor ($3,000.00/yr, $13.89/door/mo). Adding 6 annual applicant screenings via Leaserunner Basic ($17 × 6) adds $102.00/yr (or $239.94/yr at RentSpree's $39.99 low end, or $384.00/yr at Leaserunner's $64 bundle)—often paid by applicants where legally permitted. Pairing Hemlane Essential ($408.00/yr) with Tenant Turner Pro Annual (18 × $1.17 = $21.06/mo, $252.72/yr) totals $660.72/yr, still $539.28/yr less than Yardi Breeze alone.",
+        "Scenario B — 120-Door Growing Fee Manager: Above 100 doors, Yardi Breeze leaves its minimum floor and bills $120.00/mo ($1,440.00/yr). RentPost ($29 + 120 × $1.00) bills $149.00/mo ($1,788.00/yr). AppFolio Core (120 × $1.49) bills $178.80/mo ($2,145.60/yr); Plus (120 × $3.20) bills $384.00/mo ($4,608.00/yr); Max (120 × $5.00) bills $600.00/mo ($7,200.00/yr). RentVine entry (120 × $1.50) bills $180.00/mo ($2,160.00/yr). Buildium Growth starts at $202.00/mo ($2,424.00/yr, confirm unit cap). Propertyware Basic remains trapped on its $250.00/mo floor ($3,000.00/yr, $2.08/door/mo). MagicDoor Advanced annual (120 × $2.50) bills $300.00/mo ($3,600.00/yr). Now watch add-on stacking: Stack A = Yardi Breeze ($120.00) + Tenant Turner (120 × $1.17 = $140.40) + Property Meld annual at its 150-unit floor (150 × $1.50 = $225.00) = $485.40/mo ($5,824.80/yr). Stack B = RentPost ($149.00) + Showdigs (120 × $1.20 = $144.00) + Property Meld annual floor ($225.00) = $518.00/mo ($6,216.00/yr). Compared with core AppFolio Core alone ($178.80/mo, $2,145.60/yr), Stack A costs $306.60/mo ($3,679.20/yr) more—illustrating why buyers must compare native automation against third-party add-ons.",
+        "Scenario C — 300-Door Established Portfolio: Every major minimum floor is cleared at 300 doors. Yardi Breeze ($300.00/mo, $3,600.00/yr) and Propertyware Basic ($300.00/mo, $3,600.00/yr) tie at $1.00/door/mo. RentPost ($29 + $300) costs $329.00/mo ($3,948.00/yr). AppFolio Core (300 × $1.49) costs $447.00/mo ($5,364.00/yr), Plus (300 × $3.20) costs $960.00/mo ($11,520.00/yr), and Max (300 × $5.00) costs $1,500.00/mo ($18,000.00/yr). RentVine entry (300 × $1.50) costs $450.00/mo ($5,400.00/yr). MagicDoor Advanced annual (300 × $2.50) costs $750.00/mo ($9,000.00/yr). Dedicated leasing and maintenance tools scale steeply: Tenant Turner (300 × $1.17 = $351.00/mo, $4,212.00/yr), Showdigs (300 × $1.20 = $360.00/mo, $4,320.00/yr), and Property Meld annual (300 × $1.50 = $450.00/mo, $5,400.00/yr). Notice the spread between AppFolio Max ($1,500.00/mo) and Yardi Breeze ($300.00/mo): $1,200.00/mo ($14,400.00/yr), which must be justified by saved coordinator hours or reduced vacancy."
+      ],
+      "table": {
+        "headers": [
+          "Portfolio Option / Stack",
+          "Scenario A (18 Doors)",
+          "Scenario B (120 Doors)",
+          "Scenario C (300 Doors)",
+          "Annualized Cost Notes"
+        ],
+        "rows": [
+          ["Stessa Manage (annual)", "$12.00/mo ($144.00/yr)", "Verify tier suitability", "Verify tier suitability", "Best suited for DIY investors"],
+          ["Hemlane Essential ($0 ACH)", "$34.00/mo ($408.00/yr)", "Verify unit-band quote", "Verify unit-band quote", "Check tier cap beyond entry"],
+          ["RentPost ($29 + $1.00/d)", "$47.00/mo ($564.00/yr)", "$149.00/mo ($1,788.00/yr)", "$329.00/mo ($3,948.00/yr)", "No minimum-bill cliff"],
+          ["Yardi Breeze ($1.00/d, $100 min)", "$100.00/mo ($1,200.00/yr)", "$120.00/mo ($1,440.00/yr)", "$300.00/mo ($3,600.00/yr)", "Minimum clears at 100 doors"],
+          ["Propertyware Basic ($1.00/d, $250 min)", "$250.00/mo ($3,000.00/yr)", "$250.00/mo ($3,000.00/yr)", "$300.00/mo ($3,600.00/yr)", "Minimum clears at 250 doors"],
+          ["AppFolio Core* ($1.49/d)", "Confirm portfolio min*", "$178.80/mo ($2,145.60/yr)", "$447.00/mo ($5,364.00/yr)", "Plus: $384/mo (120d), $960/mo (300d)"],
+          ["RentVine Entry ($1.50/d)", "$27.00/mo ($324.00/yr)", "$180.00/mo ($2,160.00/yr)", "$450.00/mo ($5,400.00/yr)", "Custom quote above entry tier"],
+          ["MagicDoor Adv. Annual ($2.50/d)", "$45.00/mo ($540.00/yr)", "$300.00/mo ($3,600.00/yr)", "$750.00/mo ($9,000.00/yr)", "Monthly tier is $3.50/unit/mo"],
+          ["Avail Unlimited Plus ($9.00/d)", "$162.00/mo ($1,944.00/yr)", "$1,080.00/mo ($12,960.00/yr)", "$2,700.00/mo ($32,400.00/yr)", "Linear rate; no volume cap shown"],
+          ["Best-of-Breed Stack (Yardi+TT+Meld)", "Not economical (min traps)", "$485.40/mo ($5,824.80/yr)", "$1,101.00/mo ($13,212.00/yr)", "Core + leasing + maintenance floors"]
+        ]
+      }
+    },
+    {
+      "heading": "Open-Source Residential Alternatives: When Self-Hosting Saves (and Costs More)",
+      "paragraphs": [
+        "Teams with internal engineering capacity or strict data-ownership mandates sometimes evaluate open-source residential property management tools to eliminate recurring per-door fees. License fees drop to zero, which can be compelling when paired with self-hosted document signing or scheduling utilities.",
+        "However, free source code does not mean zero total cost of ownership. Self-hosting shifts software vendor spend into server hosting, backup maintenance, security patching, bank/ACH processor setup, credit-bureau screening integration, and trust-accounting validation. For fee managers operating under state real-estate trust-account audits, the engineering and compliance overhead frequently outweighs a $120/mo to $329/mo commercial subscription."
+      ],
+      "table": {
+        "headers": [
+          "Repository",
+          "License",
+          "Verified Stars",
+          "Primary Scope",
+          "Key Operational Trade-Off"
+        ],
+        "rows": [
+          ["microrealestate", "MIT", "1,252", "Self-hosted leases, rents & receipts", "Strong for small landlords; no built-in US bureau screening or trust accounting"],
+          ["real-estate-management", "Apache-2.0", "308", "Manager-to-buyer property workflows", "Requires custom accounting and payment gateway wiring"],
+          ["ResidenceCMS", "MIT", "184", "Symfony 7 property management system", "Modern PHP stack; needs internal developer maintenance"],
+          ["online-rental-property-manager", "MIT", "180", "Properties, units, applications & leases", "Lightweight CRUD model; lacks automated syndication and ACH"],
+          ["utility-billing", "AGPL-3.0", "75", "ERPNext utility billing & PM extension", "Best only if already running ERPNext; AGPL obligations apply"],
+          ["docuseal / documenso", "AGPL-3.0", "19,405 / 16,183", "Self-hosted e-signature companion", "Replaces separate per-envelope signing tools alongside commercial PMS"],
+          ["cal.diy", "MIT", "51,078", "Scheduling infrastructure companion", "Can handle showing appointments without Tenant Turner or Showdigs minimums"]
+        ]
+      }
+    },
+    {
+      "heading": "Procurement Checklist: Locking In Fair 2026 Terms",
+      "paragraphs": [
+        "Software contracts become expensive when buyers focus exclusively on Year 1 entry pricing and ignore renewal escalation, data-export friction, and add-on lock-in. Use this five-step checklist before signing an annual residential PMS agreement."
+      ],
+      "bullets": [
+        "Model your 18-month door count, not today's door count: A 65-door manager expecting 110 doors within 12 months should evaluate Yardi Breeze ($110/mo at 110 doors) against RentPost ($139/mo at 110 doors) and AppFolio Core ($163.90/mo at 110 doors) right away rather than migrating twice.",
+        "Request a written line-item quote separating core PMS, ACH/card fees, 1099 e-filing, screening markups, texting, and onboarding: Verbal statements that features are \"included\" frequently refer only to higher tiers such as AppFolio Plus ($3.20/unit/mo) or Buildium Growth ($202/mo).",
+        "Test trust-accounting exports and full data portability during the trial: Confirm you can export tenant ledgers, bank reconciliations, vendor bills, and attached leases in open CSV/PDF formats without paying an offboarding ransom.",
+        "Avoid stacking multiple minimum-bill vendors below 150 doors: Combining Propertyware ($250 floor), Showdigs ($120 floor), and Property Meld ($225 annual floor) creates $595/mo in fixed obligations before you rent a single extra unit.",
+        "Verify billing-cycle flexibility before committing to annual prepay: MagicDoor saves $1.00/unit/mo on annual billing ($2.50 vs. $3.50/unit/mo)—worth $3,600.00/yr at 300 doors—so annual prepay makes sense only after completing a parallel accounting pilot."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why does a $1.00/unit/mo platform like Yardi Breeze or Propertyware cost far more than $1 per door for small landlords?",
+      "a": "Both vendors pair their $1.00/unit/mo headline rate with mandatory monthly minimums: $100/mo for Yardi Breeze and $250/mo for Propertyware Basic. At 25 doors, you still pay $100.00/mo on Yardi Breeze ($4.00/door/mo) and $250.00/mo on Propertyware ($10.00/door/mo). Effective cost drops to $1.00/door/mo only once you hit 100 doors on Yardi Breeze or 250 doors on Propertyware."
+    },
+    {
+      "q": "What is the exact break-even door count between RentPost and Yardi Breeze?",
+      "a": "RentPost charges $29/mo base plus $1.00/unit/mo, while Yardi Breeze charges $1.00/unit/mo with a $100/mo minimum. Below 100 doors, Yardi Breeze stays flat at $100.00/mo. Setting $29 + $1.00d = $100 yields exactly 71 doors. Below 71 doors, RentPost is cheaper (saving $66/mo at 5 doors); above 71 doors, Yardi Breeze saves $29/mo ($348/yr) at entry rates."
+    },
+    {
+      "q": "How do AppFolio Core, Plus, and Max compare in 2026 verified pricing?",
+      "a": "AppFolio's verified 2026 per-unit starting rates are $1.49/unit/mo for Core, $3.20/unit/mo for Plus, and $5.00/unit/mo for Max, with portfolio minimums applying (confirm your exact minimum directly with AppFolio). At 300 doors, Core equals $447.00/mo ($5,364.00/yr), Plus equals $960.00/mo ($11,520.00/yr), and Max equals $1,500.00/mo ($18,000.00/yr)—making tier selection a $12,636.00/yr swing."
+    },
+    {
+      "q": "When should an independent landlord switch from free tools or flat tiers to a per-door PMS?",
+      "a": "Independent landlords under 20–25 doors managing their own assets generally save substantial cash on flat-tier investor software such as Stessa Manage ($12/mo annual), Landlord Studio Pro ($12/mo), TenantCloud Essentials ($12.42/mo annual), Baselane Smart ($20/mo annual), or Hemlane Essential ($34/mo with $0 ACH). A switch to per-door fee-management platforms usually becomes financially justified when you manage third-party owner funds requiring formal trust-account reporting or scale past roughly 50–75 doors."
+    },
+    {
+      "q": "Is Avail Unlimited Plus ($9/unit/mo) competitive for portfolios above 10 doors?",
+      "a": "On pure software subscription cost alone, no. Because Avail Unlimited Plus scales linearly at $9.00/unit/mo, 10 doors cost $90.00/mo ($1,080.00/yr), 25 doors cost $225.00/mo ($2,700.00/yr), and 50 doors cost $450.00/mo ($5,400.00/yr). That exceeds flat investor options like Baselane Smart ($20/mo annual) by 3 doors and Hemlane Essential ($34/mo) by 4 doors. Avail remains compelling mainly on its $0/unit/mo Unlimited tier or for 1–2 door landlords."
+    },
+    {
+      "q": "Which maintenance and leasing add-ons introduce hidden minimum bills?",
+      "a": "Showdigs starts at $1.20/unit/mo but enforces a $120/mo minimum (break-even at 100 doors). Property Meld lists $1.50/unit/mo annual or $2.00/unit/mo monthly with a 150-unit minimum—creating a $225.00/mo annual floor ($2,700.00/yr) or $300.00/mo monthly floor ($3,600.00/yr). By contrast, Tenant Turner starts at $1.17/unit/mo on Pro Annual without a high minimum floor noted on its verified starting rate card."
+    },
+    {
+      "q": "Does paying for Property Management Software satisfy state landlord-tenant or fair-housing compliance?",
+      "a": "No. Software tools automate recordkeeping, screening delivery, rent collection, and document templates, but legal responsibility remains with the landlord or licensed broker. Statutory trust-account rules, fair-housing screening standards, security-deposit interest laws, and fee-shifting caps on tenant screening vary by state and city. Always have local counsel review leases and screening workflows."
+    },
+    {
+      "q": "Can open-source property management software fully replace AppFolio or Buildium for zero dollars?",
+      "a": "License fees are $0 for MIT, Apache-2.0, and AGPL-3.0 repositories such as microrealestate or ResidenceCMS, but total operating cost is not zero. You still fund hosting, backups, security updates, ACH/card gateway setup, bureau screening APIs, and accounting audit readiness. Open-source components often work best as targeted companions—such as DocuSeal or Documenso for e-signature and cal.diy for showing scheduling—rather than full trust-accounting replacements."
+    }
+  ],
+  "sources": [
+    { "label": "AppFolio Official Pricing", "url": "https://www.appfolio.com/pricing" },
+    { "label": "Buildium Official Pricing", "url": "https://www.buildium.com/pricing/" },
+    { "label": "DoorLoop Official Pricing", "url": "https://www.doorloop.com/pricing" },
+    { "label": "Yardi Breeze Official Pricing", "url": "https://www.yardibreeze.com/pricing/" },
+    { "label": "Propertyware Official Pricing", "url": "https://www.propertyware.com/pricing/" },
+    { "label": "RentPost Official Pricing", "url": "https://rentpost.com/pricing/" },
+    { "label": "RentVine Official Pricing", "url": "https://www.rentvine.com/pricing/" },
+    { "label": "MagicDoor Official Pricing", "url": "https://www.magicdoor.com/pricing" },
+    { "label": "Avail Official Pricing", "url": "https://www.avail.co/pricing" },
+    { "label": "Hemlane Official Pricing", "url": "https://www.hemlane.com/pricing/" },
+    { "label": "Rentec Direct Official Pricing", "url": "https://www.rentecdirect.com/pricing" },
+    { "label": "ManageCasa Official Pricing", "url": "https://www.managecasa.com/pricing" },
+    { "label": "UnitConnect Official Pricing", "url": "https://www.unitconnect.com/pricing/" },
+    { "label": "TenantCloud Official Pricing", "url": "https://www.tenantcloud.com/pricing" },
+    { "label": "TurboTenant Official Pricing", "url": "https://www.turbotenant.com/pricing/" },
+    { "label": "Stessa Official Pricing", "url": "https://www.stessa.com/pricing/" },
+    { "label": "Baselane Official Pricing", "url": "https://www.baselane.com/pricing/" },
+    { "label": "Landlord Studio Official Pricing", "url": "https://www.landlordstudio.com/pricing" },
+    { "label": "Azibo Official Pricing", "url": "https://www.azibo.com/pricing/" },
+    { "label": "Rentastic Official Pricing", "url": "https://www.rentastic.io/pricing" },
+    { "label": "Tenant Turner Official Pricing", "url": "https://www.tenantturner.com/pricing/" },
+    { "label": "Showdigs Official Pricing", "url": "https://www.showdigs.com/pricing" },
+    { "label": "LeadSimple Official Pricing", "url": "https://www.leadsimple.com/pricing/" },
+    { "label": "Property Meld Official Pricing", "url": "https://propertymeld.com/pricing/" },
+    { "label": "RentSpree Official Pricing", "url": "https://www.rentspree.com/pricing" },
+    { "label": "Leaserunner Official Pricing", "url": "https://www.leaserunner.com/pricing" }
+  ]
+}

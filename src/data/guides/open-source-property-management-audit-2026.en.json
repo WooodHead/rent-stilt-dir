@@ -1,0 +1,677 @@
+{
+  "slug": "open-source-property-management-audit-2026",
+  "title": "Open-Source Property Management Software Audit (2026)",
+  "subtitle": "Complete license, category, star-count, and 3-year self-hosting TCO audit of all 19 verified open-source real-estate, HOA, hotel, leasing, and CRE repositories.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational technical and pricing comparison only. Repository names, SPDX license identifiers, GitHub star counts, and commercial SaaS price benchmarks reflect verified 2026 snapshots. Self-hosted infrastructure and labor budgets are illustrative engineering estimates, not vendor quotes. This guide does not constitute software-licensing legal opinion, HOA legal governance advice, fair-housing guidance, tax, accounting, cybersecurity certification, or brokerage advice. Have qualified legal counsel review license obligations before modifying, linking, or redistributing any open-source repository.",
+  "sections": [
+    {
+      "heading": "Audit Scope and Why GitHub Star Counts Alone Mislead Buyers",
+      "paragraphs": [
+        "Property managers, founders, and HOA boards searching for free property management software frequently stumble across lists that mix dedicated landlord apps, hotel engines, general ERP suites, electronic-signature tools, and personal finance trackers under a single star-sorted banner. That creates expensive selection mistakes when an operator discovers too late that a popular repository does not calculate rent rolls, trust accounting, or security-deposit interest.",
+        "This 2026 audit inspects all 19 verified open-source repositories tracked in our directory—totaling 234,629 GitHub stars across five operational categories: residential property management (7 repos), HOA and community associations (3 repos), short-term rentals and hotels (3 repos), leasing and screening workflows (3 repos), and commercial/CRE operations (3 repos). Every repository name, category tag, SPDX license string, star count, and GitHub URL below is reproduced verbatim from our verified registry.",
+        "The single most useful lens is separating dedicated vertical property apps from high-star adjacent building blocks. Seven adjacent tools—odoo (56,670 stars), cal.diy (51,078 stars), actual (31,034 stars), firefly-iii (25,575 stars), and the e-signature pair docuseal (19,405 stars) and documenso (16,183 stars), plus asset tracker snipe-it (15,426 stars)—represent 215,371 of the 234,629 total stars (91.8%), while the core vertical PMS, HOA, and hotel apps account for the remaining 19,258 stars (8.2%). Treating those counts identically hides how lean the dedicated open-source PMS niche truly is."
+      ],
+      "bullets": [
+        "Audit strictly covers 19 verified repositories—zero unverified forks, abandoned demos, or invented license claims are included.",
+        "Adjacent operational tools excel as composable modules (showing booking, lease signing, asset tracking, bookkeeping) but require pairing with a core ledger.",
+        "License hygiene matters as much as features: 7 of the 19 repositories use network-copyleft AGPL-3.0, and 2 use OSL-3.0, both requiring careful legal evaluation before modifying SaaS deployments.",
+        "Zero-dollar license fees never equal zero-dollar operating cost once cloud hosting, backups, TLS, transactional email, security patching, and engineering time enter the ledger."
+      ]
+    },
+    {
+      "heading": "Complete 19-Repository Verified Audit Registry",
+      "paragraphs": [
+        "The inventory table below presents every single repository in our verified 2026 audit, grouped by category and sorted by GitHub stars within each group. Use this reference table as an authoritative baseline for shortlisting candidates and double-checking license compatibility before cloning code.",
+        "Notice how evenly the ecosystem splits between permissive licenses (6 MIT + 3 Apache-2.0 = 9 repos), network-copyleft or strong-copyleft licenses (7 AGPL-3.0 + 2 OSL-3.0 = 9 repos), and weak library copyleft (1 LGPL-3.0 repo, odoo). That exact 9-to-9-to-1 split means nearly half of the audited ecosystem triggers strict source-disclosure duties if modified and served over a network or distributed."
+      ],
+      "table": {
+        "headers": [
+          "Key / Slug",
+          "Exact Repo Name",
+          "Category",
+          "SPDX License",
+          "GitHub Stars",
+          "Role & Scope",
+          "Verified GitHub URL"
+        ],
+        "rows": [
+          [
+            "actual-budget",
+            "actual",
+            "pms-residential",
+            "MIT",
+            "31,034",
+            "Adjacent: local-first personal finance & budget ledger",
+            "https://github.com/actualbudget/actual"
+          ],
+          [
+            "firefly-iii",
+            "firefly-iii",
+            "pms-residential",
+            "AGPL-3.0",
+            "25,575",
+            "Adjacent: self-hosted personal finance manager",
+            "https://github.com/firefly-iii/firefly-iii"
+          ],
+          [
+            "microrealestate",
+            "microrealestate",
+            "pms-residential",
+            "MIT",
+            "1,252",
+            "Core PMS: self-hosted leases, rents, and receipts",
+            "https://github.com/microrealestate/microrealestate"
+          ],
+          [
+            "real-estate-mgmt",
+            "real-estate-management",
+            "pms-residential",
+            "Apache-2.0",
+            "308",
+            "Core/Portal: connect property managers & buyers",
+            "https://github.com/eevan7a9/real-estate-management"
+          ],
+          [
+            "residencecms",
+            "ResidenceCMS",
+            "pms-residential",
+            "MIT",
+            "184",
+            "Core PMS: Symfony 7 property management system",
+            "https://github.com/Coderberg/ResidenceCMS"
+          ],
+          [
+            "online-rental-pm",
+            "online-rental-property-manager",
+            "pms-residential",
+            "MIT",
+            "180",
+            "Core PMS: properties, units, applications, leases, tenants",
+            "https://github.com/bigprof-software/online-rental-property-manager"
+          ],
+          [
+            "navari-utility-billing",
+            "utility-billing",
+            "pms-residential",
+            "AGPL-3.0",
+            "75",
+            "Module: ERPNext add-on for utility billing & property ops",
+            "https://github.com/navariltd/utility-billing"
+          ],
+          [
+            "microcommunity",
+            "MicroCommunity",
+            "hoa-community",
+            "Apache-2.0",
+            "976",
+            "Core HOA: open-source property management SaaS",
+            "https://github.com/java110/MicroCommunity"
+          ],
+          [
+            "open-condo",
+            "condo",
+            "hoa-community",
+            "MIT",
+            "440",
+            "Core HOA: tickets, resident contacts, properties, payments",
+            "https://github.com/open-condo-software/condo"
+          ],
+          [
+            "hausverwaltung",
+            "hausverwaltung",
+            "hoa-community",
+            "AGPL-3.0",
+            "32",
+            "Core HOA/WEG: multi-tenant, role-based, bilingual (DE/EN)",
+            "https://github.com/fgilde/hausverwaltung"
+          ],
+          [
+            "qloapps",
+            "QloApps",
+            "short-term-rental",
+            "OSL-3.0",
+            "14,700",
+            "Core STR/Hotel: PMS & online reservation system",
+            "https://github.com/Qloapps/QloApps"
+          ],
+          [
+            "kamra-pms",
+            "kamra-pms",
+            "short-term-rental",
+            "Apache-2.0",
+            "145",
+            "Core STR/Hotel: front desk, booking engine, folios",
+            "https://github.com/Kamra-PMS/kamra-pms"
+          ],
+          [
+            "qloapps-hotel-booking",
+            "qloapps-hotel-booking",
+            "short-term-rental",
+            "OSL-3.0",
+            "60",
+            "Core STR/Hotel: booking engine, channels, inventory, payments",
+            "https://github.com/antonkarasbiz/qloapps-hotel-booking"
+          ],
+          [
+            "cal-com",
+            "cal.diy",
+            "leasing-screening",
+            "MIT",
+            "51,078",
+            "Adjacent: scheduling infrastructure for tours/showings",
+            "https://github.com/calcom/cal.diy"
+          ],
+          [
+            "docuseal",
+            "docuseal",
+            "leasing-screening",
+            "AGPL-3.0",
+            "19,405",
+            "Adjacent: e-signature DocuSign alternative for leases",
+            "https://github.com/docusealco/docuseal"
+          ],
+          [
+            "documenso",
+            "documenso",
+            "leasing-screening",
+            "AGPL-3.0",
+            "16,183",
+            "Adjacent: open-source DocuSign alternative",
+            "https://github.com/documenso/documenso"
+          ],
+          [
+            "odoo-oss",
+            "odoo",
+            "commercial-cre",
+            "LGPL-3.0",
+            "56,670",
+            "Platform ERP: modular business apps & accounting",
+            "https://github.com/odoo/odoo"
+          ],
+          [
+            "snipe-it",
+            "snipe-it",
+            "commercial-cre",
+            "AGPL-3.0",
+            "15,426",
+            "Adjacent: IT asset/license tracker (adaptable for keys/equipment)",
+            "https://github.com/grokability/snipe-it"
+          ],
+          [
+            "atlas-cmms",
+            "cmms",
+            "commercial-cre",
+            "AGPL-3.0",
+            "906",
+            "Core Ops: self-hosted web/mobile CMMS enterprise maintenance",
+            "https://github.com/Grashjs/cmms"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Category Rollup and Ecosystem Maturity Breakdown",
+      "paragraphs": [
+        "Examining star totals by category clarifies where open-source property software is battle-tested and where gaps remain. Leasing and screening workflows sit highest in aggregate stars (86,666 across 3 repos), yet none of those three projects perform tenant credit checks, eviction-court searches, or income verification—they solve scheduling (cal.diy) and digital lease execution (docuseal and documenso).",
+        "Commercial and CRE tools rank second by star count (73,002 across 3 repos), anchored by odoo (56,670), snipe-it (15,426), and enterprise maintenance platform cmms (906). Again, specialized CRE investor-syndication waterfalls, Argus-style DCF valuation, and lease-abstraction engines do not exist inside this verified open-source cohort—meaning firms still turn to paid commercial options like Agora ($750/month) or PropertyMetrics ($107.50/month annual).",
+        "Short-term rental and hotel management is the strongest dedicated vertical cluster, led by QloApps (14,700 stars) with companion repos kamra-pms (145) and qloapps-hotel-booking (60). Residential PMS offers microrealestate (1,252 stars) as the standout landlord app alongside smaller options, while HOA management concentrates in MicroCommunity (976), condo (440), and hausverwaltung (32)."
+      ],
+      "table": {
+        "headers": [
+          "Category",
+          "Repo Count",
+          "Combined Stars",
+          "SPDX License Mix",
+          "Core Vertical vs Adjacent",
+          "Biggest Functional Gap vs SaaS"
+        ],
+        "rows": [
+          [
+            "pms-residential",
+            "7",
+            "58,608",
+            "4 MIT, 2 AGPL-3.0, 1 Apache-2.0",
+            "5 core/module + 2 finance apps",
+            "Native US ACH rails, 1099 e-filing, automated state trust audits"
+          ],
+          [
+            "hoa-community",
+            "3",
+            "1,448",
+            "1 Apache-2.0, 1 MIT, 1 AGPL-3.0",
+            "3 dedicated HOA/community apps",
+            "US reserve-fund reporting, certified USPS violation mailings"
+          ],
+          [
+            "short-term-rental",
+            "3",
+            "14,905",
+            "2 OSL-3.0, 1 Apache-2.0",
+            "3 dedicated hotel/STR PMS apps",
+            "Turnkey Airbnb/Vrbo API certification, dynamic pricing algorithms"
+          ],
+          [
+            "leasing-screening",
+            "3",
+            "86,666",
+            "2 AGPL-3.0, 1 MIT",
+            "3 adjacent workflow tools",
+            "Credit bureau, background, & eviction screening compliance"
+          ],
+          [
+            "commercial-cre",
+            "3",
+            "73,002",
+            "1 LGPL-3.0, 2 AGPL-3.0",
+            "1 ERP + 1 CMMS + 1 asset tool",
+            "Investor waterfalls, CAM reconciliation, institutional CRE valuation"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Open-Source License Obligations Matrix (MIT, Apache-2.0, GPL-3.0, AGPL-3.0, LGPL-3.0, OSL-3.0)",
+      "paragraphs": [
+        "Before integrating or customizing any repository, technical leaders must separate two totally different use cases: unmodified internal self-hosting versus building modified hosted software offered to external landlords, HOA boards, or hotel guests. A license that feels effortless for one company can create mandatory source-disclosure duties for another.",
+        "This matrix contrasts all six major open-source licenses relevant to commercial software audits—MIT, Apache-2.0, GPL-3.0, AGPL-3.0, LGPL-3.0, and OSL-3.0. Note transparently that zero repositories in our current 19-repo verified sample carry GPL-3.0; it is included here as a benchmark reference because property plugins (such as WordPress-based booking tools outside our audit) frequently adopt it.",
+        "MIT (6 repos) and Apache-2.0 (3 repos) allow proprietary modifications and closed-source commercial hosting as long as copyright/license notices are retained (and Apache-2.0 adds an explicit patent grant plus state-changes notices). AGPL-3.0 (7 repos) and OSL-3.0 (2 repos) are the strictest in our cohort: modifying the code and providing access over a network triggers mandatory corresponding source-code disclosure under those licenses (dual-licensed commercial agreements may be offered by upstream authors—verify separately). odoo uses LGPL-3.0, which allows separate custom modules under independent licenses as long as core LGPL library changes remain covered."
+      ],
+      "table": {
+        "headers": [
+          "SPDX License",
+          "Repos in 19-Repo Audit",
+          "Internal Use / Commercial Ops",
+          "Closed-Source SaaS Modifications?",
+          "Network Trigger for Source Disclosure",
+          "Patent Grant & Special Rules",
+          "Audited Repo Examples"
+        ],
+        "rows": [
+          [
+            "MIT",
+            "6",
+            "Yes",
+            "Yes (permissive)",
+            "No",
+            "No explicit patent clause; retain copyright notice",
+            "actual, cal.diy, microrealestate, condo, ResidenceCMS, online-rental-property-manager"
+          ],
+          [
+            "Apache-2.0",
+            "3",
+            "Yes",
+            "Yes (permissive)",
+            "No",
+            "Explicit patent grant; must document significant changes",
+            "MicroCommunity, real-estate-management, kamra-pms"
+          ],
+          [
+            "GPL-3.0",
+            "0 (benchmark only)",
+            "Yes",
+            "Distributing modified binaries requires source",
+            "Generally no (distribution-triggered, not SaaS)",
+            "Explicit patent grant & anti-tivoization provisions",
+            "None in this 19-repo sample (reference benchmark)"
+          ],
+          [
+            "AGPL-3.0",
+            "7",
+            "Yes",
+            "No without releasing modified source (or dual license)",
+            "Yes (remote network interaction triggers offer)",
+            "Strongest network copyleft; explicit patent grant",
+            "firefly-iii, docuseal, documenso, snipe-it, cmms, utility-billing, hausverwaltung"
+          ],
+          [
+            "LGPL-3.0",
+            "1",
+            "Yes",
+            "Yes for separate linked apps/modules; core mods open",
+            "No for unmodified library calls; modified LGPL shared",
+            "Library-level copyleft; review module boundaries",
+            "odoo"
+          ],
+          [
+            "OSL-3.0",
+            "2",
+            "Yes",
+            "No for external deployment of Derivative Works",
+            "Yes (external deployment triggers source access)",
+            "Includes patent grant, attribution & warranty disclaimer clauses",
+            "QloApps, qloapps-hotel-booking"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "3-Year Self-Hosted Infrastructure TCO vs Verified Commercial SaaS",
+      "paragraphs": [
+        "Every open-source sales pitch celebrates $0 license fees, yet production software dies without backups, patches, TLS certificates, transactional email deliverability, and human accountability. The comparison below pairs realistic, explicitly illustrative self-hosting infrastructure and engineering labor budgets against verified 2026 commercial SaaS rates.",
+        "Three self-hosted operating tiers are modeled over 36 months. Tier 1 (Lightweight Single-Host) covers a small landlord or boutique operator running a single app like microrealestate, online-rental-property-manager, or actual on one modest VPS with automated offsite backups and 2 hours/month of admin time at an illustrative $75/hour blended rate. Tier 2 (Multi-Service Composable Stack) pairs a core PMS/HOA app (condo, kamra-pms, or cmms) with docuseal and cal.diy across a larger compute node, managed database, monitoring, and 4 hours/month of oversight. Tier 3 (Enterprise ERP / High-Availability) models odoo or MicroCommunity with staging, redundancy, and 10 hours/month of engineering support.",
+        "Look at the break-even reality against verified SaaS prices. Rentec Direct Starter costs $300/year ($900 over 3 years), RunHOA costs $399/year ($1,197 over 3 years), PayHOA costs $588/year ($1,764 over 3 years), Buildium Essential costs $780/year ($2,340 over 3 years), and Neigbrs by Vinteum at 100 units costs $948/year ($2,844 over 3 years). Even a lightly maintained Tier 1 VPS including modest labor costs roughly $2,400/year ($7,200 over 3 years)—showing clearly that self-hosting wins through data ownership, customization, and multi-entity scale rather than raw cash savings for small portfolios."
+      ],
+      "table": {
+        "headers": [
+          "Deployment Option",
+          "License / Software (Yr 1)",
+          "Illustrative Infra + Backups + Email (Yr)*",
+          "Illustrative Maintenance Labor (Yr)*",
+          "Total Year 1 Est.",
+          "3-Year Est. Total",
+          "Primary Value Driver"
+        ],
+        "rows": [
+          [
+            "Tier 1 Self-Host (Single App, VPS)*",
+            "$0",
+            "$600/yr ($50/mo)",
+            "$1,800/yr (2 hr/mo @ $75)",
+            "$2,400",
+            "$7,200",
+            "Full data sovereignty & zero vendor lock-in"
+          ],
+          [
+            "Tier 2 Self-Host (Multi-Service Stack)*",
+            "$0",
+            "$1,800/yr ($150/mo)",
+            "$3,600/yr (4 hr/mo @ $75)",
+            "$5,400",
+            "$16,200",
+            "Composable PMS + e-sign + scheduling + CMMS"
+          ],
+          [
+            "Tier 3 Self-Host (HA ERP / Odoo / HOA)*",
+            "$0",
+            "$4,800/yr ($400/mo)",
+            "$9,000/yr (10 hr/mo @ $75)",
+            "$13,800",
+            "$41,400",
+            "Deep ERP customization & large multi-entity control"
+          ],
+          [
+            "Rentec Direct Starter (SaaS)",
+            "$300/yr",
+            "$0 extra infra",
+            "Minimal user onboarding",
+            "$300",
+            "$900",
+            "Verified low-cost flat landlord starter"
+          ],
+          [
+            "RunHOA Flat Annual (SaaS)",
+            "$399/yr",
+            "$0 extra infra",
+            "Minimal user onboarding",
+            "$399",
+            "$1,197",
+            "Verified flat annual HOA license"
+          ],
+          [
+            "Buildium Essential (SaaS)",
+            "$780/yr",
+            "$0 extra infra",
+            "Minimal user onboarding",
+            "$780",
+            "$2,340",
+            "Verified entry residential PMS"
+          ],
+          [
+            "Neigbrs by Vinteum 100u (SaaS)",
+            "$948/yr",
+            "$0 extra infra",
+            "Minimal user onboarding",
+            "$948",
+            "$2,844",
+            "Verified HOA rate at 100-unit floor"
+          ],
+          [
+            "AppFolio Core 300u Formula (SaaS)‡",
+            "$5,364/yr",
+            "$0 extra infra",
+            "Vendor handles hosting/patching",
+            "$5,364",
+            "$16,092",
+            "Turnkey scaling at 300 × $1.49/mo (check mins)"
+          ],
+          [
+            "RealNex Suite 5 Users (SaaS)‡",
+            "$11,940/yr",
+            "$0 extra infra",
+            "Vendor handles hosting/patching",
+            "$11,940",
+            "$35,820",
+            "5 × $199/user/mo CRE suite benchmark"
+          ]
+        ]
+      },
+      "bullets": [
+        "* All self-hosted compute, backup, email relay, and hourly engineering figures are illustrative planning estimates—replace the $75/hour rate with your actual internal salary or outsourced devops retainer.",
+        "‡ AppFolio Core (300u) and RealNex (5 users) are linear multiplications of verified 2026 published unit/user rates; portfolio minimums and add-on fees may apply.",
+        "Notice the crossover point: self-hosting Tier 2 ($16,200 / 3 yr) reaches approximate cash parity with AppFolio Core at 300 doors ($16,092 / 3 yr)—before counting any payment processing or onboarding services. That means dedicated engineering capacity only turns cash-positive for large portfolios, multi-brand operators, or high-fee CRE/e-signature stacks."
+      ]
+    },
+    {
+      "heading": "Four Practical Composable Stack Architectures",
+      "paragraphs": [
+        "Most successful open-source adopters do not try to force one repository to solve every workflow. Instead, they pair one core vertical repository with two or three mature adjacent repos from our audited list—plus narrow paid APIs where regulation or network effects make DIY unrealistic (such as bank ACH clearing, credit-bureau screening, and OTA channel distribution).",
+        "The architecture table below maps four realistic operating blueprints using only verified repositories from our 2026 registry. For example, replacing paid per-envelope e-signature tools and tour-scheduling seats with docuseal or documenso plus cal.diy often saves real SaaS dollars faster than replacing your core accounting system."
+      ],
+      "table": {
+        "headers": [
+          "Operator Profile",
+          "Core System Repo(s)",
+          "Adjacent Audited Repos",
+          "External Paid APIs Still Required",
+          "Primary Caveat Before Deploying"
+        ],
+        "rows": [
+          [
+            "Small Landlord (5–30 units)",
+            "microrealestate (MIT) or online-rental-property-manager (MIT)",
+            "actual (MIT) or firefly-iii (AGPL-3.0); docuseal (AGPL-3.0)",
+            "ACH/card processor, tenant credit/background screening",
+            "Verify tax export & state security-deposit interest rules manually"
+          ],
+          [
+            "Self-Directed HOA / Regional Firm (50–250+ units)",
+            "condo (MIT), MicroCommunity (Apache-2.0), or hausverwaltung (AGPL-3.0)",
+            "cal.diy (MIT) for board/amenity booking; documenso (AGPL-3.0)",
+            "Dues ACH gateway, certified USPS mail fulfillment",
+            "Assign at least two technical stewards to avoid board-turnover risk"
+          ],
+          [
+            "Independent Hotel / Boutique STR (10–50 keys)",
+            "QloApps (OSL-3.0), kamra-pms (Apache-2.0), or qloapps-hotel-booking (OSL-3.0)",
+            "cal.diy (MIT) for concierge/inspections; cmms (AGPL-3.0)",
+            "Payment acquiring, OTA channel sync, dynamic pricing feed",
+            "Audit OSL-3.0 external-deployment obligations before modifying code"
+          ],
+          [
+            "Commercial / CRE Operations Team",
+            "odoo (LGPL-3.0) + cmms (AGPL-3.0) for facility work orders",
+            "snipe-it (AGPL-3.0) for keys/HVAC assets; utility-billing (AGPL-3.0)",
+            "Commercial banking, investor reporting/waterfall tool if needed",
+            "Keep proprietary Odoo add-ons strictly separated from LGPL-3.0 core"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Production Readiness and 12-Point Migration Checklist",
+      "paragraphs": [
+        "Migrating real tenant PII, homeowner dues ledgers, and signed leases onto self-hosted software raises the stakes far beyond running a home-lab demo. Every item in the 12-point checklist below addresses a failure mode that routinely triggers data loss, silent email bounces, license disputes, or failed tax audits.",
+        "Complete all twelve verifications in a staging deployment using anonymized test data before pointing a production domain or migrating live bank-reconciliation balances. Schedule quarterly backup-restore drills on an isolated test host—an untested backup is indistinguishable from having no backup."
+      ],
+      "table": {
+        "headers": [
+          "#",
+          "Migration Gate",
+          "Action Required",
+          "Verification Method",
+          "Risk If Skipped"
+        ],
+        "rows": [
+          [
+            "1",
+            "SPDX License Review",
+            "Record exact license of core repo & plugins; flag AGPL-3.0 / OSL-3.0",
+            "Written legal sign-off for planned mods",
+            "Forced source disclosure or breach claims"
+          ],
+          [
+            "2",
+            "Double-Entry Accounting Check",
+            "Reconcile test rent roll, trust funds & security deposits",
+            "Trial balance matches CPA template to $0.01",
+            "Audit failure & tax misreporting"
+          ],
+          [
+            "3",
+            "PCI Scope Reduction",
+            "Never store raw card numbers or unencrypted bank routing payloads",
+            "Use tokenized hosted payment checkout",
+            "Payment fraud & regulatory fines"
+          ],
+          [
+            "4",
+            "Automated Encrypted Backups",
+            "Run daily offsite database + uploaded document snapshots",
+            "Execute full restore drill onto clean VPS",
+            "Permanent loss of leases & receipts"
+          ],
+          [
+            "5",
+            "Network & TLS Hardening",
+            "Enforce HTTPS, firewall defaults, SSH keys & fail-safe admin limits",
+            "External port scan & TLS grade check",
+            "Ransomware or exposed tenant PII"
+          ],
+          [
+            "6",
+            "Access Control & MFA",
+            "Separate owner, tenant, accountant, and vendor roles with MFA",
+            "Verify least-privilege view per role",
+            "Unauthorized ledger edits or data leaks"
+          ],
+          [
+            "7",
+            "Email Deliverability",
+            "Configure transactional relay with valid SPF, DKIM, and DMARC",
+            "Test inbox delivery on major mail providers",
+            "Rent invoices & late notices hit spam"
+          ],
+          [
+            "8",
+            "E-Signature Legal Check",
+            "Validate timestamp, IP, consent & tamper-evident archive trail",
+            "Review signed PDF hash & local statutes",
+            "Unenforceable digital lease clauses"
+          ],
+          [
+            "9",
+            "Patching & Dependency Cadence",
+            "Pin container versions & schedule monthly security updates",
+            "Document rollback procedure before upgrades",
+            "Zero-day exploit on internet-facing app"
+          ],
+          [
+            "10",
+            "Data Retention & Export",
+            "Confirm clean CSV/SQL/PDF export independent of running UI",
+            "Test offline archive reading without app",
+            "Lock-in if upstream repo stalls"
+          ],
+          [
+            "11",
+            "Bus-Factor Mitigation",
+            "Keep deployment runbooks & credentials in shared vault for 2+ admins",
+            "Second admin performs restart & restore",
+            "Total lockout when sole volunteer leaves"
+          ],
+          [
+            "12",
+            "Parallel Run Cutover",
+            "Operate legacy spreadsheets/SaaS alongside OSS for 30–60 days",
+            "Zero discrepancy across two rent cycles",
+            "Broken billing day on first of month"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "When NOT to Self-Host Open-Source Property Software",
+      "paragraphs": [
+        "Honest audits tell readers when to walk away. If you manage fewer than 50 residential units, run a volunteer HOA board without dedicated IT staff, or earn higher hourly returns leasing units and negotiating vendor bids than patching containers, paying $25 to $65/month for verified commercial SaaS is overwhelmingly the smarter trade.",
+        "Three specific scenarios justify self-hosting unambiguously: first, regional property software vendors building a differentiated product on top of permissive MIT/Apache-2.0 foundations (such as condo, microrealestate, or kamra-pms); second, hospitality or CRE operators already staffing full-time engineers who want deep odoo/cmms/QloApps integration without scaling per-door taxes; and third, jurisdictions where data-residency mandates or missing local commercial vendors leave self-hosting as the only viable path."
+      ],
+      "bullets": [
+        "Stay on commercial SaaS when total annual software spend is under $2,000 and no paid engineer is already on payroll.",
+        "Pilot adjacent open-source wins first—deploying cal.diy for showing scheduling or docuseal for lease e-signatures captures immediate per-seat savings with far less accounting risk.",
+        "Monitor upstream commit velocity and security advisories quarterly before betting core rent collection on any repository under 200 stars."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many open-source repositories are included in this 2026 audit, and are all license strings verified?",
+      "a": "All 19 repositories are verified verbatim against our 2026 registry, covering 234,629 combined GitHub stars: 6 MIT, 3 Apache-2.0, 7 AGPL-3.0, 2 OSL-3.0, and 1 LGPL-3.0. GPL-3.0 appears in the license matrix only as a comparison benchmark (0 repos in this 19-repo sample)."
+    },
+    {
+      "q": "Why are actual, firefly-iii, cal.diy, docuseal, documenso, and snipe-it included if they are not core PMS apps?",
+      "a": "Because property teams routinely combine them as modular components alongside smaller PMS databases—budget/ledger reconciliation (actual, firefly-iii), showing scheduling (cal.diy), lease signing (docuseal, documenso), and equipment/key asset tracking (snipe-it). Distinguishing them from core vertical PMS tools prevents buyers from deploying an e-signature or finance app expecting native rent-roll management."
+    },
+    {
+      "q": "What is the practical difference between MIT/Apache-2.0 and AGPL-3.0/OSL-3.0 for property software?",
+      "a": "MIT and Apache-2.0 allow you to modify code and operate closed-source commercial SaaS while preserving required notices (Apache-2.0 also grants explicit patent rights). AGPL-3.0 and OSL-3.0 trigger source-code disclosure duties if you modify the software and provide access over a network or deploy Derivative Works externally. Always obtain legal review before modifying AGPL-3.0 or OSL-3.0 repos for commercial hosting."
+    },
+    {
+      "q": "Which open-source repository works best for a small residential landlord?",
+      "a": "microrealestate (MIT, 1,252 stars) is the most widely starred dedicated residential landlord app in our verified list, covering leases, rents, and receipts. Smaller PHP/Symfony alternatives include online-rental-property-manager (MIT, 180 stars) and ResidenceCMS (MIT, 184 stars). Keep in mind that none match turnkey US ACH, credit screening, and 1099 e-filing of paid tools like Buildium or Rentec Direct without custom integration."
+    },
+    {
+      "q": "When does self-hosting actually beat commercial SaaS on 3-year cash cost?",
+      "a": "When factoring realistic cloud compute, automated backups, email relay, and even modest engineering maintenance ($75/hour illustrative), a single-host setup runs roughly $2,400/year ($7,200 / 3 yr) and a multi-service stack runs ~$5,400/year ($16,200 / 3 yr). That exceeds entry SaaS like Rentec Direct ($300/yr) or RunHOA ($399/yr), and only hits rough parity once commercial SaaS invoices climb past $450/month (for example, AppFolio Core near 300 units at ~$5,364/yr or multi-user CRE suites)."
+    },
+    {
+      "q": "Can I use odoo (LGPL-3.0) with proprietary custom real-estate modules?",
+      "a": "LGPL-3.0 generally permits loading separate proprietary modules alongside unmodified LGPL-3.0 core code, while modifications made directly to LGPL-3.0 core files must remain under compatible terms. Because module boundary interactions can be nuanced, confirm architecture details with a software-licensing attorney before selling custom Odoo add-ons."
+    },
+    {
+      "q": "Do open-source hotel PMS tools like QloApps or kamra-pms include live Airbnb and Booking.com sync out of the box?",
+      "a": "No open-source tool replaces certified OTA API partner contracts automatically. While QloApps (OSL-3.0) and qloapps-hotel-booking (OSL-3.0) focus on reservation engines, inventory, and channel-management frameworks, connecting live two-way feeds to major OTAs typically requires paid connector modules, partner verification, or third-party channel managers."
+    },
+    {
+      "q": "What is the safest low-risk way for a property company to start with open-source software?",
+      "a": "Start at the edges instead of replacing your trust accounting ledger on day one. Self-hosting cal.diy (MIT) for showing bookings, docuseal or documenso (AGPL-3.0) for internal lease signatures, or cmms (AGPL-3.0) for maintenance work orders delivers quick operational savings and lets your team verify backup, TLS, and upgrade discipline before touching core rent collections."
+    }
+  ],
+  "sources": [
+    { "label": "Qloapps/QloApps (OSL-3.0, 14,700 stars)", "url": "https://github.com/Qloapps/QloApps" },
+    { "label": "java110/MicroCommunity (Apache-2.0, 976 stars)", "url": "https://github.com/java110/MicroCommunity" },
+    { "label": "open-condo-software/condo (MIT, 440 stars)", "url": "https://github.com/open-condo-software/condo" },
+    { "label": "eevan7a9/real-estate-management (Apache-2.0, 308 stars)", "url": "https://github.com/eevan7a9/real-estate-management" },
+    { "label": "Coderberg/ResidenceCMS (MIT, 184 stars)", "url": "https://github.com/Coderberg/ResidenceCMS" },
+    { "label": "bigprof-software/online-rental-property-manager (MIT, 180 stars)", "url": "https://github.com/bigprof-software/online-rental-property-manager" },
+    { "label": "Kamra-PMS/kamra-pms (Apache-2.0, 145 stars)", "url": "https://github.com/Kamra-PMS/kamra-pms" },
+    { "label": "navariltd/utility-billing (AGPL-3.0, 75 stars)", "url": "https://github.com/navariltd/utility-billing" },
+    { "label": "antonkarasbiz/qloapps-hotel-booking (OSL-3.0, 60 stars)", "url": "https://github.com/antonkarasbiz/qloapps-hotel-booking" },
+    { "label": "fgilde/hausverwaltung (AGPL-3.0, 32 stars)", "url": "https://github.com/fgilde/hausverwaltung" },
+    { "label": "microrealestate/microrealestate (MIT, 1,252 stars)", "url": "https://github.com/microrealestate/microrealestate" },
+    { "label": "firefly-iii/firefly-iii (AGPL-3.0, 25,575 stars)", "url": "https://github.com/firefly-iii/firefly-iii" },
+    { "label": "actualbudget/actual (MIT, 31,034 stars)", "url": "https://github.com/actualbudget/actual" },
+    { "label": "docusealco/docuseal (AGPL-3.0, 19,405 stars)", "url": "https://github.com/docusealco/docuseal" },
+    { "label": "documenso/documenso (AGPL-3.0, 16,183 stars)", "url": "https://github.com/documenso/documenso" },
+    { "label": "Grashjs/cmms (AGPL-3.0, 906 stars)", "url": "https://github.com/Grashjs/cmms" },
+    { "label": "odoo/odoo (LGPL-3.0, 56,670 stars)", "url": "https://github.com/odoo/odoo" },
+    { "label": "grokability/snipe-it (AGPL-3.0, 15,426 stars)", "url": "https://github.com/grokability/snipe-it" },
+    { "label": "calcom/cal.diy (MIT, 51,078 stars)", "url": "https://github.com/calcom/cal.diy" },
+    { "label": "Rentec Direct Pricing (TCO Benchmark)", "url": "https://www.rentecdirect.com/pricing" },
+    { "label": "RunHOA Pricing (TCO Benchmark)", "url": "https://www.runhoa.com/pricing/" },
+    { "label": "Buildium Pricing (TCO Benchmark)", "url": "https://www.buildium.com/pricing/" },
+    { "label": "Neigbrs by Vinteum Pricing (TCO Benchmark)", "url": "https://www.vinteum.io/pricing/" },
+    { "label": "AppFolio Pricing (TCO Benchmark)", "url": "https://www.appfolio.com/pricing" },
+    { "label": "RealNex Pricing (TCO Benchmark)", "url": "https://www.realnex.com/pricing" }
+  ]
+}

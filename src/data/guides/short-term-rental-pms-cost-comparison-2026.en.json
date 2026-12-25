@@ -1,0 +1,310 @@
+{
+  "slug": "short-term-rental-pms-cost-comparison-2026",
+  "title": "Short-Term Rental PMS Cost Comparison (2026): 1 to 50 Listings, Dynamic Pricing Fees & Full-Stack Budgets",
+  "subtitle": "Verified 2026 USD pricing across vacation-rental PMS platforms, channel managers, dynamic pricing engines, noise monitoring, and STR bookkeeping—including exact flat-vs-percentage break-even math.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational software pricing comparison only. All rates reflect verified 2026 published starting USD schedules and may change without notice; confirm live quotes, listing caps, OTA connection fees, direct-booking payment fees, hardware purchases, and contract terms directly with each vendor before subscribing. This guide does not constitute landlord-tenant legal advice, short-term rental zoning or permitting counsel, fair-housing advice, tax advice, accounting advice, occupancy-tax filing guidance, or real-estate brokerage advice. Consult licensed professionals in your jurisdiction before launching or operating vacation rentals.",
+  "sections": [
+    {
+      "heading": "Executive Summary: Why STR Software Costs Compound Faster Than Base PMS Quotes",
+      "paragraphs": [
+        "Short-term rental operators rarely run on a single subscription. Even a modest vacation-rental operation typically combines four separate software layers: a core PMS and channel manager, a dynamic pricing engine, a noise or occupancy monitoring service, and STR-specific bookkeeping or market-research tooling. Evaluating only the base PMS starting price hides 50% to 75% of the actual annual bill.",
+        "Across our 2026 audit of 12 verified commercial STR software platforms, pricing structures diverge sharply by portfolio size and booking revenue. Entry PMS tiers range from $0 to $9/listing/mo up to $330/mo for 10–50 listings. Meanwhile, percentage-based dynamic pricing turns high-ADR listings into major profit leaks once monthly gross bookings cross $1,299 to $1,999 per unit.",
+        "Every dollar figure in this report maps verbatim to verified 2026 vendor rate cards, and every derived portfolio total displays exact multiplication. Where a vendor's rate card does not publish a percentage rate (such as Beyond's post-waiver revenue share) or upper listing-tier price (such as OwnerRez above 5 properties or Lodgix above 7 properties), this guide flags those boundaries explicitly instead of guessing."
+      ],
+      "bullets": [
+        "OwnerRez drops effective per-property cost steeply from $40.00/mo (1 property) down to $17.60/mo (5 properties at $88/mo) with a verified 0% booking fee.",
+        "At 50 listings, Rentals United Pro ($330/mo covering 10–50 listings, $6.60/listing/mo) undercuts Guesty entry ($450.00/mo), iGMS annual promo ($696.00/mo), and iGMS list price ($1,000.00/mo).",
+        "Wheelhouse Flex (1% of bookings, $2.99 minimum) equals Wheelhouse flat $12.99/listing/mo at exactly $1,299/mo in gross bookings, and equals $19.99/listing/mo at $1,999/mo.",
+        "Above $1,449/mo in gross bookings per listing, PriceLabs volume/annual ($14.49/listing/mo) costs less than Wheelhouse Flex 1%—saving $35.51/listing/mo at $5,000/mo revenue.",
+        "Adding Minut monitoring ($5/mo annual or $10/mo expanded per property, hardware separate) plus Clearing bookkeeping (from $75/mo) adds $1,080/yr to $6,900/yr across 3 to 50 listings."
+      ]
+    },
+    {
+      "heading": "Verified 2026 Short-Term Rental Software Rate Cards",
+      "paragraphs": [
+        "The master table below covers core vacation-rental PMS platforms, multi-channel distribution suites, dynamic pricing tools, monitoring software, bookkeeping, and acquisition analytics. Separate annual and monthly pricing columns preserve exact published billing differences where verified.",
+        "Pay close attention to unit semantics: some tools price per listing/property (Guesty entry, iGMS, PriceLabs, Wheelhouse, Minut), others use stepped property bands (OwnerRez up to 5 properties, Lodgix up to 7 properties, Rentals United Pro 10–50 listings), and others publish starting flat tiers (Hospitable, Clearing, Mashvisor, Beyond)."
+      ],
+      "table": {
+        "headers": [
+          "Platform",
+          "Layer / Role",
+          "Billing Model",
+          "Verified Annual Rate",
+          "Verified Monthly Rate",
+          "Verified Tiers, Caps & Notes"
+        ],
+        "rows": [
+          ["Guesty", "PMS / Channel Mgr", "Per-listing (entry)", "$9.00/listing/mo", "$9.00/listing/mo", "Lite / Entry starting from $9/listing/mo; confirm Pro quotes"],
+          ["Hospitable", "PMS / Automation", "Flat tier (starting)", "$25.52/mo (Host)", "$29.00/mo (Host)", "Essentials Free; Pro $51.92/mo; Mogul $87.12/mo (verify listing caps)"],
+          ["OwnerRez", "PMS / Direct Booking", "Stepped flat bands", "$40.00/mo (1 prop)", "$40.00/mo (1 prop)", "1 prop $40, 2 $55, 3 $70, 4 $80, 5 $88/mo; 0% booking fee"],
+          ["iGMS", "PMS / Channel Mgr", "Per-listing", "$13.92/listing/mo", "$20.00/listing/mo", "$20 list price; $13.92 promotional annual rate"],
+          ["Lodgix", "PMS / Booking Engine", "Flat tier", "$79.99/mo (Std.)", "$79.99/mo (Std.)", "Starter $29.99/mo; Standard $79.99/mo up to 7 properties"],
+          ["Rentals United", "Channel Manager", "Flat band (10–50)", "$330.00/mo (Pro)", "$330.00/mo (Pro)", "Pro plan from $330/mo for 10–50 vacation rental listings"],
+          ["PriceLabs", "Dynamic Pricing", "Per-listing", "$14.49/listing/mo", "$19.99/listing/mo", "$19.99 standard; $14.49 volume/annual sample rate"],
+          ["Beyond", "Dynamic Pricing", "Starting fee / rev share", "$30.00/mo (Starter)", "$30.00/mo (Starter)", "Revenue-share pricing waives first $5,000 bookings (verify % rate)"],
+          ["Wheelhouse", "Dynamic Pricing", "Per-listing or 1%", "$12.99/listing/mo", "$19.99/listing/mo", "Flex 1% ($2.99 min) or flat tiers $12.99–$19.99/listing/mo"],
+          ["Minut", "Noise / Monitoring", "Per-property", "$5.00/mo ($60/yr)", "$10.00/mo ($120/yr)", "Single-property $5/mo annual; expanded $10/mo (hardware separate)"],
+          ["Clearing", "STR Bookkeeping", "Flat tier (starting)", "$75.00/mo", "$75.00/mo", "Dedicated STR bookkeeping starting from $75/mo"],
+          ["Mashvisor", "Market Analytics", "Flat tier ladder", "$49.99/mo (Lite)", "$49.99/mo (Lite)", "Published plans: $49.99/mo, $99.99/mo, and $119.99/mo"]
+        ]
+      }
+    },
+    {
+      "heading": "Monthly Cost Ladder: 1, 2, 3, 5, 15, and 50 Listings",
+      "paragraphs": [
+        "Scaling a vacation-rental portfolio changes which PMS delivers the lowest base software cost. Between 1 and 5 listings, Guesty's Lite entry rate ($9.00/listing/mo) and Hospitable's starting tiers (Essentials Free, Host $25.52/mo annual) lead on headline cost, while OwnerRez ($40 to $88/mo for 1–5 properties) charges more upfront in exchange for a verified 0% booking fee and robust direct-booking controls.",
+        "Between 10 and 50 listings, per-listing pricing accelerates sharply while flat band pricing flattens out. Rentals United Pro ($330/mo for 10–50 listings) does not make sense under 10 listings, sits near parity with iGMS list pricing at 15 listings ($330.00 vs. $300.00), and dominates by 50 listings ($330.00/mo vs. $696.00/mo iGMS annual promo and $1,000.00/mo iGMS list price). Remember that Rentals United is primarily a channel manager; confirm whether you need an additional PMS layer for housekeeping or owner accounting."
+      ],
+      "table": {
+        "headers": [
+          "Platform / Pricing Track",
+          "1 Listing",
+          "2 Listings",
+          "3 Listings",
+          "5 Listings",
+          "15 Listings",
+          "50 Listings"
+        ],
+        "rows": [
+          ["OwnerRez Core (0% booking fee)", "$40.00 ($40.00/L)", "$55.00 ($27.50/L)", "$70.00 ($23.33/L)", "$88.00 ($17.60/L)", "Use vendor calculator*", "Use vendor calculator*"],
+          ["Guesty Lite / Entry ($9.00/L)", "$9.00 ($9.00/L)", "$18.00 ($9.00/L)", "$27.00 ($9.00/L)", "$45.00 ($9.00/L)", "$135.00 ($9.00/L)", "$450.00 ($9.00/L)"],
+          ["iGMS Annual Promo ($13.92/L)", "$13.92 ($13.92/L)", "$27.84 ($13.92/L)", "$41.76 ($13.92/L)", "$69.60 ($13.92/L)", "$208.80 ($13.92/L)", "$696.00 ($13.92/L)"],
+          ["iGMS List Monthly ($20.00/L)", "$20.00 ($20.00/L)", "$40.00 ($20.00/L)", "$60.00 ($20.00/L)", "$100.00 ($20.00/L)", "$300.00 ($20.00/L)", "$1,000.00 ($20.00/L)"],
+          ["Lodgix (Starter / <=7 props)", "$29.99 (Starter)", "$79.99 ($40.00/L)", "$79.99 ($26.66/L)", "$79.99 ($16.00/L)", "Above 7-prop cap*", "Above 7-prop cap*"],
+          ["Rentals United Pro (10–50L)", "Below 10-L floor", "Below 10-L floor", "Below 10-L floor", "Below 10-L floor", "$330.00 ($22.00/L)", "$330.00 ($6.60/L)"],
+          ["PriceLabs Vol. / Annual ($14.49/L)", "$14.49 ($14.49/L)", "$28.98 ($14.49/L)", "$43.47 ($14.49/L)", "$72.45 ($14.49/L)", "$217.35 ($14.49/L)", "$724.50 ($14.49/L)"],
+          ["PriceLabs Standard ($19.99/L)", "$19.99 ($19.99/L)", "$39.98 ($19.99/L)", "$59.97 ($19.99/L)", "$99.95 ($19.99/L)", "$299.85 ($19.99/L)", "$999.50 ($19.99/L)"],
+          ["Wheelhouse Flat Range ($12.99–$19.99/L)", "$12.99–$19.99", "$25.98–$39.98", "$38.97–$59.97", "$64.95–$99.95", "$194.85–$299.85", "$649.50–$999.50"],
+          ["Minut Single-Prop Ann. ($5.00/L)", "$5.00 ($5.00/L)", "$10.00 ($5.00/L)", "$15.00 ($5.00/L)", "$25.00 ($5.00/L)", "$75.00 ($5.00/L)", "$250.00 ($5.00/L)"],
+          ["Minut Expanded ($10.00/L)", "$10.00 ($10.00/L)", "$20.00 ($10.00/L)", "$30.00 ($10.00/L)", "$50.00 ($10.00/L)", "$150.00 ($10.00/L)", "$500.00 ($10.00/L)"]
+        ]
+      }
+    },
+    {
+      "heading": "Annualized STR Software Spend & Starting Flat-Tier Benchmarks",
+      "paragraphs": [
+        "Short-term rental revenue is seasonal, whereas SaaS billing runs continuously for 12 months. Evaluating annualized figures protects off-season cash flow when winter or shoulder-month bookings dip sharply.",
+        "Hospitable's verified starting annual tiers provide a clear benchmark for lean host automation: Essentials Free ($0/yr), Host $25.52/mo ($306.24/yr; monthly Host $29.00/mo = $348.00/yr), Professional $51.92/mo ($623.04/yr), and Mogul $87.12/mo ($1,045.44/yr). Because included property counts vary by Hospitable tier, confirm exact unit limits before comparing Mogul directly to a 15- or 50-listing per-unit quote."
+      ],
+      "table": {
+        "headers": [
+          "Platform / Pricing Track",
+          "1 Listing / Yr",
+          "2 Listings / Yr",
+          "3 Listings / Yr",
+          "5 Listings / Yr",
+          "15 Listings / Yr",
+          "50 Listings / Yr"
+        ],
+        "rows": [
+          ["OwnerRez Core (0% booking fee)", "$480.00", "$660.00", "$840.00", "$1,056.00", "Quote required*", "Quote required*"],
+          ["Guesty Lite / Entry ($9.00/L)", "$108.00", "$216.00", "$324.00", "$540.00", "$1,620.00", "$5,400.00"],
+          ["iGMS Annual Promo ($13.92/L)", "$167.04", "$334.08", "$501.12", "$835.20", "$2,505.60", "$8,352.00"],
+          ["iGMS List Monthly ($20.00/L)", "$240.00", "$480.00", "$720.00", "$1,200.00", "$3,600.00", "$12,000.00"],
+          ["Lodgix (Starter / <=7 props)", "$359.88", "$959.88", "$959.88", "$959.88", "Quote required*", "Quote required*"],
+          ["Rentals United Pro (10–50L)", "Below floor", "Below floor", "Below floor", "Below floor", "$3,960.00", "$3,960.00"],
+          ["PriceLabs Vol. / Annual ($14.49/L)", "$173.88", "$347.76", "$521.64", "$869.40", "$2,608.20", "$8,694.00"],
+          ["PriceLabs Standard ($19.99/L)", "$239.88", "$479.76", "$719.64", "$1,199.40", "$3,598.20", "$11,994.00"],
+          ["Wheelhouse Flat Low ($12.99/L)", "$155.88", "$311.76", "$467.64", "$779.40", "$2,338.20", "$7,794.00"],
+          ["Minut Single-Prop Ann. ($5.00/L)", "$60.00", "$120.00", "$180.00", "$300.00", "$900.00", "$3,000.00"],
+          ["Minut Expanded ($10.00/L)", "$120.00", "$240.00", "$360.00", "$600.00", "$1,800.00", "$6,000.00"]
+        ]
+      }
+    },
+    {
+      "heading": "OwnerRez Marginal Tier Economics: Watching Per-Unit Cost Drop",
+      "paragraphs": [
+        "OwnerRez publishes one of the clearest declining-unit-price ladders in the short-term rental category, paired with a verified 0% booking fee. Inspecting marginal add-on pricing explains why hosts who start at 1 property feel a steep entry cost ($40.00/mo), while hosts growing to 5 properties experience steadily shrinking incremental software spend.",
+        "Adding a second or third property costs $15.00/mo each; adding a fourth drops to $10.00/mo; adding a fifth drops further to $8.00/mo—less than Guesty's $9.00/listing/mo entry rate on a marginal basis. We stop this verified schedule at 5 properties because higher counts should be pulled directly from OwnerRez's live pricing calculator rather than extrapolated."
+      ],
+      "table": {
+        "headers": [
+          "Property Count",
+          "Verified Monthly Total",
+          "Annualized Total",
+          "Effective $/Property/Mo",
+          "Marginal Cost of Added Property",
+          "Booking Fee"
+        ],
+        "rows": [
+          ["1 Property", "$40.00", "$480.00", "$40.00/prop/mo", "$40.00/mo (base)", "0%"],
+          ["2 Properties", "$55.00", "$660.00", "$27.50/prop/mo", "+$15.00/mo", "0%"],
+          ["3 Properties", "$70.00", "$840.00", "$23.33/prop/mo", "+$15.00/mo", "0%"],
+          ["4 Properties", "$80.00", "$960.00", "$20.00/prop/mo", "+$10.00/mo", "0%"],
+          ["5 Properties", "$88.00", "$1,056.00", "$17.60/prop/mo", "+$8.00/mo", "0%"]
+        ]
+      }
+    },
+    {
+      "heading": "Dynamic Pricing: Flat Per-Listing vs. Percentage Revenue Share",
+      "paragraphs": [
+        "Dynamic pricing creates the widest hidden cost swing in vacation-rental tech. Low-season cabins, newly launched urban studios, or properties with modest monthly gross bookings often look attractive under Wheelhouse's Flex 1% plan ($2.99 minimum per listing). High-grossing vacation homes turn that same 1% into a heavy recurring tax on top-line revenue—often 3x to 8x more than a flat subscription.",
+        "Three exact break-even revenues govern flat-versus-Flex decisions: $299/mo clears Wheelhouse's $2.99 minimum floor; $1,299/mo ties Wheelhouse's $12.99 flat entry tier; $1,449/mo ties PriceLabs' $14.49 volume/annual rate; and $1,999/mo ties both Wheelhouse's $19.99 flat tier and PriceLabs' $19.99 standard rate. Beyond publishes a $30/mo starting software fee and discloses that revenue-share pricing waives the first $5,000 in bookings; because the post-waiver percentage is not published on our verified rate card, verify that exact rate directly with Beyond before modeling high-revenue homes."
+      ],
+      "table": {
+        "headers": [
+          "Illustrative Monthly Gross Revenue / Listing",
+          "Wheelhouse Flex 1% ($2.99 min)",
+          "vs. WH Flat $12.99 (Monthly Diff.)",
+          "vs. PriceLabs Ann. $14.49 (Diff.)",
+          "vs. PL Std / WH $19.99 (Diff.)",
+          "Flex Annualized Cost / Listing",
+          "Beyond Note"
+        ],
+        "rows": [
+          ["$250/mo", "$2.99 (floor)", "-$10.00 (Flex cheaper)", "-$11.50 (Flex cheaper)", "-$17.00 (Flex cheaper)", "$35.88/yr", "Within $5,000 waiver*"],
+          ["$299/mo (floor break-even)", "$2.99", "-$10.00 (Flex cheaper)", "-$11.50 (Flex cheaper)", "-$17.00 (Flex cheaper)", "$35.88/yr", "Within $5,000 waiver*"],
+          ["$500/mo", "$5.00", "-$7.99 (Flex cheaper)", "-$9.49 (Flex cheaper)", "-$14.99 (Flex cheaper)", "$60.00/yr", "Within $5,000 waiver*"],
+          ["$1,000/mo", "$10.00", "-$2.99 (Flex cheaper)", "-$4.49 (Flex cheaper)", "-$9.99 (Flex cheaper)", "$120.00/yr", "Within $5,000 waiver*"],
+          ["$1,299/mo (WH $12.99 tie)", "$12.99", "$0.00 (exact tie)", "-$1.50 (Flex cheaper)", "-$7.00 (Flex cheaper)", "$155.88/yr", "Within $5,000 waiver*"],
+          ["$1,449/mo (PL $14.49 tie)", "$14.49", "+$1.50 (Flat cheaper)", "$0.00 (exact tie)", "-$5.50 (Flex cheaper)", "$173.88/yr", "Within $5,000 waiver*"],
+          ["$1,999/mo ($19.99 tie)", "$19.99", "+$7.00 (Flat cheaper)", "+$5.50 (Flat cheaper)", "$0.00 (exact tie)", "$239.88/yr", "Within $5,000 waiver*"],
+          ["$2,500/mo", "$25.00", "+$12.01 (Flat cheaper)", "+$10.51 (Flat cheaper)", "+$5.01 (Flat cheaper)", "$300.00/yr", "Within $5,000 waiver*"],
+          ["$3,500/mo", "$35.00", "+$22.01 (Flat cheaper)", "+$20.51 (Flat cheaper)", "+$15.01 (Flat cheaper)", "$420.00/yr", "Within $5,000 waiver*"],
+          ["$5,000/mo", "$50.00", "+$37.01 (Flat cheaper)", "+$35.51 (Flat cheaper)", "+$30.01 (Flat cheaper)", "$600.00/yr", "At $5,000 waiver threshold*"],
+          ["$7,500/mo", "$75.00", "+$62.01 (Flat cheaper)", "+$60.51 (Flat cheaper)", "+$55.01 (Flat cheaper)", "$900.00/yr", "Above $5,000 — verify % rate*"],
+          ["$10,000/mo", "$100.00", "+$87.01 (Flat cheaper)", "+$85.51 (Flat cheaper)", "+$80.01 (Flat cheaper)", "$1,200.00/yr", "Above $5,000 — verify % rate*"]
+        ]
+      }
+    },
+    {
+      "heading": "Full-Stack Add-On Checklist: Beyond the Base PMS Invoice",
+      "paragraphs": [
+        "Most short-term rental operators underestimate total stack cost because operational software purchases happen one pain point at a time—first a channel manager, then dynamic pricing, then noise alerts after a guest complaint, then bookkeeping at tax season. Use this checklist to budget the full annual stack before committing."
+      ],
+      "table": {
+        "headers": [
+          "Stack Layer / Fee Type",
+          "Verified 2026 Rate Card Figure",
+          "Pricing Trigger",
+          "Items to Verify Directly With Vendor"
+        ],
+        "rows": [
+          ["Dynamic Pricing", "PriceLabs $14.49 vol./ann. or $19.99 std.; Wheelhouse $12.99–$19.99 flat or 1% ($2.99 min); Beyond $30/mo starter ($5,000 booking waiver)", "Per listing or % gross booking", "Exact post-waiver % on Beyond, multi-market data packs, and seasonal pausing rules"],
+          ["Noise & Occupancy Monitoring", "Minut $5/mo ($60/yr) single-property annual plan; $10/mo ($120/yr) expanded", "Per monitored property", "Upfront sensor hardware purchase, shipping, replacement battery policy, and cellular fallback"],
+          ["STR Bookkeeping & Trust Rec.", "Clearing starting from $75/mo ($900/yr)", "Flat starting tier (scales by scope)", "Property count limits, owner-statement automation, and compatibility with your CPA workflow"],
+          ["Acquisition & Market Analytics", "Mashvisor $49.99/mo, $99.99/mo, and $119.99/mo published plans", "Account subscription", "Usually needed during deal underwriting rather than permanent recurring property operations"],
+          ["Direct-Booking Payments & Fees", "OwnerRez verified 0% booking fee; other PMS booking/gateway fees vary", "Per direct reservation", "Card processing %, chargeback fees, damage-deposit hold fees, and Stripe/processor payout timing"],
+          ["OTA Commissions & Markup Rules", "Not controlled by PMS rate card (verify per channel)", "Per OTA booking", "Host-only vs. split-fee models on Airbnb/Vrbo/Booking.com when connecting via API channel manager"],
+          ["Onboarding, SMS & AI Inbox", "Not listed on verified entry rate cards (verify directly)", "Account or per message", "One-time migration fees, SMS/WhatsApp message quotas, and paid AI auto-reply tiers"]
+        ]
+      }
+    },
+    {
+      "heading": "Three Worked STR Portfolio Scenarios (Exact Arithmetic)",
+      "paragraphs": [
+        "The three worked budgets below evaluate realistic operating stacks at 3, 15, and 50 listings. Every figure comes straight from verified 2026 published rate cards with explicit assumptions for illustrative gross booking revenue when modeling Wheelhouse Flex 1%."
+      ],
+      "bullets": [
+        "Scenario A — 3-Listing Self-Managing Host: Core PMS options include Guesty Lite entry (3 × $9.00 = $27.00/mo, $324.00/yr), iGMS annual promo (3 × $13.92 = $41.76/mo, $501.12/yr; list price 3 × $20.00 = $60.00/mo, $720.00/yr), OwnerRez Core 3-property band ($70.00/mo, $840.00/yr, 0% booking fee), and Lodgix up to 7 properties ($79.99/mo, $959.88/yr). Full Stack 1 (OwnerRez $70.00 + PriceLabs volume/annual 3 × $14.49 = $43.47 + Minut annual 3 × $5.00 = $15.00 + Clearing $75.00) totals $203.47/mo ($2,441.64/yr). Full Stack 2 (Guesty entry $27.00 + PriceLabs standard 3 × $19.99 = $59.97 + Minut expanded 3 × $10.00 = $30.00 + Clearing $75.00) totals $191.97/mo ($2,303.64/yr). Notice that Clearing bookkeeping alone represents 36.9% to 39.1% of the entire 3-listing stack—so hosts comfortable handling spreadsheets until listing 5 can defer $900.00/yr.",
+        "Scenario B — 15-Listing Boutique Co-Host / Manager: Core base choices are Guesty Lite entry (15 × $9.00 = $135.00/mo, $1,620.00/yr), iGMS annual promo (15 × $13.92 = $208.80/mo, $2,505.60/yr; list $300.00/mo, $3,600.00/yr), or Rentals United Pro ($330.00/mo, $3,960.00/yr, $22.00/listing/mo). Dynamic pricing adds $194.85/mo on Wheelhouse flat low (15 × $12.99), $217.35/mo on PriceLabs annual (15 × $14.49), or $299.85/mo on PriceLabs standard (15 × $19.99). If each listing averages $1,000/mo gross revenue ($15,000/mo portfolio), Wheelhouse Flex 1% costs $150.00/mo ($1,800.00/yr)—cheaper than flat. If each listing averages $3,000/mo ($45,000/mo portfolio), Wheelhouse Flex 1% jumps to $450.00/mo ($5,400.00/yr). Stack A (iGMS annual $208.80 + PriceLabs annual $217.35 + Minut annual 15 × $5.00 = $75.00 + Clearing $75.00) = $576.15/mo ($6,913.80/yr). Stack B (Rentals United Pro $330.00 + Wheelhouse Flex at $45,000 rev $450.00 + Minut expanded 15 × $10.00 = $150.00 + Clearing $75.00) = $1,005.00/mo ($12,060.00/yr). Replacing Flex with PriceLabs annual inside Stack B drops it to $772.35/mo ($9,268.20/yr), saving $232.65/mo ($2,791.80/yr).",
+        "Scenario C — 50-Listing Multi-Market Operator: Flat band pricing wins decisively at the top of the 10–50 range. Rentals United Pro stays at $330.00/mo ($3,960.00/yr, $6.60/listing/mo)—saving $120.00/mo ($1,440.00/yr) versus Guesty entry (50 × $9.00 = $450.00/mo), $366.00/mo ($4,392.00/yr) versus iGMS annual promo ($696.00/mo), and $670.00/mo ($8,040.00/yr) versus iGMS list price ($1,000.00/mo). On dynamic pricing, suppose all 50 listings average $4,000/mo gross revenue ($200,000/mo portfolio): Wheelhouse Flex 1% costs $2,000.00/mo ($24,000.00/yr), compared with $649.50/mo ($7,794.00/yr) on Wheelhouse flat $12.99 or $724.50/mo ($8,694.00/yr) on PriceLabs annual $14.49—a $1,350.50/mo ($16,206.00/yr) swing on dynamic pricing alone. Minut adds $250.00/mo ($3,000.00/yr) at $5/property annual or $500.00/mo ($6,000.00/yr) at $10/property expanded."
+      ],
+      "table": {
+        "headers": [
+          "Stack Configuration",
+          "Scenario A (3 Listings)",
+          "Scenario B (15 Listings)",
+          "Scenario C (50 Listings)",
+          "Primary Cost Driver"
+        ],
+        "rows": [
+          ["Core PMS: Guesty Lite Entry ($9.00/L)", "$27.00/mo ($324.00/yr)", "$135.00/mo ($1,620.00/yr)", "$450.00/mo ($5,400.00/yr)", "Linear per listing"],
+          ["Core PMS: iGMS Ann. Promo ($13.92/L)", "$41.76/mo ($501.12/yr)", "$208.80/mo ($2,505.60/yr)", "$696.00/mo ($8,352.00/yr)", "List price is $20/L"],
+          ["Core Channel Mgr: Rentals United Pro", "Below 10-L floor", "$330.00/mo ($3,960.00/yr)", "$330.00/mo ($3,960.00/yr)", "Drops to $6.60/L at 50L"],
+          ["Pricing: PriceLabs Vol./Ann. ($14.49/L)", "$43.47/mo ($521.64/yr)", "$217.35/mo ($2,608.20/yr)", "$724.50/mo ($8,694.00/yr)", "Predictable flat scaling"],
+          ["Pricing: Wheelhouse Flat Low ($12.99/L)", "$38.97/mo ($467.64/yr)", "$194.85/mo ($2,338.20/yr)", "$649.50/mo ($7,794.00/yr)", "Lowest verified flat rate"],
+          ["Monitoring: Minut Ann. ($5.00/L)", "$15.00/mo ($180.00/yr)", "$75.00/mo ($900.00/yr)", "$250.00/mo ($3,000.00/yr)", "Hardware billed separately"],
+          ["Bookkeeping: Clearing (starting)", "$75.00/mo ($900.00/yr)", "$75.00/mo ($900.00/yr)", "Confirm 50-L scope quote", "Dominates sub-5L budgets"],
+          ["Full Stack (OwnerRez + PL + Minut + Clr.)", "$203.47/mo ($2,441.64/yr)", "Quote OwnerRez above 5L", "Quote OwnerRez above 5L", "0% booking fee base"],
+          ["Full Stack (iGMS Ann + PL Ann + Minut + Clr.)", "$175.23/mo ($2,102.76/yr)", "$576.15/mo ($6,913.80/yr)", "$1,745.50/mo* (excl. Clr. uplift)", "Balanced mid-market stack"]
+        ]
+      }
+    },
+    {
+      "heading": "Open-Source Hospitality & STR Alternatives",
+      "paragraphs": [
+        "Boutique hoteliers, serviced-apartment groups, and technically staffed operators sometimes consider open-source reservation engines to avoid per-room or per-listing license fees. Unlike simple direct-booking websites, however, vacation-rental operators rely heavily on reliable two-way calendar and rate synchronization with major OTAs—an area where commercial API partnerships carry real engineering value.",
+        "Open-source systems reduce recurring license bills to $0, but operators must budget server hosting, security patching, payment-gateway integration, and potential channel-manager middleware. Verify license obligations (especially OSL-3.0) if you plan to modify code and redistribute it as a hosted service for external property owners."
+      ],
+      "table": {
+        "headers": [
+          "Repository",
+          "License",
+          "Verified Stars",
+          "Published Focus",
+          "Practical Fit & Key Caveat"
+        ],
+        "rows": [
+          ["QloApps", "OSL-3.0", "14,700", "Hotel PMS & direct online reservation engine", "Strong for boutique hotels/single-site stays; verify paid OTA connectors"],
+          ["kamra-pms", "Apache-2.0", "145", "No-per-room hotel PMS, front desk & folios", "Permissive license; smaller community requires internal technical support"],
+          ["qloapps-hotel-booking", "OSL-3.0", "60", "Hotel PMS with booking engine & inventory", "Confirm active maintenance cadence before production deployments"]
+        ]
+      }
+    },
+    {
+      "heading": "Buyer Playbook: Avoiding Margin Leaks in STR Software",
+      "paragraphs": [
+        "Vacation-rental margins absorb multiple platform commissions before software is even billed. Treat software architecture as a deliberate annual budget exercise using four discipline checks."
+      ],
+      "bullets": [
+        "Separate high-ADR and low-ADR properties when pricing dynamically: Where a vendor permits per-listing plan switching, keep seasonal or off-peak units under $1,299/mo gross on percentage Flex pricing (Wheelhouse 1%, $2.99 min) and lock year-round performers above $1,449–$1,999/mo onto flat pricing ($12.99–$19.99/listing/mo).",
+        "Always check direct-booking fees alongside monthly PMS fees: OwnerRez verifies a 0% booking fee, which quickly offsets its higher 1–3 property base fee once direct reservations scale.",
+        "Audit promotional vs. standard renewal rates: iGMS lists a $13.92/property/mo promotional annual rate alongside a $20.00/property/mo list price—a $3,648.00/yr gap across 50 listings if a promotion expires at renewal.",
+        "Budget hardware, bookkeeping, and onboarding separately: Minut monitoring rates ($5/mo annual or $10/mo expanded) exclude physical sensors, and Clearing ($75/mo starting) scales with operational complexity. Capture written renewal caps before migrating active calendars."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which short-term rental PMS is cheapest for 1 to 5 listings in 2026?",
+      "a": "Among verified commercial rate cards, Hospitable offers an Essentials Free tier (with Host starting at $25.52/mo annual), and Guesty Lite/Entry starts from $9.00/listing/mo ($9.00 for 1 listing, $45.00 for 5 listings). iGMS annual promo runs $13.92/listing/mo ($69.60 for 5 listings). OwnerRez costs more upfront ($40/mo for 1 property, $88/mo for 5) but guarantees a 0% booking fee."
+    },
+    {
+      "q": "At what monthly booking revenue does flat dynamic pricing beat Wheelhouse Flex 1%?",
+      "a": "Wheelhouse Flex charges 1% of bookings with a $2.99 minimum (cleared at $299/mo revenue). Flex equals Wheelhouse's $12.99 flat tier at exactly $1,299/mo in gross bookings, equals PriceLabs' $14.49 volume/annual rate at $1,449/mo, and equals $19.99 flat pricing (Wheelhouse upper flat or PriceLabs standard) at $1,999/mo. Above those revenue points, flat pricing saves money every month."
+    },
+    {
+      "q": "How does Beyond's revenue-share waiver compare to flat-fee pricing tools?",
+      "a": "Beyond's verified 2026 pricing note confirms a $30/mo starting software fee and states that revenue-share pricing waives the first $5,000 in bookings. Because Beyond does not display a single universal post-waiver percentage on our verified rate card, confirm the exact percentage for your market directly with Beyond and compare total annual fees against PriceLabs ($173.88–$239.88/listing/yr) or Wheelhouse flat ($155.88–$239.88/listing/yr)."
+    },
+    {
+      "q": "Why does Rentals United Pro ($330/mo) become economical only at larger listing counts?",
+      "a": "Rentals United Pro covers 10 to 50 vacation-rental listings from $330/mo ($3,960/yr). Below 10 listings it does not fit the band; at 15 listings it equals $22.00/listing/mo (more than Guesty entry at $9.00/L or iGMS promo at $13.92/L); by 50 listings it drops to $6.60/listing/mo—beating Guesty entry ($450/mo) by $120/mo and iGMS list ($1,000/mo) by $670/mo."
+    },
+    {
+      "q": "How does OwnerRez scale across 1 to 5 properties, and what about 15 or 50?",
+      "a": "Verified 2026 OwnerRez Core pricing is $40/mo for 1 property, $55 for 2, $70 for 3, $80 for 4, and $88/mo for 5 properties—all with a 0% booking fee. Effective per-property cost falls from $40.00/mo down to $17.60/mo, with the fifth property adding only $8.00/mo. For 15 or 50 listings, run your exact count through OwnerRez's live pricing calculator rather than extrapolating."
+    },
+    {
+      "q": "Does Minut's $5/mo or $10/mo pricing include physical noise-monitoring hardware?",
+      "a": "The verified subscription rate covers software monitoring plans ($5/mo billed annually at $60/yr single-property, or $10/mo expanded at $120/yr). Sensor hardware pricing, shipping, and multi-sensor home coverage should be confirmed directly on Minut's live checkout page before budgeting deployment across 15 or 50 properties."
+    },
+    {
+      "q": "When is dedicated STR bookkeeping like Clearing ($75/mo starting) worth adding?",
+      "a": "At 1 to 3 self-owned properties, $75/mo ($900/yr) can exceed your core PMS bill—representing nearly 37%–39% of our 3-listing worked stack. Once you manage third-party owner funds (such as 10–15+ co-hosted listings), track multi-channel OTA payouts, or reconcile cleaning pass-throughs for tax reporting, dedicated STR bookkeeping pays back quickly in reduced CPA cleanup fees."
+    },
+    {
+      "q": "Do STR PMS tools handle local short-term rental permits, zoning, or occupancy tax filings automatically?",
+      "a": "No. While some platforms include tax-line calculators or remittance reporting exports, legal compliance with municipal STR zoning, licensing caps, HOA restrictions, and state occupancy-tax filings remains the operator's responsibility. Confirm local ordinances and consult a qualified attorney or CPA before listing properties."
+    }
+  ],
+  "sources": [
+    { "label": "Guesty Official Pricing", "url": "https://www.guesty.com/pricing/" },
+    { "label": "Hospitable Official Pricing", "url": "https://www.hospitable.com/pricing/" },
+    { "label": "OwnerRez Official Pricing", "url": "https://www.ownerrez.com/pricing" },
+    { "label": "iGMS Official Pricing", "url": "https://www.igms.com/pricing/" },
+    { "label": "Lodgix Official Pricing", "url": "https://www.lodgix.com/pricing/" },
+    { "label": "Rentals United Official Pricing", "url": "https://rentalsunited.com/pricing/" },
+    { "label": "PriceLabs Official Pricing", "url": "https://hello.pricelabs.co/pricing/" },
+    { "label": "Beyond Official Pricing", "url": "https://www.beyondpricing.com/pricing" },
+    { "label": "Wheelhouse Official Pricing", "url": "https://www.usewheelhouse.com/pricing" },
+    { "label": "Minut Official Pricing", "url": "https://www.minut.com/pricing" },
+    { "label": "Clearing Official Pricing", "url": "https://www.getclearing.co/pricing" },
+    { "label": "Mashvisor Official Pricing", "url": "https://www.mashvisor.com/pricing" },
+    { "label": "QloApps Open-Source Repository (OSL-3.0)", "url": "https://github.com/Qloapps/QloApps" },
+    { "label": "kamra-pms Open-Source Repository (Apache-2.0)", "url": "https://github.com/Kamra-PMS/kamra-pms" }
+  ]
+}

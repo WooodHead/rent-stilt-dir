@@ -1,0 +1,2532 @@
+{
+  "verifiedDate": "2026-12-25",
+  "items": [
+    {
+      "slug": "appfolio",
+      "name": "AppFolio",
+      "url": "https://www.appfolio.com",
+      "pricingUrl": "https://www.appfolio.com/pricing",
+      "cat": "pms-residential",
+      "desc": "Ditch yesterday\u2019s property management software. Learn how the AppFolio Performance Platform helps you deliver more value for residents, owners, and investors.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_door",
+        "planName": "Core",
+        "annualMonthly": 1.49,
+        "monthlyRate": 1.49,
+        "note": "Verified $1.49/unit/mo Core, $3.20 Plus, $5.00 Max; portfolio minimums apply.",
+        "sourceUrl": "https://www.appfolio.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "buildium",
+      "name": "Buildium",
+      "url": "https://www.buildium.com",
+      "pricingUrl": "https://www.buildium.com/pricing/",
+      "cat": "pms-residential",
+      "desc": "Property management software built to keep property managers ahead of what&#039;s next. Control day-to-day tasks, offer top app experiences, and uncover new revenue.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Essential",
+        "annualMonthly": 65,
+        "monthlyRate": 65,
+        "bands": [
+          {
+            "upTo": 150,
+            "annualMonthly": 65,
+            "monthlyRate": 65
+          },
+          {
+            "upTo": 500,
+            "annualMonthly": 202,
+            "monthlyRate": 202
+          },
+          {
+            "upTo": 5000,
+            "annualMonthly": 420,
+            "monthlyRate": 420
+          }
+        ],
+        "note": "Screenshot verified: Essential $65/mo, Growth $202/mo, Premium $420/mo starting rates.",
+        "sourceUrl": "https://www.buildium.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "doorloop",
+      "name": "DoorLoop",
+      "url": "https://www.doorloop.com",
+      "pricingUrl": "https://www.doorloop.com/pricing",
+      "cat": "pms-residential",
+      "desc": "DoorLoop is the highest rated rental property management software that helps screen tenants, collect rent, manage accounting, &amp; more.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "DoorLoop One",
+        "annualMonthly": 199,
+        "monthlyRate": 199,
+        "note": "Screenshot verified: $199/mo for up to 10 units billed annually.",
+        "sourceUrl": "https://www.doorloop.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "rentec-direct",
+      "name": "Rentec Direct",
+      "url": "https://www.rentecdirect.com",
+      "pricingUrl": "https://www.rentecdirect.com/pricing",
+      "cat": "pms-residential",
+      "desc": "The highest-rated software for landlords & property managers. Rentec Direct\u00ae includes free ACH payments, wholesale tenant screening, and 5-star US-based support.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Rentec Starter",
+        "annualMonthly": 25,
+        "monthlyRate": 25,
+        "note": "Verified flat $25/mo starter rate on Rentec Direct pricing page.",
+        "sourceUrl": "https://www.rentecdirect.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "tenantcloud",
+      "name": "TenantCloud",
+      "url": "https://www.tenantcloud.com",
+      "pricingUrl": "https://www.tenantcloud.com/pricing",
+      "cat": "pms-residential",
+      "desc": "All-in-one property management software for landlords and property managers. Collect rent online, screen tenants, and manage maintenance. Start free.",
+      "model": "freemium",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Starter / Essentials",
+        "annualMonthly": 12.42,
+        "monthlyRate": 15,
+        "bands": [
+          {
+            "upTo": 10,
+            "annualMonthly": 0,
+            "monthlyRate": 0
+          },
+          {
+            "upTo": 50,
+            "annualMonthly": 12.42,
+            "monthlyRate": 15
+          },
+          {
+            "upTo": 5000,
+            "annualMonthly": 16.58,
+            "monthlyRate": 18
+          }
+        ],
+        "freeTier": true,
+        "note": "Screenshot verified: Free $0, Essentials $12.42/mo, Pro $16.58/mo starting annual rates.",
+        "sourceUrl": "https://www.tenantcloud.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "turbotenant",
+      "name": "TurboTenant",
+      "url": "https://www.turbotenant.com",
+      "pricingUrl": "https://www.turbotenant.com/pricing/",
+      "cat": "pms-residential",
+      "desc": "Over 1M landlords trust TurboTenant for rental property management. Whether you self-manage or want full-service, we have a solution for you.",
+      "model": "freemium",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Essentials",
+        "annualMonthly": 12.42,
+        "monthlyRate": 12.42,
+        "bands": [
+          {
+            "upTo": 5,
+            "annualMonthly": 0,
+            "monthlyRate": 0
+          },
+          {
+            "upTo": 50,
+            "annualMonthly": 12.42,
+            "monthlyRate": 12.42
+          },
+          {
+            "upTo": 5000,
+            "annualMonthly": 16.58,
+            "monthlyRate": 16.58
+          }
+        ],
+        "freeTier": true,
+        "note": "Verified Free $0/mo, Essentials starting at $12.42/mo, Pro starting at $16.58/mo.",
+        "sourceUrl": "https://www.turbotenant.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "avail",
+      "name": "Avail",
+      "url": "https://www.avail.co",
+      "pricingUrl": "https://www.avail.co/pricing",
+      "cat": "pms-residential",
+      "desc": "Simplify rental property management with Avail. Use free landlord software to screen tenants, create leases, and collect rent with our DIY landlord tools.",
+      "model": "freemium",
+      "rate": {
+        "unit": "per_door",
+        "planName": "Unlimited Plus",
+        "annualMonthly": 9,
+        "monthlyRate": 9,
+        "freeTier": true,
+        "note": "Verified Unlimited $0/unit/mo and Unlimited Plus $9/unit/mo.",
+        "sourceUrl": "https://www.avail.co/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "hemlane",
+      "name": "Hemlane",
+      "url": "https://www.hemlane.com",
+      "pricingUrl": "https://www.hemlane.com/pricing/",
+      "cat": "pms-residential",
+      "desc": "Take control of your rentals with Hemlane\u2019s property management software and dedicated team. Automate rent, repairs and leasing. Book a demo or try it free!",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Essential",
+        "annualMonthly": 34,
+        "monthlyRate": 34,
+        "note": "Verified $34/mo starting plan with $0 ACH rent collection.",
+        "sourceUrl": "https://www.hemlane.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "managecasa",
+      "name": "ManageCasa",
+      "url": "https://www.managecasa.com",
+      "pricingUrl": "https://www.managecasa.com/pricing",
+      "cat": "pms-residential",
+      "desc": "Community association management software for HOAs, condos, and management companies. Accounting, owner portals, violations, and eVoting in one place.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Starter",
+        "annualMonthly": 45,
+        "monthlyRate": 45,
+        "bands": [
+          {
+            "upTo": 25,
+            "annualMonthly": 45,
+            "monthlyRate": 45
+          },
+          {
+            "upTo": 75,
+            "annualMonthly": 80,
+            "monthlyRate": 80
+          },
+          {
+            "upTo": 150,
+            "annualMonthly": 130,
+            "monthlyRate": 130
+          },
+          {
+            "upTo": 5000,
+            "annualMonthly": 175,
+            "monthlyRate": 175
+          }
+        ],
+        "note": "Verified tiers starting at $45/mo, scaling to $80, $130, and $175/mo.",
+        "sourceUrl": "https://www.managecasa.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "yardi-breeze",
+      "name": "Yardi Breeze",
+      "url": "https://www.yardibreeze.com",
+      "pricingUrl": "https://www.yardibreeze.com/pricing/",
+      "cat": "pms-residential",
+      "desc": "Yardi Breeze \u2014 Residential property management, rent collection, and maintenance workflow platform.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_door",
+        "planName": "Breeze",
+        "annualMonthly": 1,
+        "monthlyRate": 1,
+        "minMonthly": 100,
+        "note": "Verified starting at $1/unit/mo with $100/mo minimum.",
+        "sourceUrl": "https://www.yardibreeze.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "propertyware",
+      "name": "Propertyware",
+      "url": "https://www.propertyware.com",
+      "pricingUrl": "https://www.propertyware.com/pricing/",
+      "cat": "pms-residential",
+      "desc": "Propertyware Does What Others Can\u2019t. Propertyware is a user-friendly residential rental property management software for single-family properties.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_door",
+        "planName": "Basic",
+        "annualMonthly": 1,
+        "monthlyRate": 1,
+        "minMonthly": 250,
+        "note": "Verified starting at $1/unit/mo with $250/mo minimum.",
+        "sourceUrl": "https://www.propertyware.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "stessa",
+      "name": "Stessa",
+      "url": "https://www.stessa.com",
+      "pricingUrl": "https://www.stessa.com/pricing/",
+      "cat": "pms-residential",
+      "desc": "Track income and expenses seamlessly, draft leases, screen tenants and collect rent online, simplify tax time, and use real-time dashboards to manage smarter and faster.",
+      "model": "freemium",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Manage",
+        "annualMonthly": 12,
+        "monthlyRate": 15,
+        "bands": [
+          {
+            "upTo": 20,
+            "annualMonthly": 12,
+            "monthlyRate": 15
+          },
+          {
+            "upTo": 5000,
+            "annualMonthly": 28,
+            "monthlyRate": 35
+          }
+        ],
+        "freeTier": true,
+        "note": "Verified Manage $12/mo annual ($15/mo monthly) and Pro $28/mo annual ($35/mo monthly).",
+        "sourceUrl": "https://www.stessa.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "baselane",
+      "name": "Baselane",
+      "url": "https://www.baselane.com",
+      "pricingUrl": "https://www.baselane.com/pricing/",
+      "cat": "pms-residential",
+      "desc": "Real estate banking, bookkeeping and rent collection that removes the mental overhead of managing rental finances for multi-property owners like landlords, real estate investors, short term rental operators and hosts. Si",
+      "model": "freemium",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Smart",
+        "annualMonthly": 20,
+        "monthlyRate": 20,
+        "freeTier": true,
+        "note": "Verified Core $0/mo and Smart $20/mo on annual plan.",
+        "sourceUrl": "https://www.baselane.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "azibo",
+      "name": "Azibo",
+      "url": "https://www.azibo.com",
+      "pricingUrl": "https://www.azibo.com/pricing/",
+      "cat": "pms-residential",
+      "desc": "Streamline your rental business with Azibo! Free tools for rent collection, financial management, and finding quality renters. Start now!",
+      "model": "freemium",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Core + Add-on",
+        "annualMonthly": 4.99,
+        "monthlyRate": 4.99,
+        "freeTier": true,
+        "note": "Verified free core ACH/rent tools with paid add-ons from $4.99/mo to $29.99/mo.",
+        "sourceUrl": "https://www.azibo.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "landlord-studio",
+      "name": "Landlord Studio",
+      "url": "https://www.landlordstudio.com",
+      "pricingUrl": "https://www.landlordstudio.com/pricing",
+      "cat": "pms-residential",
+      "desc": "Free property management software for landlords. Rental accounting, online rent collection, tenant screening &amp; Schedule E reports. 4.9 stars on Capterra.",
+      "model": "freemium",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Pro",
+        "annualMonthly": 12,
+        "monthlyRate": 12,
+        "bands": [
+          {
+            "upTo": 30,
+            "annualMonthly": 12,
+            "monthlyRate": 12
+          },
+          {
+            "upTo": 5000,
+            "annualMonthly": 28,
+            "monthlyRate": 28
+          }
+        ],
+        "freeTier": true,
+        "note": "Verified Pro $12/mo ($144/yr) and higher tier $28/mo ($336/yr).",
+        "sourceUrl": "https://www.landlordstudio.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "rentvine",
+      "name": "RentVine",
+      "url": "https://www.rentvine.com",
+      "pricingUrl": "https://www.rentvine.com/pricing/",
+      "cat": "pms-residential",
+      "desc": "Property management software with AI built in, not bolted on. Trust accounting that closes in hours, plus maintenance and leasing. Get a demo.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_door",
+        "planName": "Standard",
+        "annualMonthly": 1.5,
+        "monthlyRate": 1.5,
+        "note": "Verified pricing listed as low as $1.50/unit/mo (custom quote above entry tier).",
+        "sourceUrl": "https://www.rentvine.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "rentpost",
+      "name": "RentPost",
+      "url": "https://rentpost.com",
+      "pricingUrl": "https://rentpost.com/pricing/",
+      "cat": "pms-residential",
+      "desc": "RentPost \u2014 Residential property management, rent collection, and maintenance workflow platform.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_door",
+        "planName": "Standard",
+        "baseMonthly": 29,
+        "annualMonthly": 1.0,
+        "monthlyRate": 1.0,
+        "note": "Verified formula: $29/mo base + $1.00/unit/mo.",
+        "sourceUrl": "https://rentpost.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "unitconnect",
+      "name": "UnitConnect",
+      "url": "https://www.unitconnect.com",
+      "pricingUrl": "https://www.unitconnect.com/pricing/",
+      "cat": "pms-residential",
+      "desc": "Property management software for commercial and residential portfolios \u2014 leases, rent, CAM, vendors, and tenant communication. Try it free.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Starter",
+        "annualMonthly": 99,
+        "monthlyRate": 99,
+        "bands": [
+          {
+            "upTo": 50,
+            "annualMonthly": 99,
+            "monthlyRate": 99
+          },
+          {
+            "upTo": 150,
+            "annualMonthly": 179,
+            "monthlyRate": 179
+          },
+          {
+            "upTo": 5000,
+            "annualMonthly": 279,
+            "monthlyRate": 279
+          }
+        ],
+        "note": "Verified Starter $99/mo (up to 50 units), $179/mo, and $279/mo tiers.",
+        "sourceUrl": "https://www.unitconnect.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "magicdoor",
+      "name": "MagicDoor",
+      "url": "https://www.magicdoor.com",
+      "pricingUrl": "https://www.magicdoor.com/pricing",
+      "cat": "pms-residential",
+      "desc": "MagicDoor \u2014 Residential property management, rent collection, and maintenance workflow platform.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_door",
+        "planName": "Advanced",
+        "annualMonthly": 2.5,
+        "monthlyRate": 3.5,
+        "note": "Verified $2.50/unit/mo Advanced tier (higher AI/workflow tiers up to $4.50/unit/mo).",
+        "sourceUrl": "https://www.magicdoor.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "rentastic",
+      "name": "Rentastic",
+      "url": "https://www.rentastic.io",
+      "pricingUrl": "https://www.rentastic.io/pricing",
+      "cat": "pms-residential",
+      "desc": "Rentastic \u2014 Residential property management, rent collection, and maintenance workflow platform.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Core",
+        "annualMonthly": 5,
+        "monthlyRate": 7,
+        "bands": [
+          {
+            "upTo": 10,
+            "annualMonthly": 5,
+            "monthlyRate": 7
+          },
+          {
+            "upTo": 5000,
+            "annualMonthly": 19.83,
+            "monthlyRate": 19.83
+          }
+        ],
+        "note": "Verified Core $5/mo ($60/yr) and Pro $19.83/mo ($238/yr).",
+        "sourceUrl": "https://www.rentastic.io/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "tenant-turner",
+      "name": "Tenant Turner",
+      "url": "https://www.tenantturner.com",
+      "pricingUrl": "https://www.tenantturner.com/pricing/",
+      "cat": "leasing-screening",
+      "desc": "Tenant Turner lead scheduling software and rental automation. Tenant scheduling, lockbox, and automated showings software solution for property managers.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_door",
+        "planName": "Pro Annual",
+        "annualMonthly": 1.17,
+        "monthlyRate": 1.17,
+        "note": "Verified annual plans starting at $1.17/unit/mo.",
+        "sourceUrl": "https://www.tenantturner.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "rentspree",
+      "name": "RentSpree",
+      "url": "https://www.rentspree.com",
+      "pricingUrl": "https://www.rentspree.com/pricing",
+      "cat": "leasing-screening",
+      "desc": "Over 4 million landlords, agents, and renters trust RentSpree to find reliable tenants, collect rent on time, and lease with confidence. Sign up free.",
+      "model": "freemium",
+      "rate": {
+        "unit": "per_applicant",
+        "planName": "Screening",
+        "annualMonthly": 39.99,
+        "monthlyRate": 39.99,
+        "freeTier": true,
+        "note": "Verified Basic $0/mo, Pro $6.99/mo, screening reports $39.99\u2013$49.99/report.",
+        "sourceUrl": "https://www.rentspree.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "leaserunner",
+      "name": "Leaserunner",
+      "url": "https://www.leaserunner.com",
+      "pricingUrl": "https://www.leaserunner.com/pricing",
+      "cat": "leasing-screening",
+      "desc": "LeaseRunner offers all-inclusive tenant screening services for landlords. State-specific lease templates, rental applications, e-sign contracts\u2014all in one platform.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_applicant",
+        "planName": "Basic Screening",
+        "annualMonthly": 17,
+        "monthlyRate": 17,
+        "note": "Verified Basic screening $17/applicant; expanded bundles $40, $54, $64.",
+        "sourceUrl": "https://www.leaserunner.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "showdigs",
+      "name": "Showdigs",
+      "url": "https://www.showdigs.com",
+      "pricingUrl": "https://www.showdigs.com/pricing",
+      "cat": "leasing-screening",
+      "desc": "Showdigs redefines leasing for single-family property managers with outsourced fieldwork. Enjoy the most flexible showing, listing, and leasing automation\u2026",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_door",
+        "planName": "Leasing Platform",
+        "annualMonthly": 1.2,
+        "monthlyRate": 1.2,
+        "minMonthly": 120,
+        "note": "Verified from $1.20/unit/mo with $120/mo minimum.",
+        "sourceUrl": "https://www.showdigs.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "leadsimple",
+      "name": "LeadSimple",
+      "url": "https://www.leadsimple.com",
+      "pricingUrl": "https://www.leadsimple.com/pricing/",
+      "cat": "leasing-screening",
+      "desc": "LeadSimple One brings growth, communications, and operations into one workspace, so AI can take on real work within your permissions and show its evidence.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "One",
+        "annualMonthly": 199,
+        "monthlyRate": 199,
+        "note": "Verified $199/mo One plan including up to 50 doors.",
+        "sourceUrl": "https://www.leadsimple.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "guesty",
+      "name": "Guesty",
+      "url": "https://www.guesty.com",
+      "pricingUrl": "https://www.guesty.com/pricing/",
+      "cat": "short-term-rental",
+      "desc": "Guesty is the AI-powered vacation rental software for short-term rental operators, from solo hosts to large portfolios.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_listing",
+        "planName": "Lite / Entry",
+        "annualMonthly": 9,
+        "monthlyRate": 9,
+        "note": "Verified starting from $9/listing/mo.",
+        "sourceUrl": "https://www.guesty.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "hospitable",
+      "name": "Hospitable",
+      "url": "https://www.hospitable.com",
+      "pricingUrl": "https://www.hospitable.com/pricing/",
+      "cat": "short-term-rental",
+      "desc": "Run your properties on autopilot. List on multiple platforms without double-booking, fill in gap nights, and earn more revenue per property.",
+      "model": "freemium",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Host",
+        "annualMonthly": 25.52,
+        "monthlyRate": 29,
+        "bands": [
+          {
+            "upTo": 1,
+            "annualMonthly": 25.52,
+            "monthlyRate": 29
+          },
+          {
+            "upTo": 5,
+            "annualMonthly": 51.92,
+            "monthlyRate": 59
+          },
+          {
+            "upTo": 5000,
+            "annualMonthly": 87.12,
+            "monthlyRate": 99
+          }
+        ],
+        "freeTier": true,
+        "note": "Screenshot verified: Essentials Free, Host $25.52/mo, Professional $51.92/mo, Mogul $87.12/mo.",
+        "sourceUrl": "https://www.hospitable.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "ownerrez",
+      "name": "OwnerRez",
+      "url": "https://www.ownerrez.com",
+      "pricingUrl": "https://www.ownerrez.com/pricing",
+      "cat": "short-term-rental",
+      "desc": "Experience the difference of an \u201cElite\u201d Vacation Rental Channel Manager, PMS and Website Provider",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Core",
+        "annualMonthly": 40,
+        "monthlyRate": 40,
+        "bands": [
+          {
+            "upTo": 1,
+            "annualMonthly": 40,
+            "monthlyRate": 40
+          },
+          {
+            "upTo": 2,
+            "annualMonthly": 55,
+            "monthlyRate": 55
+          },
+          {
+            "upTo": 3,
+            "annualMonthly": 70,
+            "monthlyRate": 70
+          },
+          {
+            "upTo": 4,
+            "annualMonthly": 80,
+            "monthlyRate": 80
+          },
+          {
+            "upTo": 5,
+            "annualMonthly": 88,
+            "monthlyRate": 88
+          },
+          {
+            "upTo": 5000,
+            "annualMonthly": 138,
+            "monthlyRate": 138
+          }
+        ],
+        "note": "Screenshot verified: 1 prop $40, 2 $55, 3 $70, 4 $80, 5 $88/mo (0% booking fee).",
+        "sourceUrl": "https://www.ownerrez.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "igms",
+      "name": "iGMS",
+      "url": "https://www.igms.com",
+      "pricingUrl": "https://www.igms.com/pricing/",
+      "cat": "short-term-rental",
+      "desc": "iGMS brings Airbnb, Vrbo and Booking.com calendars and messages into one vacation rental PMS. Start a 14-day free trial with no credit card.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_listing",
+        "planName": "Flexible / Pro",
+        "annualMonthly": 13.92,
+        "monthlyRate": 20,
+        "note": "Verified $20/property/mo list price ($13.92/property/mo promotional annual rate).",
+        "sourceUrl": "https://www.igms.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "pricelabs",
+      "name": "PriceLabs",
+      "url": "https://hello.pricelabs.co",
+      "pricingUrl": "https://hello.pricelabs.co/pricing/",
+      "cat": "short-term-rental",
+      "desc": "PriceLabs offers dynamic pricing and revenue management for Airbnb, Vrbo, vacation rentals, property managers, and hotels.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_listing",
+        "planName": "Dynamic Pricing",
+        "annualMonthly": 14.49,
+        "monthlyRate": 19.99,
+        "note": "Verified $19.99/listing/mo standard ($14.49/listing/mo volume/annual sample).",
+        "sourceUrl": "https://hello.pricelabs.co/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "beyond-pricing",
+      "name": "Beyond",
+      "url": "https://www.beyondpricing.com",
+      "pricingUrl": "https://www.beyondpricing.com/pricing",
+      "cat": "short-term-rental",
+      "desc": "Beyond helped Wonderful Italy grow revenue 74% while scaling 500 listings, and Yonder Luxury Rentals gain 18% more revenue across 170 Blue Ridge properties.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Market Starter",
+        "annualMonthly": 30,
+        "monthlyRate": 30,
+        "note": "Verified $30/mo starting software fee; revenue-share pricing waives first $5,000 bookings.",
+        "sourceUrl": "https://www.beyondpricing.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "wheelhouse",
+      "name": "Wheelhouse",
+      "url": "https://www.usewheelhouse.com",
+      "pricingUrl": "https://www.usewheelhouse.com/pricing",
+      "cat": "short-term-rental",
+      "desc": "Wheelhouse \u2014 Vacation rental channel manager, direct booking, and dynamic pricing platform.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_listing",
+        "planName": "Pro Flat",
+        "annualMonthly": 12.99,
+        "monthlyRate": 19.99,
+        "minMonthly": 2.99,
+        "note": "Verified Flex 1% ($2.99 min) or flat tiers $12.99\u2013$19.99/listing/mo.",
+        "sourceUrl": "https://www.usewheelhouse.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "lodgix",
+      "name": "Lodgix",
+      "url": "https://www.lodgix.com",
+      "pricingUrl": "https://www.lodgix.com/pricing/",
+      "cat": "short-term-rental",
+      "desc": "Vacation rental software since 2008: channel management, guest messaging, automation, direct bookings, and payments.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Standard",
+        "annualMonthly": 79.99,
+        "monthlyRate": 79.99,
+        "bands": [
+          {
+            "upTo": 2,
+            "annualMonthly": 29.99,
+            "monthlyRate": 29.99
+          },
+          {
+            "upTo": 7,
+            "annualMonthly": 79.99,
+            "monthlyRate": 79.99
+          },
+          {
+            "upTo": 5000,
+            "annualMonthly": 119.99,
+            "monthlyRate": 119.99
+          }
+        ],
+        "note": "Verified $29.99/mo starter and $79.99/mo up to 7 properties.",
+        "sourceUrl": "https://www.lodgix.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "minut",
+      "name": "Minut",
+      "url": "https://www.minut.com",
+      "pricingUrl": "https://www.minut.com/pricing",
+      "cat": "short-term-rental",
+      "desc": "Real-time alerts for noise, smoke, occupancy &amp; climate. For one property or a thousand.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_listing",
+        "planName": "Single Property",
+        "annualMonthly": 5,
+        "monthlyRate": 10,
+        "note": "Verified $5/mo ($60/yr) single-property plan, $10/mo ($120/yr) expanded.",
+        "sourceUrl": "https://www.minut.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "clearing",
+      "name": "Clearing",
+      "url": "https://www.getclearing.co",
+      "pricingUrl": "https://www.getclearing.co/pricing",
+      "cat": "short-term-rental",
+      "desc": "Clearing \u2014 Vacation rental channel manager, direct booking, and dynamic pricing platform.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Standard",
+        "annualMonthly": 75,
+        "monthlyRate": 75,
+        "note": "Verified STR bookkeeping starting from $75/mo.",
+        "sourceUrl": "https://www.getclearing.co/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "mashvisor",
+      "name": "Mashvisor",
+      "url": "https://www.mashvisor.com",
+      "pricingUrl": "https://www.mashvisor.com/pricing",
+      "cat": "short-term-rental",
+      "desc": "Optimize real estate investing with Airbnb data, comps, &amp; advanced software. Maximize revenue, find properties, &amp; automate rentals for efficiency &amp; profitability.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Lite / Standard",
+        "annualMonthly": 49.99,
+        "monthlyRate": 49.99,
+        "bands": [
+          {
+            "upTo": 10,
+            "annualMonthly": 49.99,
+            "monthlyRate": 49.99
+          },
+          {
+            "upTo": 50,
+            "annualMonthly": 99.99,
+            "monthlyRate": 99.99
+          },
+          {
+            "upTo": 5000,
+            "annualMonthly": 119.99,
+            "monthlyRate": 119.99
+          }
+        ],
+        "note": "Verified $49.99/mo, $99.99/mo, and $119.99/mo published plans.",
+        "sourceUrl": "https://www.mashvisor.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "payhoa",
+      "name": "PayHOA",
+      "url": "https://www.payhoa.com",
+      "pricingUrl": "https://www.payhoa.com/pricing/",
+      "cat": "hoa-community",
+      "desc": "HOA software for self-managed boards and management companies. Dues, accounting, communication, requests, and more in one place. 30-day free trial.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "1\u201325 Units",
+        "annualMonthly": 49,
+        "monthlyRate": 54,
+        "note": "Screenshot verified: $49/mo billed annually ($588/yr) for 1\u201325 HOA units.",
+        "sourceUrl": "https://www.payhoa.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "condo-control",
+      "name": "Condo Control",
+      "url": "https://www.condocontrol.com",
+      "pricingUrl": "https://www.condocontrol.com/pricing/",
+      "cat": "hoa-community",
+      "desc": "Condo control simplifies communication and streamlines operations for property managers and community associations.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Under 50 Units",
+        "annualMonthly": 67.5,
+        "monthlyRate": 67.5,
+        "note": "Verified starting at $67.50/mo for communities under 50 units.",
+        "sourceUrl": "https://www.condocontrol.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "neigbrs-vinteum",
+      "name": "Neigbrs by Vinteum",
+      "url": "https://www.vinteum.io",
+      "pricingUrl": "https://www.vinteum.io/pricing/",
+      "cat": "hoa-community",
+      "desc": "Explore a new era in managing your community. Get a Free Demo on Neigbrs by Vinteum the HOA Management Software.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_door",
+        "planName": "Standard",
+        "annualMonthly": 0.79,
+        "monthlyRate": 0.99,
+        "minMonthly": 79,
+        "note": "Verified $0.79/unit/mo starting at $79/mo (up to 100 units).",
+        "sourceUrl": "https://www.vinteum.io/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "easy-hoa",
+      "name": "EasyHOA",
+      "url": "https://www.easyhoa.com",
+      "pricingUrl": "https://www.easyhoa.com/pricing/",
+      "cat": "hoa-community",
+      "desc": "Simplify your self-managed HOA with EasyHOA. Accounting, dues, communications, and owner requests in one place. Explore the free demo.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Community Tiers",
+        "annualMonthly": 49,
+        "monthlyRate": 49,
+        "bands": [
+          {
+            "upTo": 25,
+            "annualMonthly": 49,
+            "monthlyRate": 49
+          },
+          {
+            "upTo": 50,
+            "annualMonthly": 69,
+            "monthlyRate": 69
+          },
+          {
+            "upTo": 100,
+            "annualMonthly": 89,
+            "monthlyRate": 89
+          },
+          {
+            "upTo": 5000,
+            "annualMonthly": 99,
+            "monthlyRate": 99
+          }
+        ],
+        "note": "Verified $49/mo (1\u201325 units), $69/mo, $89/mo, and $99/mo published tiers.",
+        "sourceUrl": "https://www.easyhoa.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "runhoa",
+      "name": "RunHOA",
+      "url": "https://www.runhoa.com",
+      "pricingUrl": "https://www.runhoa.com/pricing/",
+      "cat": "hoa-community",
+      "desc": "HOA Management Software for residents, board members and association managers to manage their Home Owner Associations online at a fraction of the cost.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "All Features Annual",
+        "annualMonthly": 33.25,
+        "monthlyRate": 33.25,
+        "note": "Verified fixed $399/year (~$33.25/mo) flat community pricing.",
+        "sourceUrl": "https://www.runhoa.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "hoa-life",
+      "name": "HOA Life",
+      "url": "https://www.hoalife.com",
+      "pricingUrl": "https://www.hoalife.com/pricing",
+      "cat": "hoa-community",
+      "desc": "Your association\u2019s all-in-one solution \u2014 keep everything organized, efficient, and easy to manage from one central platform.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Standard",
+        "annualMonthly": 199,
+        "monthlyRate": 199,
+        "note": "Verified starting at $199/mo for modern HOA management.",
+        "sourceUrl": "https://www.hoalife.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "agorareal",
+      "name": "Agora",
+      "url": "https://agorareal.com",
+      "pricingUrl": "https://agorareal.com/pricing/",
+      "cat": "commercial-cre",
+      "desc": "Agora is a comprehensive real estate investment management software empowering firms with efficient workflows and seamless operations to scale their businesses",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Essential",
+        "annualMonthly": 750,
+        "monthlyRate": 750,
+        "note": "Verified Essential commercial syndication plan starting from $750/mo.",
+        "sourceUrl": "https://agorareal.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "propertymetrics",
+      "name": "PropertyMetrics",
+      "url": "https://www.propertymetrics.com",
+      "pricingUrl": "https://www.propertymetrics.com/pricing",
+      "cat": "commercial-cre",
+      "desc": "Online commercial real estate analysis software and online courses. Want to work smarter and faster? You&#039;ve come to the right place.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Pro",
+        "annualMonthly": 107.5,
+        "monthlyRate": 119.67,
+        "note": "Verified $107.50/mo billed annually ($1,290/yr) or $119.67/mo quarterly.",
+        "sourceUrl": "https://www.propertymetrics.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "property-meld",
+      "name": "Property Meld",
+      "url": "https://propertymeld.com",
+      "pricingUrl": "https://propertymeld.com/pricing/",
+      "cat": "pms-residential",
+      "desc": "Property Meld \u2014 Residential property management, rent collection, and maintenance workflow platform.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_door",
+        "planName": "Standard",
+        "annualMonthly": 1.5,
+        "monthlyRate": 2.0,
+        "minDoors": 150,
+        "note": "Verified $1.50\u2013$2.00/unit/mo with 150-unit minimum.",
+        "sourceUrl": "https://propertymeld.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "rentals-united",
+      "name": "Rentals United",
+      "url": "https://rentalsunited.com",
+      "pricingUrl": "https://rentalsunited.com/pricing/",
+      "cat": "short-term-rental",
+      "desc": "Rentals United \u2014 Vacation rental channel manager, direct booking, and dynamic pricing platform.",
+      "model": "commercial",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Pro",
+        "annualMonthly": 330,
+        "monthlyRate": 330,
+        "note": "Verified Pro plan from $330/mo for 10\u201350 vacation rental listings.",
+        "sourceUrl": "https://rentalsunited.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "realnex",
+      "name": "RealNex",
+      "url": "https://www.realnex.com",
+      "pricingUrl": "https://www.realnex.com/pricing",
+      "cat": "commercial-cre",
+      "desc": "RealNex \u2014 Commercial real estate lease, asset operations, and investor workflow platform.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Integrated Suite",
+        "annualMonthly": 199,
+        "monthlyRate": 199,
+        "note": "Verified $199/user/mo published suite pricing.",
+        "sourceUrl": "https://www.realnex.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "clientlook",
+      "name": "ClientLook",
+      "url": "https://www.clientlook.com",
+      "pricingUrl": "https://www.clientlook.com/pricing",
+      "cat": "commercial-cre",
+      "desc": "ClientLook \u2014 Commercial real estate lease, asset operations, and investor workflow platform.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Annual / Monthly",
+        "annualMonthly": 89,
+        "monthlyRate": 129,
+        "note": "Verified $89/user/mo billed annually ($1,068/yr) or $129/user/mo monthly.",
+        "sourceUrl": "https://www.clientlook.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "theanalyst-pro",
+      "name": "TheAnalyst PRO",
+      "url": "https://theanalystpro.com",
+      "pricingUrl": "https://theanalystpro.com/pricing/",
+      "cat": "commercial-cre",
+      "desc": "TheAnalyst PRO \u2014 Commercial real estate lease, asset operations, and investor workflow platform.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Annual / Monthly",
+        "annualMonthly": 58.33,
+        "monthlyRate": 89.99,
+        "note": "Verified $699.99/yr annual ($0 setup) or $89.99/mo monthly ($49.99 setup).",
+        "sourceUrl": "https://theanalystpro.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "valcre",
+      "name": "Valcre",
+      "url": "https://www.valcre.com",
+      "pricingUrl": "https://www.valcre.com/pricing",
+      "cat": "commercial-cre",
+      "desc": "Valcre \u2014 Commercial real estate lease, asset operations, and investor workflow platform.",
+      "model": "commercial",
+      "rate": {
+        "unit": "per_user",
+        "planName": "Essentials",
+        "annualMonthly": 167,
+        "monthlyRate": 167,
+        "note": "Verified Essentials $167/user/mo ($1,670/mo for 10 users); Enterprise $417/user/mo.",
+        "sourceUrl": "https://www.valcre.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "qloapps",
+      "name": "QloApps",
+      "url": "https://qloapps.com",
+      "pricingUrl": "https://github.com/Qloapps/QloApps",
+      "cat": "short-term-rental",
+      "desc": "QloApps is a Free and Open-source hotel management and reservation system to take a hotel business online. QloApps offers a Property Management System (PMS), a Booking Engine, and an attractive Hotel Website. Elevate hot",
+      "model": "oss",
+      "rate": {
+        "unit": "open_source",
+        "planName": "OSL-3.0",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted OSL-3.0 project verified on GitHub (14,700 stars).",
+        "sourceUrl": "https://github.com/Qloapps/QloApps",
+        "verifiedDate": "2026-12-25"
+      },
+      "repo": "https://github.com/Qloapps/QloApps",
+      "stars": 14700,
+      "license": "OSL-3.0"
+    },
+    {
+      "slug": "microcommunity",
+      "name": "MicroCommunity",
+      "url": "https://github.com/java110/MicroCommunity",
+      "pricingUrl": "https://github.com/java110/MicroCommunity",
+      "cat": "hoa-community",
+      "desc": "HC is open source Property Management Software(saas)",
+      "model": "oss",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Apache-2.0",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted Apache-2.0 project verified on GitHub (976 stars).",
+        "sourceUrl": "https://github.com/java110/MicroCommunity",
+        "verifiedDate": "2026-12-25"
+      },
+      "repo": "https://github.com/java110/MicroCommunity",
+      "stars": 976,
+      "license": "Apache-2.0"
+    },
+    {
+      "slug": "open-condo",
+      "name": "condo",
+      "url": "https://github.com/open-condo-software/condo",
+      "pricingUrl": "https://github.com/open-condo-software/condo",
+      "cat": "hoa-community",
+      "desc": "Condo is an Open Source property management SaaS that allows users to manage tickets, resident contacts, properties, payment tracking, create invoices, and oversee a service marketplace, all while offering an extension s",
+      "model": "oss",
+      "rate": {
+        "unit": "open_source",
+        "planName": "MIT",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted MIT project verified on GitHub (440 stars).",
+        "sourceUrl": "https://github.com/open-condo-software/condo",
+        "verifiedDate": "2026-12-25"
+      },
+      "repo": "https://github.com/open-condo-software/condo",
+      "stars": 440,
+      "license": "MIT"
+    },
+    {
+      "slug": "real-estate-mgmt",
+      "name": "real-estate-management",
+      "url": "https://real-estate-management.netlify.app/",
+      "pricingUrl": "https://github.com/eevan7a9/real-estate-management",
+      "cat": "pms-residential",
+      "desc": "Real estate and physical property management to connect property managers and potential buyers.",
+      "model": "oss",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Apache-2.0",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted Apache-2.0 project verified on GitHub (308 stars).",
+        "sourceUrl": "https://github.com/eevan7a9/real-estate-management",
+        "verifiedDate": "2026-12-25"
+      },
+      "repo": "https://github.com/eevan7a9/real-estate-management",
+      "stars": 308,
+      "license": "Apache-2.0"
+    },
+    {
+      "slug": "residencecms",
+      "name": "ResidenceCMS",
+      "url": "https://github.com/Coderberg/ResidenceCMS",
+      "pricingUrl": "https://github.com/Coderberg/ResidenceCMS",
+      "cat": "pms-residential",
+      "desc": "Open Source Property Management System based on Symfony 7",
+      "model": "oss",
+      "rate": {
+        "unit": "open_source",
+        "planName": "MIT",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted MIT project verified on GitHub (184 stars).",
+        "sourceUrl": "https://github.com/Coderberg/ResidenceCMS",
+        "verifiedDate": "2026-12-25"
+      },
+      "repo": "https://github.com/Coderberg/ResidenceCMS",
+      "stars": 184,
+      "license": "MIT"
+    },
+    {
+      "slug": "online-rental-pm",
+      "name": "online-rental-property-manager",
+      "url": "https://github.com/bigprof-software/online-rental-property-manager",
+      "pricingUrl": "https://github.com/bigprof-software/online-rental-property-manager",
+      "cat": "pms-residential",
+      "desc": "Manage your rental properties, units, applications, leases and tenants.",
+      "model": "oss",
+      "rate": {
+        "unit": "open_source",
+        "planName": "MIT",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted MIT project verified on GitHub (180 stars).",
+        "sourceUrl": "https://github.com/bigprof-software/online-rental-property-manager",
+        "verifiedDate": "2026-12-25"
+      },
+      "repo": "https://github.com/bigprof-software/online-rental-property-manager",
+      "stars": 180,
+      "license": "MIT"
+    },
+    {
+      "slug": "kamra-pms",
+      "name": "kamra-pms",
+      "url": "https://kamrapms.com",
+      "pricingUrl": "https://github.com/Kamra-PMS/kamra-pms",
+      "cat": "short-term-rental",
+      "desc": "Free, open-source hotel PMS: no licence fee, no per-room pricing, you own the data. Front desk, booking engine, folios & tax, POS, housekeeping, banquets for hotels, resorts and villas. Agentic AI-ready: governed MCP so ",
+      "model": "oss",
+      "rate": {
+        "unit": "open_source",
+        "planName": "Apache-2.0",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted Apache-2.0 project verified on GitHub (145 stars).",
+        "sourceUrl": "https://github.com/Kamra-PMS/kamra-pms",
+        "verifiedDate": "2026-12-25"
+      },
+      "repo": "https://github.com/Kamra-PMS/kamra-pms",
+      "stars": 145,
+      "license": "Apache-2.0"
+    },
+    {
+      "slug": "navari-utility-billing",
+      "name": "utility-billing",
+      "url": "https://github.com/navariltd/utility-billing",
+      "pricingUrl": "https://github.com/navariltd/utility-billing",
+      "cat": "pms-residential",
+      "desc": "The Utility Billing & Property Management App is a powerful addition to ERPNext, designed to streamline utility billing, property leasing, and tenant management. Ideal for municipal utilities, real estate managers, and p",
+      "model": "oss",
+      "rate": {
+        "unit": "open_source",
+        "planName": "AGPL-3.0",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted AGPL-3.0 project verified on GitHub (75 stars).",
+        "sourceUrl": "https://github.com/navariltd/utility-billing",
+        "verifiedDate": "2026-12-25"
+      },
+      "repo": "https://github.com/navariltd/utility-billing",
+      "stars": 75,
+      "license": "AGPL-3.0"
+    },
+    {
+      "slug": "qloapps-hotel-booking",
+      "name": "qloapps-hotel-booking",
+      "url": "https://www.qloapps.com",
+      "pricingUrl": "https://github.com/antonkarasbiz/qloapps-hotel-booking",
+      "cat": "short-term-rental",
+      "desc": "Open-source hotel PMS with booking engine, channel management, inventory, and payments.",
+      "model": "oss",
+      "rate": {
+        "unit": "open_source",
+        "planName": "OSL-3.0",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted OSL-3.0 project verified on GitHub (60 stars).",
+        "sourceUrl": "https://github.com/antonkarasbiz/qloapps-hotel-booking",
+        "verifiedDate": "2026-12-25"
+      },
+      "repo": "https://github.com/antonkarasbiz/qloapps-hotel-booking",
+      "stars": 60,
+      "license": "OSL-3.0"
+    },
+    {
+      "slug": "hausverwaltung",
+      "name": "hausverwaltung",
+      "url": "https://havewa.app",
+      "pricingUrl": "https://github.com/fgilde/hausverwaltung",
+      "cat": "hoa-community",
+      "desc": "Complete property-management software for rental and HOA (WEG) administration. Multi-tenant, role-based, bilingual (DE/EN).",
+      "model": "oss",
+      "rate": {
+        "unit": "open_source",
+        "planName": "AGPL-3.0",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted AGPL-3.0 project verified on GitHub (32 stars).",
+        "sourceUrl": "https://github.com/fgilde/hausverwaltung",
+        "verifiedDate": "2026-12-25"
+      },
+      "repo": "https://github.com/fgilde/hausverwaltung",
+      "stars": 32,
+      "license": "AGPL-3.0"
+    },
+    {
+      "slug": "microrealestate",
+      "name": "microrealestate",
+      "url": "https://microrealestate.app",
+      "pricingUrl": "https://github.com/microrealestate/microrealestate",
+      "cat": "pms-residential",
+      "desc": "Self-hosted property management app for landlords to manage leases, rents and receipts.",
+      "model": "oss",
+      "rate": {
+        "unit": "open_source",
+        "planName": "MIT",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted MIT project verified on GitHub (1,252 stars).",
+        "sourceUrl": "https://github.com/microrealestate/microrealestate",
+        "verifiedDate": "2026-12-25"
+      },
+      "repo": "https://github.com/microrealestate/microrealestate",
+      "stars": 1252,
+      "license": "MIT"
+    },
+    {
+      "slug": "firefly-iii",
+      "name": "firefly-iii",
+      "url": "https://firefly-iii.org/",
+      "pricingUrl": "https://github.com/firefly-iii/firefly-iii",
+      "cat": "pms-residential",
+      "desc": "Firefly III: a personal finances manager",
+      "model": "oss",
+      "rate": {
+        "unit": "open_source",
+        "planName": "AGPL-3.0",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted AGPL-3.0 project verified on GitHub (25,575 stars).",
+        "sourceUrl": "https://github.com/firefly-iii/firefly-iii",
+        "verifiedDate": "2026-12-25"
+      },
+      "repo": "https://github.com/firefly-iii/firefly-iii",
+      "stars": 25575,
+      "license": "AGPL-3.0"
+    },
+    {
+      "slug": "actual-budget",
+      "name": "actual",
+      "url": "https://actualbudget.org",
+      "pricingUrl": "https://github.com/actualbudget/actual",
+      "cat": "pms-residential",
+      "desc": "A local-first personal finance app",
+      "model": "oss",
+      "rate": {
+        "unit": "open_source",
+        "planName": "MIT",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted MIT project verified on GitHub (31,034 stars).",
+        "sourceUrl": "https://github.com/actualbudget/actual",
+        "verifiedDate": "2026-12-25"
+      },
+      "repo": "https://github.com/actualbudget/actual",
+      "stars": 31034,
+      "license": "MIT"
+    },
+    {
+      "slug": "docuseal",
+      "name": "docuseal",
+      "url": "https://www.docuseal.com",
+      "pricingUrl": "https://github.com/docusealco/docuseal",
+      "cat": "leasing-screening",
+      "desc": "Open source DocuSign alternative. Create, fill, and sign digital documents \u270d\ufe0f",
+      "model": "oss",
+      "rate": {
+        "unit": "open_source",
+        "planName": "AGPL-3.0",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted AGPL-3.0 project verified on GitHub (19,405 stars).",
+        "sourceUrl": "https://github.com/docusealco/docuseal",
+        "verifiedDate": "2026-12-25"
+      },
+      "repo": "https://github.com/docusealco/docuseal",
+      "stars": 19405,
+      "license": "AGPL-3.0"
+    },
+    {
+      "slug": "documenso",
+      "name": "documenso",
+      "url": "https://documenso.com",
+      "pricingUrl": "https://github.com/documenso/documenso",
+      "cat": "leasing-screening",
+      "desc": "The Open Source DocuSign Alternative.",
+      "model": "oss",
+      "rate": {
+        "unit": "open_source",
+        "planName": "AGPL-3.0",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted AGPL-3.0 project verified on GitHub (16,183 stars).",
+        "sourceUrl": "https://github.com/documenso/documenso",
+        "verifiedDate": "2026-12-25"
+      },
+      "repo": "https://github.com/documenso/documenso",
+      "stars": 16183,
+      "license": "AGPL-3.0"
+    },
+    {
+      "slug": "atlas-cmms",
+      "name": "cmms",
+      "url": "https://atlas-cmms.com",
+      "pricingUrl": "https://github.com/Grashjs/cmms",
+      "cat": "commercial-cre",
+      "desc": "#1 Self hosted CMMS web & mobile application that allows you to manage enterprise maintenance for free - Computerized Maintenance Management System",
+      "model": "oss",
+      "rate": {
+        "unit": "open_source",
+        "planName": "AGPL-3.0",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted AGPL-3.0 project verified on GitHub (906 stars).",
+        "sourceUrl": "https://github.com/Grashjs/cmms",
+        "verifiedDate": "2026-12-25"
+      },
+      "repo": "https://github.com/Grashjs/cmms",
+      "stars": 906,
+      "license": "AGPL-3.0"
+    },
+    {
+      "slug": "odoo-oss",
+      "name": "odoo",
+      "url": "https://www.odoo.com",
+      "pricingUrl": "https://github.com/odoo/odoo",
+      "cat": "commercial-cre",
+      "desc": "Odoo. Open Source Apps To Grow Your Business.",
+      "model": "oss",
+      "rate": {
+        "unit": "open_source",
+        "planName": "LGPL-3.0",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted LGPL-3.0 project verified on GitHub (56,670 stars).",
+        "sourceUrl": "https://github.com/odoo/odoo",
+        "verifiedDate": "2026-12-25"
+      },
+      "repo": "https://github.com/odoo/odoo",
+      "stars": 56670,
+      "license": "LGPL-3.0"
+    },
+    {
+      "slug": "snipe-it",
+      "name": "snipe-it",
+      "url": "https://snipeitapp.com",
+      "pricingUrl": "https://github.com/grokability/snipe-it",
+      "cat": "commercial-cre",
+      "desc": "A free open source IT asset/license management system",
+      "model": "oss",
+      "rate": {
+        "unit": "open_source",
+        "planName": "AGPL-3.0",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted AGPL-3.0 project verified on GitHub (15,426 stars).",
+        "sourceUrl": "https://github.com/grokability/snipe-it",
+        "verifiedDate": "2026-12-25"
+      },
+      "repo": "https://github.com/grokability/snipe-it",
+      "stars": 15426,
+      "license": "AGPL-3.0"
+    },
+    {
+      "slug": "cal-com",
+      "name": "cal.diy",
+      "url": "https://cal.diy",
+      "pricingUrl": "https://github.com/calcom/cal.diy",
+      "cat": "leasing-screening",
+      "desc": "Scheduling infrastructure for absolutely everyone.",
+      "model": "oss",
+      "rate": {
+        "unit": "open_source",
+        "planName": "MIT",
+        "annualMonthly": 0,
+        "monthlyRate": 0,
+        "note": "Self-hosted MIT project verified on GitHub (51,078 stars).",
+        "sourceUrl": "https://github.com/calcom/cal.diy",
+        "verifiedDate": "2026-12-25"
+      },
+      "repo": "https://github.com/calcom/cal.diy",
+      "stars": 51078,
+      "license": "MIT"
+    },
+    {
+      "slug": "innago",
+      "name": "Innago",
+      "url": "https://innago.com",
+      "pricingUrl": "https://innago.com/pricing/",
+      "cat": "pms-residential",
+      "desc": "Innago&#x27;s free rental property management software makes it easy for small to mid-sized landlords to collect rent, sign leases, and manage tenants online.",
+      "model": "quote"
+    },
+    {
+      "slug": "rentredi",
+      "name": "RentRedi",
+      "url": "https://rentredi.com",
+      "pricingUrl": "https://rentredi.com/pricing/",
+      "cat": "pms-residential",
+      "desc": "Manage rentals with ease. RentRedi helps landlords collect rent, screen tenants, and handle maintenance \u2014 all from one simple dashboard.",
+      "model": "quote"
+    },
+    {
+      "slug": "entrata",
+      "name": "Entrata",
+      "url": "https://www.entrata.com",
+      "pricingUrl": "https://www.entrata.com",
+      "cat": "pms-residential",
+      "desc": "Entrata is the operating system for Autonomous Property Management\u2122 \u2014 unifying leasing, payments, renewals, and resident experience, with AI embedded across workflows to execute operations within your guardrails and driv",
+      "model": "quote"
+    },
+    {
+      "slug": "rent-manager",
+      "name": "Rent Manager",
+      "url": "https://www.rentmanager.com",
+      "pricingUrl": "https://www.rentmanager.com/pricing/",
+      "cat": "pms-residential",
+      "desc": "Rent Manager is a powerful property management software tool that combines all the features you need to run your business into one integrated platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "resman",
+      "name": "ResMan",
+      "url": "https://www.myresman.com",
+      "pricingUrl": "https://www.myresman.com",
+      "cat": "pms-residential",
+      "desc": "Discover ResMan&#039;s all-in-one property management software designed for multifamily and affordable housing. Boost efficiency, simplify compliance, and improve the renter experience.",
+      "model": "quote"
+    },
+    {
+      "slug": "landlordy",
+      "name": "Landlordy",
+      "url": "https://www.landlordy.com",
+      "pricingUrl": "https://www.landlordy.com",
+      "cat": "pms-residential",
+      "desc": "Rental manager app/software for landlords. Track rental business expenses, income and tenants on iPhone/iPad or Android phone/tablet.",
+      "model": "quote"
+    },
+    {
+      "slug": "arthur-online",
+      "name": "Arthur Online",
+      "url": "https://www.arthuronline.co.uk",
+      "pricingUrl": "https://www.arthuronline.co.uk/pricing/",
+      "cat": "pms-residential",
+      "desc": "A complete web-based solution supported by apps, to help with everything from finding and managing occupants to keeping track of rents and spending.",
+      "model": "quote"
+    },
+    {
+      "slug": "goodlord",
+      "name": "Goodlord",
+      "url": "https://www.goodlord.co",
+      "pricingUrl": "https://www.goodlord.co",
+      "cat": "pms-residential",
+      "desc": "Don\u2019t let admin hold you back. Let without limits with Goodlord. Everything letting agents, landlords, and tenants need to rent better, in one platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "hammock",
+      "name": "Hammock",
+      "url": "https://www.usehammock.com",
+      "pricingUrl": "https://www.usehammock.com/pricing/",
+      "cat": "pms-residential",
+      "desc": "Hammock is the first landlord software recognised by HMRC for Making Tax Digital. We provide MTD filings, real-time monitoring of rental income and expenses, bookkeeping and property tax statements",
+      "model": "quote"
+    },
+    {
+      "slug": "landlord-vision",
+      "name": "Landlord Vision",
+      "url": "https://www.landlordvision.co.uk",
+      "pricingUrl": "https://www.landlordvision.co.uk/pricing/",
+      "cat": "pms-residential",
+      "desc": "Property management software for UK landlords who want to stay compliant &amp; MTD ready with control over every property and tenancy. Try free for 30 days.",
+      "model": "quote"
+    },
+    {
+      "slug": "rentila",
+      "name": "Rentila",
+      "url": "https://www.rentila.com",
+      "pricingUrl": "https://www.rentila.com/pricing/",
+      "cat": "pms-residential",
+      "desc": "Logiciel de gestion locative en ligne pour propri\u00e9taires bailleurs : loyers, quittances, baux. Gratuit pour 1 bien, puis d\u00e8s 5,90 \u20ac HT par mois.",
+      "model": "quote"
+    },
+    {
+      "slug": "mri-software",
+      "name": "MRI Software",
+      "url": "https://www.mrisoftware.com",
+      "pricingUrl": "https://www.mrisoftware.com",
+      "cat": "pms-residential",
+      "desc": "MRI Software offers innovative, open and connected technology for real estate owners, operators &amp; occupiers. Transforming the way communities live, work &amp; play.",
+      "model": "quote"
+    },
+    {
+      "slug": "propertyme",
+      "name": "PropertyMe",
+      "url": "https://www.propertyme.com.au",
+      "pricingUrl": "https://www.propertyme.com.au/pricing/",
+      "cat": "pms-residential",
+      "desc": "PropertyMe is the most complete cloud property management software for property managers. Save time with automated workflows and online property management.",
+      "model": "quote"
+    },
+    {
+      "slug": "property-tree",
+      "name": "Property Tree",
+      "url": "https://www.rockend.com",
+      "pricingUrl": "https://www.rockend.com",
+      "cat": "pms-residential",
+      "desc": "MRI delivers open and connected solutions for real estate companies across Australia to manage property portfolios.",
+      "model": "quote"
+    },
+    {
+      "slug": "console-cloud",
+      "name": "Console Cloud",
+      "url": "https://www.console.com.au",
+      "pricingUrl": "https://www.console.com.au",
+      "cat": "pms-residential",
+      "desc": "Discover the best Property Management Software in Australia &amp; New Zealand for residential &amp; commercial properties, designed to streamline services with smart automation.",
+      "model": "quote"
+    },
+    {
+      "slug": "lendlord",
+      "name": "Lendlord",
+      "url": "https://www.lendlord.io",
+      "pricingUrl": "https://www.lendlord.io/pricing",
+      "cat": "pms-residential",
+      "desc": "Lendlord helps Landlords and property investors manage their properties and cash flow easily, find new opportunities, and get easy access to finance.",
+      "model": "quote"
+    },
+    {
+      "slug": "showmojo",
+      "name": "ShowMojo",
+      "url": "https://showmojo.com",
+      "pricingUrl": "https://showmojo.com/pricing/",
+      "cat": "leasing-screening",
+      "desc": "ShowMojo automates the leasing process, helping property managers fill vacancies faster with fewer resources using smart access devices and automation software.",
+      "model": "quote"
+    },
+    {
+      "slug": "rently",
+      "name": "Rently",
+      "url": "https://use.rently.com",
+      "pricingUrl": "https://use.rently.com",
+      "cat": "leasing-screening",
+      "desc": "Rently offers self-guided touring, smart home technology, and leasing automation solutions for the rental housing industry.",
+      "model": "quote"
+    },
+    {
+      "slug": "rentprep",
+      "name": "RentPrep",
+      "url": "https://rentprep.com",
+      "pricingUrl": "https://rentprep.com/pricing/",
+      "cat": "leasing-screening",
+      "desc": "RentPrep is a community driven tenant screening services offering credit checks and rental background checks for tenant applicants.",
+      "model": "quote"
+    },
+    {
+      "slug": "myrental",
+      "name": "MyRental",
+      "url": "https://www.myrental.com",
+      "pricingUrl": "https://www.myrental.com",
+      "cat": "leasing-screening",
+      "desc": "An innovative suite of tenant screening services including renter eviction history, background search reports and tenant credit score. Join MyRental.com today!",
+      "model": "quote"
+    },
+    {
+      "slug": "applyconnect",
+      "name": "ApplyConnect",
+      "url": "https://www.applyconnect.com",
+      "pricingUrl": "https://www.applyconnect.com",
+      "cat": "leasing-screening",
+      "desc": "ApplyConnect \u2014 Tenant screening, leasing automation, and applicant verification platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "findigs",
+      "name": "Findigs",
+      "url": "https://www.findigs.com",
+      "pricingUrl": "https://www.findigs.com",
+      "cat": "leasing-screening",
+      "desc": "Findigs \u2014 Tenant screening, leasing automation, and applicant verification platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "certn",
+      "name": "Certn",
+      "url": "https://certn.co",
+      "pricingUrl": "https://certn.co",
+      "cat": "leasing-screening",
+      "desc": "Thousands of companies worldwide rely on Certn&#039;s integrated background screening to secure the right people with an 80% reduced time to hire.",
+      "model": "quote"
+    },
+    {
+      "slug": "snappt",
+      "name": "Snappt",
+      "url": "https://snappt.com",
+      "pricingUrl": "https://snappt.com",
+      "cat": "leasing-screening",
+      "desc": "Prevent tenant fraud which leads to evictions and bad debt. Stop fraud in its tracks with Snappt",
+      "model": "quote"
+    },
+    {
+      "slug": "two-dots",
+      "name": "Two Dots",
+      "url": "https://www.twodots.net",
+      "pricingUrl": "https://www.twodots.net",
+      "cat": "leasing-screening",
+      "desc": "Two Dots runs managed approvals for multifamily. Evie, the AI Approval Agent, verifies complex income, investigates fraud and works directly with applicants from application to lease.",
+      "model": "quote"
+    },
+    {
+      "slug": "funnel-leasing",
+      "name": "Funnel Leasing",
+      "url": "https://funnelleasing.com",
+      "pricingUrl": "https://funnelleasing.com",
+      "cat": "leasing-screening",
+      "desc": "Our revolutionary CRM property management software saves both time and money for agents and owners while making leasing more efficient.",
+      "model": "quote"
+    },
+    {
+      "slug": "knock-crm",
+      "name": "Knock CRM",
+      "url": "https://www.knockcrm.com",
+      "pricingUrl": "https://www.knockcrm.com",
+      "cat": "leasing-screening",
+      "desc": "Knock CRM \u2014 Tenant screening, leasing automation, and applicant verification platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "eliseai",
+      "name": "EliseAI",
+      "url": "https://www.eliseai.com",
+      "pricingUrl": "https://www.eliseai.com",
+      "cat": "leasing-screening",
+      "desc": "EliseAI is the leading AI platform for property management and healthcare, using automation and conversational AI to streamline communications and operations.",
+      "model": "quote"
+    },
+    {
+      "slug": "rhino",
+      "name": "Rhino",
+      "url": "https://www.sayrhino.com",
+      "pricingUrl": "https://www.sayrhino.com",
+      "cat": "leasing-screening",
+      "desc": "Greenlight is a faster, easier, and more affordable way to meet move-in requirements. Streamline your renting experience through one platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "jetty",
+      "name": "Jetty",
+      "url": "https://www.jetty.com",
+      "pricingUrl": "https://www.jetty.com",
+      "cat": "leasing-screening",
+      "desc": "Jetty is the financial services company for real estate. Our products are designed to improve the financial lives of renters and their property managers.",
+      "model": "quote"
+    },
+    {
+      "slug": "theguarantors",
+      "name": "TheGuarantors",
+      "url": "https://www.theguarantors.com",
+      "pricingUrl": "https://www.theguarantors.com",
+      "cat": "leasing-screening",
+      "desc": "Discover TheGuarantors: Revolutionizing rental access and affordability for American households with innovative fintech solutions and best-in-class partnerships.",
+      "model": "quote"
+    },
+    {
+      "slug": "obligo",
+      "name": "Obligo",
+      "url": "https://www.myobligo.com",
+      "pricingUrl": "https://www.myobligo.com",
+      "cat": "leasing-screening",
+      "desc": "Say goodbye to traditional security deposits with Obligo&#x27;s flexible deposit alternatives. Trusted by over 1 million homes, we simplify renting with no deposit options for renters and streamlined deposit management f",
+      "model": "quote"
+    },
+    {
+      "slug": "leaselock",
+      "name": "LeaseLock",
+      "url": "https://leaselock.com",
+      "pricingUrl": "https://leaselock.com",
+      "cat": "leasing-screening",
+      "desc": "LeaseLock \u2014 Tenant screening, leasing automation, and applicant verification platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "matterport",
+      "name": "Matterport",
+      "url": "https://matterport.com",
+      "pricingUrl": "https://matterport.com/pricing",
+      "cat": "leasing-screening",
+      "desc": "Our 3D cameras and virtual tour software platform help you digitize your building, automatically create 3D tours, 4K print quality photos, schematic floor plans, OBJ files, point clouds, videos, and more.",
+      "model": "quote"
+    },
+    {
+      "slug": "leasehawk",
+      "name": "LeaseHawk",
+      "url": "https://www.leasehawk.com",
+      "pricingUrl": "https://www.leasehawk.com",
+      "cat": "leasing-screening",
+      "desc": "Our revolutionary CRM property management software saves both time and money for agents and owners while making leasing more efficient.",
+      "model": "quote"
+    },
+    {
+      "slug": "hostaway",
+      "name": "Hostaway",
+      "url": "https://www.hostaway.com",
+      "pricingUrl": "https://www.hostaway.com/pricing/",
+      "cat": "short-term-rental",
+      "desc": "Manage your short-term rental properties across multiple channels like Airbnb, Vrbo and Booking.com with Hostaway&amp;#39;s #1 vacation rental software.",
+      "model": "quote"
+    },
+    {
+      "slug": "uplisting",
+      "name": "Uplisting",
+      "url": "https://www.uplisting.io",
+      "pricingUrl": "https://www.uplisting.io/pricing",
+      "cat": "short-term-rental",
+      "desc": "Simplify, automate, and grow your short term rental business with Uplisting. Try it free for 14 days.",
+      "model": "quote"
+    },
+    {
+      "slug": "hostfully",
+      "name": "Hostfully",
+      "url": "https://www.hostfully.com",
+      "pricingUrl": "https://www.hostfully.com/pricing/",
+      "cat": "short-term-rental",
+      "desc": "Hostfully \u2014 Vacation rental channel manager, direct booking, and dynamic pricing platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "smoobu",
+      "name": "Smoobu",
+      "url": "https://www.smoobu.com",
+      "pricingUrl": "https://www.smoobu.com/en/pricing/",
+      "cat": "short-term-rental",
+      "desc": "Simplify your short-term rental business with our Channel Manager, Property Management System (PMS), Guest Communication, and more!",
+      "model": "quote"
+    },
+    {
+      "slug": "breezeway",
+      "name": "Breezeway",
+      "url": "https://www.breezeway.io",
+      "pricingUrl": "https://www.breezeway.io",
+      "cat": "short-term-rental",
+      "desc": "Breezeway \u2014 Vacation rental channel manager, direct booking, and dynamic pricing platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "operto",
+      "name": "Operto",
+      "url": "https://www.operto.com",
+      "pricingUrl": "https://www.operto.com",
+      "cat": "short-term-rental",
+      "desc": "Operto&#039;s comprehensive hospitality management software streamlines operations, enhances guest experiences, and drives growth.",
+      "model": "quote"
+    },
+    {
+      "slug": "streamline-vrs",
+      "name": "Streamline VRS",
+      "url": "https://www.streamlinevrs.com",
+      "pricingUrl": "https://www.streamlinevrs.com",
+      "cat": "short-term-rental",
+      "desc": "Streamline is the best Vacation Rental Property Management Software in the industry! Offering a complete suite of tools to improve operations, revenue management, and distribution. Click to demo today!",
+      "model": "quote"
+    },
+    {
+      "slug": "escapia",
+      "name": "Escapia",
+      "url": "https://www.escapia.com",
+      "pricingUrl": "https://www.escapia.com",
+      "cat": "short-term-rental",
+      "desc": "Vacation rental trust accounting, robust owner reporting, a vacation rental channel manager - learn what makes Escapia the #1 Vrbo property management system around.",
+      "model": "quote"
+    },
+    {
+      "slug": "tokeet",
+      "name": "Tokeet",
+      "url": "https://www.tokeet.com",
+      "pricingUrl": "https://www.tokeet.com/pricing/",
+      "cat": "short-term-rental",
+      "desc": "Tokeet \u2014 Vacation rental channel manager, direct booking, and dynamic pricing platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "beds24",
+      "name": "Beds24",
+      "url": "https://beds24.com",
+      "pricingUrl": "https://beds24.com/pricing.html",
+      "cat": "short-term-rental",
+      "desc": "Manage bookings, channels, calendars, payments and guest communications with Beds24&#039;s all-in-one software for vacation rentals, hotels and property managers.",
+      "model": "quote"
+    },
+    {
+      "slug": "cloudbeds",
+      "name": "Cloudbeds",
+      "url": "https://www.cloudbeds.com",
+      "pricingUrl": "https://www.cloudbeds.com/pricing/",
+      "cat": "short-term-rental",
+      "desc": "Cloudbeds powers the world\u2019s most ambitious hotels. 2021-2026 Best Hospitality Management Software, Top Channel Manager, Top PMS, and more.",
+      "model": "quote"
+    },
+    {
+      "slug": "mews",
+      "name": "Mews",
+      "url": "https://www.mews.com",
+      "pricingUrl": "https://www.mews.com/en/pricing",
+      "cat": "short-term-rental",
+      "desc": "Mews is a cloud-based hospitality management software trusted by 15,000+ properties to automate operations, boost revenue &amp; power the guest experience.",
+      "model": "quote"
+    },
+    {
+      "slug": "touch-stay",
+      "name": "Touch Stay",
+      "url": "https://touchstay.com",
+      "pricingUrl": "https://touchstay.com/pricing/",
+      "cat": "short-term-rental",
+      "desc": "Everything your guests need in one link: check-in details, Wi-Fi, local tips and upsells. One branded guidebook, auto-sent with every booking.",
+      "model": "quote"
+    },
+    {
+      "slug": "enso-connect",
+      "name": "Enso Connect",
+      "url": "https://ensoconnect.com",
+      "pricingUrl": "https://ensoconnect.com",
+      "cat": "short-term-rental",
+      "desc": "Enso Connect\u2019s AI agents run guest experience end-to-end for vacation rentals and boutique hotels: messaging, check-in and upsells in one place. Book a demo.",
+      "model": "quote"
+    },
+    {
+      "slug": "stayfi",
+      "name": "StayFi",
+      "url": "https://stayfi.com",
+      "pricingUrl": "https://stayfi.com/pricing/",
+      "cat": "short-term-rental",
+      "desc": "WiFi &amp; Guest Marketing Built For Vacation Rentals: brand WiFi, collect guest data, automate email &amp; SMS, and upsell effortlessly.",
+      "model": "quote"
+    },
+    {
+      "slug": "enumerate",
+      "name": "Enumerate",
+      "url": "https://www.goenumerate.com",
+      "pricingUrl": "https://www.goenumerate.com",
+      "cat": "hoa-community",
+      "desc": "Run your communities on one connected platform. Enumerate",
+      "model": "quote"
+    },
+    {
+      "slug": "vantaca",
+      "name": "Vantaca",
+      "url": "https://www.vantaca.com",
+      "pricingUrl": "https://www.vantaca.com",
+      "cat": "hoa-community",
+      "desc": "Vantaca is HOA management software built for community association management companies. Automate operations, improve financials, and scale without adding staff.",
+      "model": "quote"
+    },
+    {
+      "slug": "townsq",
+      "name": "TownSq",
+      "url": "https://www.townsq.io",
+      "pricingUrl": "https://www.townsq.io",
+      "cat": "hoa-community",
+      "desc": "Simplify community living with TownSq, the all-in-one HOA management software and community app that streamlines communication and daily operations.",
+      "model": "quote"
+    },
+    {
+      "slug": "cinc-systems",
+      "name": "CINC Systems",
+      "url": "https://cincsystems.com",
+      "pricingUrl": "https://cincsystems.com",
+      "cat": "hoa-community",
+      "desc": "CINC Systems offers AI-powered Association Management Software to streamline HOA and COA operations, improve resident experience, and ease board tasks.",
+      "model": "quote"
+    },
+    {
+      "slug": "buildinglink",
+      "name": "BuildingLink",
+      "url": "https://www.buildinglink.com",
+      "pricingUrl": "https://www.buildinglink.com",
+      "cat": "hoa-community",
+      "desc": "Built for community managers &amp; association boards, BuildingLink\u2019s community management software helps you streamline operations and elevate resident experiences.",
+      "model": "quote"
+    },
+    {
+      "slug": "frontsteps",
+      "name": "FRONTSTEPS",
+      "url": "https://www.frontsteps.com",
+      "pricingUrl": "https://www.frontsteps.com",
+      "cat": "hoa-community",
+      "desc": "FRONTSTEPS is HOA management software for community management companies, connecting accounting, payments, resident engagement, security, and AI automation.",
+      "model": "quote"
+    },
+    {
+      "slug": "hoa-express",
+      "name": "HOA Express",
+      "url": "https://www.hoa-express.com",
+      "pricingUrl": "https://www.hoa-express.com/pricing",
+      "cat": "hoa-community",
+      "desc": "Join the thousands of HOAs that love HOA Express! A delightfully easy HOA website platform with blast emails, online payments, and document storage.",
+      "model": "quote"
+    },
+    {
+      "slug": "hoa-sites",
+      "name": "HOA Sites",
+      "url": "https://www.hoa-sites.com",
+      "pricingUrl": "https://www.hoa-sites.com",
+      "cat": "hoa-community",
+      "desc": "We design, build, host, manage and support your HOA website. Communication, payments and document tools built in for compliance.",
+      "model": "quote"
+    },
+    {
+      "slug": "nabr-network",
+      "name": "Nabr Network",
+      "url": "https://nabrnetwork.com",
+      "pricingUrl": "https://nabrnetwork.com",
+      "cat": "hoa-community",
+      "desc": "Enumerate Engage is the industry",
+      "model": "quote"
+    },
+    {
+      "slug": "smartwebs",
+      "name": "Smartwebs",
+      "url": "https://www.smartwebs.com",
+      "pricingUrl": "https://www.smartwebs.com",
+      "cat": "hoa-community",
+      "desc": "Simplify accounting, violations, ARC, and payments with Smartwebs, the complete all-in-one HOA software trusted by communities nationwide.",
+      "model": "quote"
+    },
+    {
+      "slug": "stratapress",
+      "name": "StrataPress",
+      "url": "https://www.stratapress.com",
+      "pricingUrl": "https://www.stratapress.com",
+      "cat": "hoa-community",
+      "desc": "Order Form B and Form F certificates, bylaws and minutes from 2,200+ BC strata corporations, and run your strata&#039;s owner portal on StrataPress.",
+      "model": "quote"
+    },
+    {
+      "slug": "homewisedocs",
+      "name": "HomeWiseDocs",
+      "url": "https://www.homewisedocs.com",
+      "pricingUrl": "https://www.homewisedocs.com",
+      "cat": "hoa-community",
+      "desc": "Order HOA disclosure information &amp; documents to ensure a successful real estate transaction.",
+      "model": "quote"
+    },
+    {
+      "slug": "condosites",
+      "name": "CondoSites",
+      "url": "https://www.condosites.com",
+      "pricingUrl": "https://www.condosites.com",
+      "cat": "hoa-community",
+      "desc": "Easy to use, feature rich, mobile friendly, custom design website for condominiums and HOAs. Month-to-month service, friendly unlimited email and phone support, and no startup fees.",
+      "model": "quote"
+    },
+    {
+      "slug": "memberclicks",
+      "name": "MemberClicks",
+      "url": "https://www.memberclicks.com",
+      "pricingUrl": "https://www.memberclicks.com",
+      "cat": "hoa-community",
+      "desc": "MemberClicks provides robust Association Management Software for Professional Associations, Trade Associations and Nonprofits. A purpose-built software solution designed to simplify your membership management. Request a ",
+      "model": "quote"
+    },
+    {
+      "slug": "senearthco",
+      "name": "SenEarthCo",
+      "url": "https://www.senearthco.com",
+      "pricingUrl": "https://www.senearthco.com",
+      "cat": "hoa-community",
+      "desc": "SenEarthCo\u00ae is the most powerful HOA Management Software made for the Association Management industry. Learn how SenEarthCo can simplify your HOA operations.",
+      "model": "quote"
+    },
+    {
+      "slug": "argus-enterprise",
+      "name": "ARGUS Enterprise",
+      "url": "https://www.altusgroup.com",
+      "pricingUrl": "https://www.altusgroup.com",
+      "cat": "commercial-cre",
+      "desc": "Altus Group provides the global CRE industry with asset intelligence driven by our data-powered ARGUS technology, analytics and deep industry expertise.",
+      "model": "quote"
+    },
+    {
+      "slug": "costar-real-estate-manager",
+      "name": "CoStar Real Estate Manager",
+      "url": "https://www.costarmanager.com",
+      "pricingUrl": "https://www.costarmanager.com",
+      "cat": "commercial-cre",
+      "desc": "The most recommended lease management platform for office and retail tenant portfolios of commercial real estate.",
+      "model": "quote"
+    },
+    {
+      "slug": "visual-lease",
+      "name": "Visual Lease",
+      "url": "https://visuallease.com",
+      "pricingUrl": "https://visuallease.com",
+      "cat": "commercial-cre",
+      "desc": "Optimize your lease portfolio with Visual Lease, the leading enterprise lease accounting and management software. Ensure ASC 842, IFRS 16, and GASB 87 compliance while driving efficiency, visibility, and smarter financia",
+      "model": "quote"
+    },
+    {
+      "slug": "leasequery",
+      "name": "FinQuery (LeaseQuery)",
+      "url": "https://finquery.com",
+      "pricingUrl": "https://finquery.com",
+      "cat": "commercial-cre",
+      "desc": "FinQuery empowers accounting &amp; finance professionals with top-rated software for lease accounting, fixed assets, debt, accruals, &amp; more.",
+      "model": "quote"
+    },
+    {
+      "slug": "leasecake",
+      "name": "Leasecake",
+      "url": "https://www.leasecake.com",
+      "pricingUrl": "https://www.leasecake.com/pricing",
+      "cat": "commercial-cre",
+      "desc": "Modern lease management and accounting software built for multi-unit operators. Reduce risk, improve visibility, and keep teams aligned.",
+      "model": "quote"
+    },
+    {
+      "slug": "occupier",
+      "name": "Occupier",
+      "url": "https://www.occupier.com",
+      "pricingUrl": "https://www.occupier.com",
+      "cat": "commercial-cre",
+      "desc": "Manage commercial leases in one platform using critical date tracking, portfolio insights, automated accounting, and audit-ready compliance for every team.",
+      "model": "quote"
+    },
+    {
+      "slug": "proda",
+      "name": "PRODA",
+      "url": "https://www.proda.ai",
+      "pricingUrl": "https://www.proda.ai",
+      "cat": "commercial-cre",
+      "desc": "Turn any rent roll or operating statement into standardized, error-checked data in minutes. Any format, asset class, language or currency.",
+      "model": "quote"
+    },
+    {
+      "slug": "juniper-square",
+      "name": "Juniper Square",
+      "url": "https://www.junipersquare.com",
+      "pricingUrl": "https://www.junipersquare.com",
+      "cat": "commercial-cre",
+      "desc": "2,300+ private markets GPs rely on Juniper Square\u2019s connected technology, unified data, fund administration expertise, and AI to raise capital more efficiently, streamline operations, and improve the LP experience.",
+      "model": "quote"
+    },
+    {
+      "slug": "investnext",
+      "name": "InvestNext",
+      "url": "https://www.investnext.com",
+      "pricingUrl": "https://www.investnext.com/pricing/",
+      "cat": "commercial-cre",
+      "desc": "Real estate investment management software built to manage capital and strengthen investor relationships\u2014all in one modern platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "syndicationpro",
+      "name": "SyndicationPro",
+      "url": "https://syndicationpro.com",
+      "pricingUrl": "https://syndicationpro.com/pricing/",
+      "cat": "commercial-cre",
+      "desc": "SyndicationPro is a real estate syndication software that helps you manage your capital, leads and investors at ease. Get a CRM &amp; launch your investor portal now!",
+      "model": "quote"
+    },
+    {
+      "slug": "covercy",
+      "name": "Covercy",
+      "url": "https://www.covercy.com",
+      "pricingUrl": "https://www.covercy.com",
+      "cat": "commercial-cre",
+      "desc": "Raise capital, manage investors, automate distributions, and move money \u2014 all from one command center purpose-built for real estate GPs.",
+      "model": "quote"
+    },
+    {
+      "slug": "arch-co",
+      "name": "Arch",
+      "url": "https://www.arch.co",
+      "pricingUrl": "https://www.arch.co",
+      "cat": "commercial-cre",
+      "desc": "Arch verifies private markets data at the source across the investment lifecycle, helping investors manage risk and operate with more confidence.",
+      "model": "quote"
+    },
+    {
+      "slug": "cove",
+      "name": "Cove",
+      "url": "https://cove.is",
+      "pricingUrl": "https://cove.is",
+      "cat": "commercial-cre",
+      "desc": "Run your building from one place with Cove\u2019s Commercial Property Management Software \u2014 seamless operations and tenant experience in one platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "hqo",
+      "name": "HqO",
+      "url": "https://www.hqo.com",
+      "pricingUrl": "https://www.hqo.com",
+      "cat": "commercial-cre",
+      "desc": "HqO is the system of action for commercial real estate. One record of every building, your software tools seamlessly integrated, and REX, the AI operator that does the routine work.",
+      "model": "quote"
+    },
+    {
+      "slug": "dealpath",
+      "name": "Dealpath",
+      "url": "https://www.dealpath.com",
+      "pricingUrl": "https://www.dealpath.com",
+      "cat": "commercial-cre",
+      "desc": "Manage acquisitions, dispositions, development, and financing across teams with a single deal management platform, providing real-time visibility.",
+      "model": "quote"
+    },
+    {
+      "slug": "buildout",
+      "name": "Buildout",
+      "url": "https://www.buildout.com",
+      "pricingUrl": "https://www.buildout.com/pricing",
+      "cat": "commercial-cre",
+      "desc": "Buildout is AI-powered commercial real estate brokerage software that connects prospecting, CRM, marketing, underwriting, workflows, reporting and transaction management in one platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "realdata",
+      "name": "RealData",
+      "url": "https://www.realdata.com",
+      "pricingUrl": "https://www.realdata.com",
+      "cat": "commercial-cre",
+      "desc": "Make smarter real estate decisions with RealData&#039;s comprehensive ecourses. Evaluate opportunities and achieve success with data-driven precision.",
+      "model": "quote"
+    },
+    {
+      "slug": "storable",
+      "name": "Storable (SiteLink)",
+      "url": "https://www.storable.com",
+      "pricingUrl": "https://www.storable.com",
+      "cat": "commercial-cre",
+      "desc": "Storable (SiteLink) \u2014 Commercial real estate lease, asset operations, and investor workflow platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "self-storage-manager",
+      "name": "Self Storage Manager",
+      "url": "https://www.selfstoragemanager.com",
+      "pricingUrl": "https://www.selfstoragemanager.com",
+      "cat": "commercial-cre",
+      "desc": "Self Storage Manager\u2122 is cloud-based self-storage software that streamlines operations, enhances efficiency, and boosts revenue for self-storage operators",
+      "model": "quote"
+    },
+    {
+      "slug": "propertyboss",
+      "name": "Doorsey",
+      "url": "https://www.propertyboss.com",
+      "pricingUrl": "https://www.propertyboss.com",
+      "cat": "pms-residential",
+      "desc": "Doorsey \u2014 Residential property management, rent collection, and maintenance workflow platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "truerent",
+      "name": "TrueRent",
+      "url": "https://www.truerent.com",
+      "pricingUrl": "https://www.truerent.com",
+      "cat": "pms-residential",
+      "desc": "TrueRent \u2014 Residential property management, rent collection, and maintenance workflow platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "mynd",
+      "name": "Mynd",
+      "url": "https://www.mynd.co",
+      "pricingUrl": "https://www.mynd.co",
+      "cat": "pms-residential",
+      "desc": "Mynd \u2014 Residential property management, rent collection, and maintenance workflow platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "belong-home",
+      "name": "Belong Home",
+      "url": "https://belonghome.com",
+      "pricingUrl": "https://belonghome.com",
+      "cat": "pms-residential",
+      "desc": "Belong Home \u2014 Residential property management, rent collection, and maintenance workflow platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "evernest",
+      "name": "Evernest",
+      "url": "https://www.evernest.co",
+      "pricingUrl": "https://www.evernest.co",
+      "cat": "pms-residential",
+      "desc": "Evernest \u2014 Residential property management, rent collection, and maintenance workflow platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "rentsimple",
+      "name": "RentSimple",
+      "url": "https://www.rentsimplepm.com",
+      "pricingUrl": "https://www.rentsimplepm.com",
+      "cat": "pms-residential",
+      "desc": "RentSimple \u2014 Residential property management, rent collection, and maintenance workflow platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "rentware",
+      "name": "Rentware",
+      "url": "https://rentware.com",
+      "pricingUrl": "https://rentware.com/pricing/",
+      "cat": "pms-residential",
+      "desc": "Rentware \u2014 Residential property management, rent collection, and maintenance workflow platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "landlordmax",
+      "name": "LandlordMax",
+      "url": "https://www.landlordmax.com",
+      "pricingUrl": "https://www.landlordmax.com/pricing.html",
+      "cat": "pms-residential",
+      "desc": "LandlordMax \u2014 Residential property management, rent collection, and maintenance workflow platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "rentmaster",
+      "name": "RentMaster",
+      "url": "https://www.rentmaster.com",
+      "pricingUrl": "https://www.rentmaster.com",
+      "cat": "pms-residential",
+      "desc": "RentMaster \u2014 Residential property management, rent collection, and maintenance workflow platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "chintaro",
+      "name": "Chintaro",
+      "url": "https://www.chintaro.com.au",
+      "pricingUrl": "https://www.chintaro.com.au",
+      "cat": "pms-residential",
+      "desc": "Chintaro \u2014 Residential property management, rent collection, and maintenance workflow platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "reapit",
+      "name": "Reapit",
+      "url": "https://www.reapit.com",
+      "pricingUrl": "https://www.reapit.com",
+      "cat": "pms-residential",
+      "desc": "Reapit \u2014 Residential property management, rent collection, and maintenance workflow platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "street-co",
+      "name": "Street.co.uk",
+      "url": "https://street.co.uk",
+      "pricingUrl": "https://street.co.uk",
+      "cat": "pms-residential",
+      "desc": "Street.co.uk \u2014 Residential property management, rent collection, and maintenance workflow platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "apex27",
+      "name": "Apex27",
+      "url": "https://apex27.co.uk",
+      "pricingUrl": "https://apex27.co.uk/pricing",
+      "cat": "pms-residential",
+      "desc": "Apex27 \u2014 Residential property management, rent collection, and maintenance workflow platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "kamma",
+      "name": "Kamma",
+      "url": "https://www.kammadata.com",
+      "pricingUrl": "https://www.kammadata.com",
+      "cat": "pms-residential",
+      "desc": "Kamma \u2014 Residential property management, rent collection, and maintenance workflow platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "fixflo",
+      "name": "Fixflo",
+      "url": "https://www.fixflo.com",
+      "pricingUrl": "https://www.fixflo.com",
+      "cat": "pms-residential",
+      "desc": "Fixflo \u2014 Residential property management, rent collection, and maintenance workflow platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "latchel",
+      "name": "Latchel",
+      "url": "https://latchel.com",
+      "pricingUrl": "https://latchel.com/pricing/",
+      "cat": "pms-residential",
+      "desc": "Latchel \u2014 Residential property management, rent collection, and maintenance workflow platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "happyco",
+      "name": "HappyCo",
+      "url": "https://happy.co",
+      "pricingUrl": "https://happy.co",
+      "cat": "pms-residential",
+      "desc": "HappyCo \u2014 Residential property management, rent collection, and maintenance workflow platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "zinspector",
+      "name": "zInspector",
+      "url": "https://zinspector.com",
+      "pricingUrl": "https://zinspector.com/pricing/",
+      "cat": "pms-residential",
+      "desc": "zInspector \u2014 Residential property management, rent collection, and maintenance workflow platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "paynearme",
+      "name": "PayNearMe",
+      "url": "https://home.paynearme.com",
+      "pricingUrl": "https://home.paynearme.com",
+      "cat": "pms-residential",
+      "desc": "PayNearMe \u2014 Residential property management, rent collection, and maintenance workflow platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "flex-rent",
+      "name": "Flex",
+      "url": "https://getflex.com",
+      "pricingUrl": "https://getflex.com",
+      "cat": "pms-residential",
+      "desc": "Flex \u2014 Residential property management, rent collection, and maintenance workflow platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "bilt-rewards",
+      "name": "Bilt Rewards",
+      "url": "https://www.biltrewards.com",
+      "pricingUrl": "https://www.biltrewards.com",
+      "cat": "pms-residential",
+      "desc": "Bilt Rewards \u2014 Residential property management, rent collection, and maintenance workflow platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "experian-rentbureau",
+      "name": "Experian Connect",
+      "url": "https://www.experian.com/rentbureau/",
+      "pricingUrl": "https://www.experian.com/rentbureau/",
+      "cat": "leasing-screening",
+      "desc": "Experian Connect \u2014 Tenant screening, leasing automation, and applicant verification platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "renttrack",
+      "name": "RentTrack",
+      "url": "https://www.renttrack.com",
+      "pricingUrl": "https://www.renttrack.com",
+      "cat": "leasing-screening",
+      "desc": "RentTrack \u2014 Tenant screening, leasing automation, and applicant verification platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "backgroundchecks",
+      "name": "BackgroundChecks.com",
+      "url": "https://www.backgroundchecks.com",
+      "pricingUrl": "https://www.backgroundchecks.com",
+      "cat": "leasing-screening",
+      "desc": "BackgroundChecks.com \u2014 Tenant screening, leasing automation, and applicant verification platform.",
+      "model": "quote"
+    },
+    {
+      "slug": "realync",
+      "name": "Realync",
+      "url": "https://www.realync.com",
+      "pricingUrl": "https://www.realync.com",
+      "cat": "leasing-screening",
+      "desc": "Realync \u2014 Tenant screening, leasing automation, and applicant verification platform.",
+      "model": "quote"
+    }
+  ]
+}

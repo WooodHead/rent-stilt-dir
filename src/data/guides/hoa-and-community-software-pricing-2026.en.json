@@ -1,0 +1,599 @@
+{
+  "slug": "hoa-and-community-software-pricing-2026",
+  "title": "HOA and Community Association Software Pricing Guide (2026)",
+  "subtitle": "Verified 2026 rate cards across six commercial HOA platforms, three self-hosted open-source repositories, and mixed residential PMS benchmarks modeled from 25 to 500 units.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational software pricing comparison only. All commercial rates reflect published 2026 vendor pricing snapshots and clearly labeled linear projections or illustrative self-hosting budgets where vendors require custom quotes above entry tiers. This guide does not constitute HOA legal governance advice, fair-housing guidance, software-licensing legal opinion, reserve-study certification, tax, accounting, or brokerage advice. Consult a qualified attorney, CPA, or licensed community association manager before adopting software, payment surcharges, or bylaws.",
+  "sections": [
+    {
+      "heading": "Why HOA Software Pricing Behaves Differently From Rental PMS",
+      "paragraphs": [
+        "Homeowners associations, condominium boards, and strata councils buy software under completely different budget rules than residential landlords. A landlord measures software cost against rental gross receipts and tax-deductible operating expenses, while a community board justifies every dollar directly inside an annual assessment budget audited by homeowners who attend the same meetings.",
+        "That scrutiny makes predictable billing models especially important. Across the six verified commercial HOA platforms tracked in our 2026 directory, vendors rely on three distinct pricing shapes: flat unit-bracket tiers (PayHOA, EasyHOA, Condo Control, and entry-floor HOA Life), per-unit rates with a monthly minimum (Neigbrs by Vinteum), and fixed annual community licensing (RunHOA).",
+        "Because most volunteer boards rotate treasurers and presidents every one to three years, total software cost cannot stop at the annual subscription line. Onboarding effort, accounting export rights, payment-processing fee allocation, violation-letter postage, and volunteer training hours often exceed the base license price over a three-year term.",
+        "This guide compares every verified 2026 HOA commercial rate card side by side with three self-hosted open-source HOA projects (open-condo, MicroCommunity, and hausverwaltung) and neighboring mixed-portfolio property management benchmarks. Whenever a vendor only publishes an entry tier without upper-bracket unit caps, this audit labels higher unit counts explicitly as quote-required or linear formula projections rather than inventing unverified prices."
+      ],
+      "bullets": [
+        "Flat-tier vendors simplify budgeting inside small brackets, but jumping one unit past a tier boundary triggers a step-change invoice.",
+        "Per-unit plans with monthly minimums penalize very small associations on effective cost per door until the portfolio crosses the minimum floor.",
+        "Fixed annual community fees crush per-door cost at 100 to 500 units, provided the platform actually includes the accounting, architectural review, and voting depth your association needs.",
+        "Open-source HOA software eliminates license invoices completely, shifting the real expense to cloud hosting, automated backups, payment-rail integration, and technical volunteer continuity."
+      ]
+    },
+    {
+      "heading": "Verified 2026 Commercial and Open-Source HOA Rate Cards",
+      "paragraphs": [
+        "The master table below compiles all six verified commercial HOA platforms alongside all three verified open-source HOA repositories from our 2026 dataset. Annual billing rates are shown next to monthly rates whenever both were captured on official pricing pages.",
+        "Pay close attention to the exact unit boundary column. PayHOA and EasyHOA both publish $49/month entry pricing for 1 to 25 units ($588/year), while PayHOA charges $54/month on monthly billing ($648/year, a 10.2% surcharge over annual billing). Condo Control begins at $67.50/month ($810/year) for communities under 50 units. Neigbrs by Vinteum lists $0.79/unit/month billed annually with a $79/month minimum ($948/year, covering up to 100 units before scaling linearly), versus $0.99/unit/month monthly (a 25.3% monthly premium).",
+        "RunHOA stands apart with a flat $399/year community rate (approximately $33.25/month) labeled All Features Annual. HOA Life sits at the opposite end of entry spending, starting at $199/month ($2,388/year) for modern HOA management workflows. All three open-source platforms carry $0 software license fees under permissive (MIT, Apache-2.0) or network-copyleft (AGPL-3.0) terms, meaning boards pay only infrastructure, integration, and maintenance costs."
+      ],
+      "table": {
+        "headers": [
+          "Platform",
+          "Type / License",
+          "Billing Model",
+          "Annualized Rate",
+          "Monthly List Rate",
+          "Verified Unit Coverage",
+          "Annual Entry Floor"
+        ],
+        "rows": [
+          [
+            "PayHOA",
+            "Commercial SaaS",
+            "Flat tier",
+            "$49.00/mo ($588/yr)",
+            "$54.00/mo ($648/yr)",
+            "1–25 units verified",
+            "$588/yr"
+          ],
+          [
+            "EasyHOA",
+            "Commercial SaaS",
+            "Flat tiers",
+            "$49, $69, $89, $99/mo tiers",
+            "$49, $69, $89, $99/mo",
+            "1–25 units at $49/mo; upper tier cutoffs require vendor confirmation",
+            "$588/yr"
+          ],
+          [
+            "Condo Control",
+            "Commercial SaaS",
+            "Flat entry tier",
+            "$67.50/mo ($810/yr)",
+            "$67.50/mo ($810/yr)",
+            "Under 50 units verified",
+            "$810/yr"
+          ],
+          [
+            "Neigbrs by Vinteum",
+            "Commercial SaaS",
+            "Per-unit + minimum",
+            "$0.79/unit/mo ($79/mo min)",
+            "$0.99/unit/mo",
+            "Up to 100 units at $79/mo floor; linear formula above 100",
+            "$948/yr"
+          ],
+          [
+            "RunHOA",
+            "Commercial SaaS",
+            "Flat annual community",
+            "$33.25/mo equiv. ($399/yr)",
+            "Annual billing ($399/yr)",
+            "Published flat All Features Annual (confirm fair-use cap above 300 units)",
+            "$399/yr"
+          ],
+          [
+            "HOA Life",
+            "Commercial SaaS",
+            "Flat entry floor",
+            "$199.00/mo ($2,388/yr)",
+            "$199.00/mo ($2,388/yr)",
+            "Starting floor; exact door caps and add-ons require vendor quote",
+            "$2,388/yr"
+          ],
+          [
+            "open-condo (condo)",
+            "Open Source (MIT)",
+            "Self-hosted",
+            "$0 license",
+            "$0 license",
+            "No per-door license cap (440 GitHub stars)",
+            "$0 license + infra"
+          ],
+          [
+            "MicroCommunity",
+            "Open Source (Apache-2.0)",
+            "Self-hosted",
+            "$0 license",
+            "$0 license",
+            "No per-door license cap (976 GitHub stars)",
+            "$0 license + infra"
+          ],
+          [
+            "hausverwaltung",
+            "Open Source (AGPL-3.0)",
+            "Self-hosted",
+            "$0 license",
+            "$0 license",
+            "Multi-tenant rental & WEG/HOA; no license cap (32 GitHub stars)",
+            "$0 license + infra"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Annual Software Cost Model: 25, 50, 100, 150, 300, and 500 Units",
+      "paragraphs": [
+        "Boards frequently underestimate how sharply rankings reorder between 25 homes and 500 homes. The table below maps annual software license spend across six benchmark community sizes: 25, 50, 100, 150, 300, and 500 units. Annual billing rates are applied throughout so every vendor is judged on the same 12-month horizon.",
+        "Only verified tier figures and explicit linear rate multiplications appear as dollar totals. Where a vendor only publishes its entry bracket (such as PayHOA at 1–25 units or Condo Control under 50 units), larger sizes are explicitly marked as quote-required with the verified entry floor rather than fabricated step-ups. For EasyHOA, all four published tiers ($49, $69, $89, and $99/month) correspond to $588 to $1,188/year, though exact door cutoffs above 25 units must be confirmed directly before signing.",
+        "For Neigbrs by Vinteum, the $79/month minimum locks annual cost at $948/year across 25, 50, and 100 units. Above 100 units, the published $0.79/unit/month formula yields $1,422/year at 150 units, $2,844/year at 300 units, and $4,740/year at 500 units on an unbundled linear basis; associations at 300 to 500 units should still request written confirmation of any volume discounts or onboarding charges."
+      ],
+      "table": {
+        "headers": [
+          "Platform (Annual Billing Basis)",
+          "25 Units",
+          "50 Units",
+          "100 Units",
+          "150 Units",
+          "300 Units",
+          "500 Units"
+        ],
+        "rows": [
+          [
+            "RunHOA (Flat Annual)",
+            "$399/yr",
+            "$399/yr",
+            "$399/yr",
+            "$399/yr",
+            "$399/yr*",
+            "$399/yr*"
+          ],
+          [
+            "PayHOA (Annual Plan)",
+            "$588/yr",
+            "Quote ($588+ floor)",
+            "Quote ($588+ floor)",
+            "Quote ($588+ floor)",
+            "Quote ($588+ floor)",
+            "Quote ($588+ floor)"
+          ],
+          [
+            "EasyHOA (Published Tiers)",
+            "$588/yr",
+            "$828–$1,188/yr†",
+            "$828–$1,188/yr†",
+            "Verify tier / quote†",
+            "Verify tier / quote†",
+            "Verify tier / quote†"
+          ],
+          [
+            "Condo Control (<50 Entry)",
+            "$810/yr",
+            "Quote ($810+ floor)",
+            "Quote ($810+ floor)",
+            "Quote ($810+ floor)",
+            "Quote ($810+ floor)",
+            "Quote ($810+ floor)"
+          ],
+          [
+            "Neigbrs by Vinteum ($0.79/u, $79 min)",
+            "$948/yr",
+            "$948/yr",
+            "$948/yr",
+            "$1,422/yr‡",
+            "$2,844/yr‡",
+            "$4,740/yr‡"
+          ],
+          [
+            "HOA Life (Entry Floor)",
+            "$2,388+/yr",
+            "$2,388+/yr",
+            "$2,388+/yr",
+            "Quote ($2,388+ floor)",
+            "Quote ($2,388+ floor)",
+            "Quote ($2,388+ floor)"
+          ],
+          [
+            "OSS HOA (License Only)",
+            "$0 license",
+            "$0 license",
+            "$0 license",
+            "$0 license",
+            "$0 license",
+            "$0 license"
+          ]
+        ]
+      },
+      "bullets": [
+        "* RunHOA lists fixed $399/year flat community pricing; confirm email, document-storage, and unit fair-use thresholds in writing for 300+ unit master associations.",
+        "† EasyHOA publishes $49 (1–25 units), $69, $89, and $99/month tiers ($588–$1,188/yr); verify exact upper-tier door boundaries before budgeting.",
+        "‡ Neigbrs by Vinteum totals above 100 units are linear projections at $0.79/unit/month billed annually; monthly billing at $0.99/unit/month equates to $1,188/yr (100u), $1,782/yr (150u), $3,564/yr (300u), and $5,940/yr (500u) before any custom discounts."
+      ]
+    },
+    {
+      "heading": "Effective Per-Unit Monthly Economics Across Community Sizes",
+      "paragraphs": [
+        "Presenting total annual cost alone misses how homeowners read dues line items. Dividing annual software fees by unit count and 12 months shows the exact monthly burden per household and explains why a platform that looks expensive for a 25-unit townhome row can become cheap inside a 100-unit subdivision.",
+        "At 25 units, RunHOA costs $1.33/unit/month ($15.96/unit/year), PayHOA and EasyHOA tie at $1.96/unit/month ($23.52/unit/year), Condo Control lands at $2.70/unit/month ($32.40/unit/year), Neigbrs by Vinteum hits $3.16/unit/month ($37.92/unit/year) because of its $79/month floor, and HOA Life starts at $7.96/unit/month ($95.52/unit/year).",
+        "By 100 units, Neigbrs by Vinteum drops exactly 75% per door to $0.79/unit/month ($9.48/unit/year), overtaking HOA Life's $1.99/unit/month entry floor by a wide margin. Meanwhile, RunHOA falls to $0.33/unit/month at 100 units, $0.22/unit/month at 150 units, $0.11/unit/month at 300 units, and $0.07/unit/month at 500 units—assuming the association stays within operational limits."
+      ],
+      "table": {
+        "headers": [
+          "Platform (Effective $/Unit/Month)",
+          "25 Units",
+          "50 Units",
+          "100 Units",
+          "150 Units",
+          "300 Units",
+          "500 Units"
+        ],
+        "rows": [
+          [
+            "RunHOA ($399/yr flat)",
+            "$1.33",
+            "$0.67",
+            "$0.33",
+            "$0.22",
+            "$0.11*",
+            "$0.07*"
+          ],
+          [
+            "PayHOA ($588/yr entry)",
+            "$1.96",
+            "Quote",
+            "Quote",
+            "Quote",
+            "Quote",
+            "Quote"
+          ],
+          [
+            "EasyHOA ($588–$1,188/yr)",
+            "$1.96",
+            "$1.38–$1.98†",
+            "$0.69–$0.99†",
+            "Quote",
+            "Quote",
+            "Quote"
+          ],
+          [
+            "Condo Control ($810/yr <50)",
+            "$2.70",
+            "Quote",
+            "Quote",
+            "Quote",
+            "Quote",
+            "Quote"
+          ],
+          [
+            "Neigbrs by Vinteum ($0.79/u, $79 min)",
+            "$3.16",
+            "$1.58",
+            "$0.79",
+            "$0.79‡",
+            "$0.79‡",
+            "$0.79‡"
+          ],
+          [
+            "HOA Life ($2,388/yr floor)",
+            "$7.96+",
+            "$3.98+",
+            "$1.99+",
+            "Quote",
+            "Quote",
+            "Quote"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Hidden Fees, Annual Lock-In Differentials, and Contract Pitfalls",
+      "paragraphs": [
+        "Base SaaS subscriptions rarely capture 100% of an HOA's annual technology outlay. Three cost categories routinely surprise volunteer treasurers after year one: billing-frequency premiums, assessment-collection processing charges, and physical compliance mailings.",
+        "First, check the gap between monthly and annual commitments. PayHOA's verified monthly rate ($54/month) costs $60/year (+10.2%) more than its annual plan ($49/month). Neigbrs by Vinteum's verified monthly unit rate ($0.99/unit/month) runs 25.3% above its annual unit rate ($0.79/unit/month)—a $240/year gap at 100 units, $720/year at 300 units, and $1,200/year at 500 units. On tight association budgets, locking annual billing after a thorough sandbox trial yields guaranteed savings, provided the board preserves exit data-export clauses.",
+        "Second, payment-rail fees for ACH and credit/debit dues collection can dwarf software licensing inside larger communities. If a 300-unit HOA collects $350/month per home ($1.26 million annually) and pays even a modest unpassed processing surcharge, transaction costs quickly eclipse a $399 to $2,844 annual software bill. Always verify whether ACH fees are waived, absorbed by the association, or lawfully passed to the paying owner under state statutes and association declarations.",
+        "Third, verify add-on charges for violation letters, certified USPS mailings, check lockboxes, architectural-review storage, SMS broadcasts, annual election ballots, and historical ledger migration. A vendor offering a low starting fee may still bill separately for physical mail fulfillment, bank-feed reconciliation, or dedicated onboarding coaches."
+      ],
+      "bullets": [
+        "Annual-vs-monthly delta: confirm whether renewal price increases are capped and require 30 to 60 days advance notice before auto-renewal.",
+        "ACH and card economics: ask for written per-transaction ACH fees, card percentages, chargeback fees, and bank-account verification timing.",
+        "Physical mailing & notices: compare unit postage + print fees for statutory assessment notices, late reminders, and violation cure letters.",
+        "Historical migration & accounting: check whether opening balances, vendor 1099 records, reserve-fund allocations, and owner ledgers import cleanly without a paid professional-services package.",
+        "Data portability on exit: require full CSV/PDF export rights for general ledgers, invoices, violation histories, and meeting minutes before executing any annual term."
+      ]
+    },
+    {
+      "heading": "Three Worked Board Budget Cases (Small, Mid-Size, and Master Associations)",
+      "paragraphs": [
+        "The worked scenarios below translate published rates into practical three-year board budget proposals. Commercial software figures use verified 2026 rates or clearly marked linear formulas; self-hosted cloud budgets are labeled explicitly as illustrative infrastructure estimates covering a single managed VPS, offsite encrypted backups, domain/TLS, transactional email, and baseline volunteer technical maintenance.",
+        "Case A models a 24-unit self-managed townhome HOA replacing spreadsheets and checkbooks. Total annual dues collected are assumed at $86,400 ($300/month per home). Every verified commercial HOA plan under 50 units fits under 2.8% of total dues, and PayHOA, EasyHOA, and RunHOA sit below 0.7% of dues. At this tiny scale, self-hosting open-condo or hausverwaltung rarely wins purely on dollars once even $1,200/year in illustrative cloud hosting and minimal technical oversight are counted.",
+        "Case B models a 100-unit suburban single-family HOA collecting $120,000/year ($100/month per home). Here Neigbrs by Vinteum hits its exact inflection point: 100 × $0.79 = $79/month ($948/year, or $9.48/home/year). RunHOA remains at $399/year ($3.99/home/year), creating a $549/year gap ($1,647 over three years), while HOA Life starts at $2,388/year ($23.88/home/year). EasyHOA sits in its published $828–$1,188/year band if 100 units fall within its top bracket (confirm directly).",
+        "Case C models a 300-unit master condominium association collecting $1,080,000/year ($300/month per home). Because boards at 300 units require multi-fund reserve tracking, strict role-based approvals, and reliable ticketing, the table contrasts RunHOA (subject to cap check), Neigbrs by Vinteum's linear formula ($2,844/year), adjacent commercial PMS benchmarks (Yardi Breeze and Propertyware at $3,600/year; AppFolio Core formula at $5,364/year), and a self-hosted MicroCommunity or open-condo deployment with an illustrative $3,600/year infrastructure plus part-time sysadmin budget."
+      ],
+      "table": {
+        "headers": [
+          "Worked Scenario & Option",
+          "Year 1 Software / License",
+          "Annual Est. Ops / Notes",
+          "Annual $/Home",
+          "3-Year Est. Total",
+          "% of Illustrative Annual Dues"
+        ],
+        "rows": [
+          [
+            "Case A (24u, $86.4k dues): RunHOA",
+            "$399/yr",
+            "Verify ACH & mailing fees",
+            "$16.63",
+            "$1,197",
+            "0.46%"
+          ],
+          [
+            "Case A (24u): PayHOA / EasyHOA Annual",
+            "$588/yr",
+            "Covers 1–25 units verified",
+            "$24.50",
+            "$1,764",
+            "0.68%"
+          ],
+          [
+            "Case A (24u): Condo Control (<50u)",
+            "$810/yr",
+            "Covers <50 units verified",
+            "$33.75",
+            "$2,430",
+            "0.94%"
+          ],
+          [
+            "Case A (24u): open-condo (MIT) Self-Host",
+            "$0 license",
+            "$1,200/yr illustrative hosting/ops*",
+            "$50.00",
+            "$3,600",
+            "1.39%"
+          ],
+          [
+            "Case B (100u, $120k dues): RunHOA",
+            "$399/yr",
+            "Lowest cash outlay; confirm features",
+            "$3.99",
+            "$1,197",
+            "0.33%"
+          ],
+          [
+            "Case B (100u): Neigbrs by Vinteum Annual",
+            "$948/yr",
+            "Exact $79/mo inflection point",
+            "$9.48",
+            "$2,844",
+            "0.79%"
+          ],
+          [
+            "Case B (100u): HOA Life (Entry Floor)",
+            "$2,388+/yr",
+            "Confirm upper-tier quote",
+            "$23.88+",
+            "$7,164+",
+            "1.99%+"
+          ],
+          [
+            "Case C (300u, $1.08M dues): Neigbrs Formula",
+            "$2,844/yr‡",
+            "300 × $0.79/mo linear estimate",
+            "$9.48",
+            "$8,532‡",
+            "0.26%"
+          ],
+          [
+            "Case C (300u): Yardi Breeze / Propertyware",
+            "$3,600/yr‡",
+            "300 × $1.00/mo benchmark",
+            "$12.00",
+            "$10,800‡",
+            "0.33%"
+          ],
+          [
+            "Case C (300u): AppFolio Core Formula",
+            "$5,364/yr‡",
+            "300 × $1.49/mo (check minimums)",
+            "$17.88",
+            "$16,092‡",
+            "0.50%"
+          ],
+          [
+            "Case C (300u): MicroCommunity / open-condo",
+            "$0 license",
+            "$3,600/yr illustrative hosting + admin*",
+            "$12.00",
+            "$10,800",
+            "0.33%"
+          ]
+        ]
+      },
+      "bullets": [
+        "* Illustrative self-hosting budgets cover cloud compute, managed backups, TLS/domain, email relay, and light periodic administration—NOT vendor quotes. Hiring an external agency to patch and monitor a server adds significantly higher retainers.",
+        "‡ Formula projections at 300 units multiply published per-door starting rates without volume discounts, setup fees, or add-on modules (such as advanced accounting or portals).",
+        "Notice the strategic insight in Case C: across a $1.08 million association budget, the spread between $2,844/year and $5,364/year is $8.40 per homeowner annually—meaning reducing a single late-fee dispute or saving 10 treasurer hours per month easily justifies choosing the stronger operational fit."
+      ]
+    },
+    {
+      "heading": "Dedicated HOA Platforms vs Mixed Residential PMS Benchmarks",
+      "paragraphs": [
+        "Professional community association management (CAM) firms often manage both rental apartments and HOAs on a single platform. In those scenarios, specialized HOA tools must compete directly against full-featured residential property management systems tracked in our verified 2026 rate-card catalog.",
+        "The table below places six verified residential PMS benchmarks alongside typical HOA buyer contexts. Rentec Direct Starter ($25/month = $300/year) and ManageCasa ($45, $80, $130, and $175/month tiers) appear frequently when small mixed operators prioritize lower entry cost, though pure boards should verify reserve-fund balance sheets, architectural-review queues, and violation-letter automation before picking a landlord-first tool.",
+        "Buildium ($65/month Essential, $202/month Growth, $420/month Premium), Yardi Breeze ($1/unit/month, $100/month minimum), Propertyware ($1/unit/month, $250/month minimum), and AppFolio Core ($1.49/unit/month; Plus $3.20; Max $5.00, portfolio minimums apply) serve larger portfolios and third-party management companies where owner statements, maintenance ticketing, and unified accounting justify per-door scaling."
+      ],
+      "table": {
+        "headers": [
+          "Residential PMS Benchmark",
+          "Verified 2026 Rate Card",
+          "Annual Floor / Formula",
+          "Cost at 100 Units (Annual)",
+          "Cost at 300 Units (Annual)",
+          "Best Fit vs Dedicated HOA SaaS"
+        ],
+        "rows": [
+          [
+            "Rentec Direct (Starter)",
+            "$25/mo flat starter",
+            "$300/yr entry",
+            "Confirm unit tier",
+            "Confirm unit tier",
+            "Tiny mixed rental/association operators"
+          ],
+          [
+            "ManageCasa (Starter Tiers)",
+            "$45, $80, $130, $175/mo",
+            "$540–$2,100/yr range",
+            "Verify tier cap",
+            "Verify tier cap",
+            "Small landlords adding condo/HOA doors"
+          ],
+          [
+            "Buildium (Essential / Growth / Premium)",
+            "$65 / $202 / $420/mo",
+            "$780 / $2,424 / $5,040/yr",
+            "Verify tier cap",
+            "Verify tier cap",
+            "Multi-association CAM firms needing deep accounting"
+          ],
+          [
+            "Yardi Breeze (Breeze)",
+            "$1.00/unit/mo ($100 min)",
+            "$1,200/yr floor",
+            "$1,200/yr",
+            "$3,600/yr‡",
+            "Mixed residential/HOA managers above 100 doors"
+          ],
+          [
+            "Propertyware (Basic)",
+            "$1.00/unit/mo ($250 min)",
+            "$3,000/yr floor",
+            "$3,000/yr (min floor)",
+            "$3,600/yr‡",
+            "Single-family portfolios adding HOA boards"
+          ],
+          [
+            "AppFolio (Core / Plus / Max)",
+            "$1.49 / $3.20 / $5.00 per unit",
+            "Portfolio mins apply",
+            "$1,788/yr Core‡",
+            "$5,364/yr Core‡",
+            "Scaled CAM companies consolidating operations"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Evaluating the Three Verified Open-Source HOA Repositories",
+      "paragraphs": [
+        "Some technically capable boards, regional property software vendors, and international strata operators investigate open-source HOA software to eliminate recurring per-door fees or localize banking and statutory workflows. Our verified 2026 repository audit captures exactly three dedicated HOA/community projects.",
+        "open-condo (GitHub repository condo, MIT license, 440 stars) focuses on SaaS-style resident ticketing, contact management, properties, and payments. Its MIT license imposes minimal redistribution friction, making it attractive for management firms building branded resident portals on top of open software.",
+        "MicroCommunity (Apache-2.0 license, 976 stars) carries the highest GitHub star count among dedicated HOA repos and positions itself as an open-source SaaS property management platform with an explicit patent grant under Apache-2.0. Teams evaluating it should confirm language localization, documentation coverage in English, and regional payment-gateway availability before committing.",
+        "hausverwaltung (AGPL-3.0 license, 32 stars) targets rental and German WEG (condominium/HOA) administration with multi-tenant, role-based, bilingual (DE/EN) capabilities. Because AGPL-3.0 requires releasing modified source code to networked users interacting with the service, any vendor commercializing a customized hosted version must obtain legal review prior to launch. For volunteer boards self-hosting internally without modifying code or offering SaaS, operational continuity—the risk of a retiring volunteer leaving an unpatched server—remains the bigger practical hazard."
+      ],
+      "table": {
+        "headers": [
+          "Repository",
+          "License (SPDX)",
+          "GitHub Stars",
+          "Verified Scope",
+          "Licensing Consideration",
+          "Key Operational Risk for HOA Boards"
+        ],
+        "rows": [
+          [
+            "open-condo-software/condo",
+            "MIT",
+            "440",
+            "Open-source PM SaaS: tickets, resident contacts, properties, payments",
+            "Permissive; retain copyright & license notice",
+            "Requires developer setup, external payment rails, and ongoing upgrades"
+          ],
+          [
+            "java110/MicroCommunity",
+            "Apache-2.0",
+            "976",
+            "Open-source property management SaaS platform",
+            "Permissive with patent grant; state changes",
+            "Larger operational footprint; verify locale & payment-rail fit"
+          ],
+          [
+            "fgilde/hausverwaltung",
+            "AGPL-3.0",
+            "32",
+            "Rental & HOA (WEG) admin; multi-tenant, role-based, bilingual (DE/EN)",
+            "Network copyleft triggers source release on modified SaaS",
+            "Smaller contributor pool (32 stars); US statutory HOA accounting differs from WEG"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Practical Board Procurement and Renewal Checklist",
+      "paragraphs": [
+        "Choosing HOA software is easier when the board separates must-have accounting safeguards from nice-to-have portal cosmetics. Before inviting vendors to a demo or approving an annual renewal, run through a structured written evaluation covering all four stakeholder groups: treasurer, secretary/compliance volunteers, homeowners, and external CPA/auditor.",
+        "Always run a side-by-side trial using anonymized sample data: one operating checking account, one reserve savings account, three homeowner assessment scenarios (paid early, partial payment, overdue with late fee), one architectural-review submission, and one violation notice. Any vendor whose export spreadsheet forces manual re-keying at tax time costs far more than the sticker difference between $399/year and $948/year."
+      ],
+      "bullets": [
+        "Confirm fund-accounting separation: verify whether operating funds and capital reserve funds appear distinctly on balance sheets and budget-vs-actual reports.",
+        "Verify role-based approval trails: require dual-board approval workflows for vendor invoices or bank transfers above the association's spending threshold.",
+        "Test resident adoption on mobile: homeowners pay faster when portals work smoothly on phones without forcing app-store hurdles or confusing login resets.",
+        "Audit total annual invoice in writing: combine base license + onboarding + bank/ACH fee responsibility + mailing credits + annual price-increase caps.",
+        "Document the exit plan before signing: confirm you can export complete owner ledgers, paid receipts, attachments, and historical minutes in standard formats within 30 days of cancellation.",
+        "Match open-source choices to real staffing: only select self-hosted HOA software if at least two named stewards (or a contracted vendor with SLA) can apply security patches and test database restores quarterly."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which commercial HOA platform has the lowest verified annual cost in 2026?",
+      "a": "RunHOA publishes the lowest verified annual license fee at a fixed $399/year (approximately $33.25/month). For associations under 25 units comparing monthly-equivalent flat tiers, PayHOA and EasyHOA follow at $49/month billed annually ($588/year), while Condo Control starts at $67.50/month ($810/year) for under 50 units. Always confirm unit caps, fair-use limits, ACH processing charges, and mailing fees in writing before selecting solely on base price."
+    },
+    {
+      "q": "Why does Neigbrs by Vinteum look expensive at 25 units but competitive at 100 units?",
+      "a": "Neigbrs by Vinteum enforces a $79/month minimum ($948/year) on its verified $0.79/unit/month annual rate. At 25 units, dividing $79 by 25 yields $3.16/unit/month because you pay for unused headroom. At exactly 100 units, 100 × $0.79 equals $79/month, bringing effective unit cost down 75% to $0.79/unit/month ($9.48/unit/year) before scaling linearly for larger associations."
+    },
+    {
+      "q": "How much can an HOA save by choosing annual billing over monthly billing?",
+      "a": "Among platforms where both rates are verified, PayHOA charges $54/month monthly versus $49/month annually—saving $60/year (10.2% surcharge avoided). Neigbrs by Vinteum lists $0.99/unit/month monthly versus $0.79/unit/month annually—avoiding a 25.3% monthly premium, which equals $240/year at 100 units, $720/year at 300 units, and $1,200/year at 500 units. Confirm renewal notice periods and data-export rights before locking any 12-month term."
+    },
+    {
+      "q": "Are PayHOA, EasyHOA, and Condo Control prices confirmed for 150, 300, or 500 units?",
+      "a": "No. Our verified 2026 rate cards confirm PayHOA's 1–25 unit plan ($49/month annual, $54/month monthly), EasyHOA's four published tiers ($49 for 1–25 units, plus $69, $89, and $99/month without published door cutoffs in our snapshot), and Condo Control's under-50-unit entry rate ($67.50/month). Larger communities should treat those numbers strictly as entry floors and request written vendor quotes for exact unit counts."
+    },
+    {
+      "q": "Should a volunteer 25-unit HOA self-host open-source software like open-condo or hausverwaltung to save $400–$600/year?",
+      "a": "Rarely on cost alone. Even though open-condo (MIT), MicroCommunity (Apache-2.0), and hausverwaltung (AGPL-3.0) carry $0 license fees, running a reliable production instance requires cloud hosting, encrypted automated backups, TLS, email delivery, payment-rail setup, and security patching—easily $1,000+ per year in illustrative hosting and minimal admin overhead. Plus, when a volunteer treasurer rotates off the board, an unmaintained server creates serious security and audit risk."
+    },
+    {
+      "q": "When does switching from dedicated HOA software to a residential PMS like Buildium, Yardi Breeze, or AppFolio make sense?",
+      "a": "Dedicated HOA tools fit pure volunteer boards best. Mixed portfolio operators and third-party community association management firms managing both rentals and HOAs often benefit from unified platforms like Buildium ($65/$202/$420/month), Yardi Breeze ($1/unit/month, $100 minimum), Propertyware ($1/unit/month, $250 minimum), or AppFolio Core ($1.49/unit/month, minimums apply). Just verify reserve-fund accounting, board voting logs, and architectural-review workflows before migrating."
+    },
+    {
+      "q": "What is the biggest hidden cost in HOA software beyond the subscription price?",
+      "a": "Payment-processing fees (ACH and credit/debit card dues collection) and physical compliance mailings routinely exceed base software fees once a community crosses 100 units. Onboarding data-import fees, bank-lockbox charges, certified violation-letter fulfillment, and paid migration services are the next most common surprises. Verify in writing who bears each transaction fee and whether passing fees to owners complies with local law and association rules."
+    },
+    {
+      "q": "Does using AGPL-3.0 software like hausverwaltung require an HOA to publish its homeowner data?",
+      "a": "No—AGPL-3.0 is a software source-code license, not a data-disclosure requirement. It never forces a community to publish resident rosters, financial ledgers, or private ballots. Its network-copyleft obligation concerns distributing modified versions of the software source code itself to users interacting with a modified network service. Always consult qualified legal counsel before customizing or commercially hosting AGPL-3.0 software."
+    }
+  ],
+  "sources": [
+    { "label": "PayHOA Pricing (Verified 2026 Snapshot)", "url": "https://www.payhoa.com/pricing/" },
+    { "label": "EasyHOA Pricing (Verified 2026 Snapshot)", "url": "https://www.easyhoa.com/pricing/" },
+    { "label": "Condo Control Pricing (Verified 2026 Snapshot)", "url": "https://www.condocontrol.com/pricing/" },
+    { "label": "Neigbrs by Vinteum Pricing (Verified 2026 Snapshot)", "url": "https://www.vinteum.io/pricing/" },
+    { "label": "RunHOA Pricing (Verified 2026 Snapshot)", "url": "https://www.runhoa.com/pricing/" },
+    { "label": "HOA Life Pricing (Verified 2026 Snapshot)", "url": "https://www.hoalife.com/pricing" },
+    { "label": "open-condo-software/condo (GitHub, MIT)", "url": "https://github.com/open-condo-software/condo" },
+    { "label": "java110/MicroCommunity (GitHub, Apache-2.0)", "url": "https://github.com/java110/MicroCommunity" },
+    { "label": "fgilde/hausverwaltung (GitHub, AGPL-3.0)", "url": "https://github.com/fgilde/hausverwaltung" },
+    { "label": "Buildium Pricing (Benchmark PMS)", "url": "https://www.buildium.com/pricing/" },
+    { "label": "ManageCasa Pricing (Benchmark PMS)", "url": "https://www.managecasa.com/pricing" },
+    { "label": "Rentec Direct Pricing (Benchmark PMS)", "url": "https://www.rentecdirect.com/pricing" },
+    { "label": "Yardi Breeze Pricing (Benchmark PMS)", "url": "https://www.yardibreeze.com/pricing/" },
+    { "label": "Propertyware Pricing (Benchmark PMS)", "url": "https://www.propertyware.com/pricing/" },
+    { "label": "AppFolio Pricing (Benchmark PMS)", "url": "https://www.appfolio.com/pricing" }
+  ]
+}

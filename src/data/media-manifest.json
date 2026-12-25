@@ -1,0 +1,1370 @@
+{
+  "innago": {
+    "logo": "/media/items/logos/innago.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/innago.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "doorloop": {
+    "logo": "/media/items/logos/doorloop.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/doorloop.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "buildium": {
+    "logo": "/media/items/logos/buildium.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/buildium.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "avail": {
+    "logo": "/media/items/logos/avail.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/avail.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "rentec-direct": {
+    "logo": "/media/items/logos/rentec-direct.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/rentec-direct.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "turbotenant": {
+    "logo": "/media/items/logos/turbotenant.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/turbotenant.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "appfolio": {
+    "logo": "/media/items/logos/appfolio.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/appfolio.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "tenantcloud": {
+    "logo": "/media/items/logos/tenantcloud.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/tenantcloud.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "realpage": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "rentredi": {
+    "logo": "/media/items/logos/rentredi.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/rentredi.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "entrata": {
+    "logo": "/media/items/logos/entrata.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/entrata.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "managecasa": {
+    "logo": "/media/items/logos/managecasa.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/managecasa.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "propertyware": {
+    "logo": "/media/items/logos/propertyware.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/propertyware.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "hemlane": {
+    "logo": "/media/items/logos/hemlane.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/hemlane.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "stessa": {
+    "logo": "/media/items/logos/stessa.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/stessa.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "resman": {
+    "logo": "/media/items/logos/resman.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/resman.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "yardi-breeze": {
+    "logo": "/media/items/logos/yardi-breeze.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/yardi-breeze.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "rent-manager": {
+    "logo": "/media/items/logos/rent-manager.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/rent-manager.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "baselane": {
+    "logo": "/media/items/logos/baselane.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/baselane.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "landlordy": {
+    "logo": "/media/items/logos/landlordy.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/landlordy.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "landlord-studio": {
+    "logo": "/media/items/logos/landlord-studio.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/landlord-studio.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "azibo": {
+    "logo": "/media/items/logos/azibo.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/azibo.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "arthur-online": {
+    "logo": "/media/items/logos/arthur-online.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/arthur-online.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "goodlord": {
+    "logo": "/media/items/logos/goodlord.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/goodlord.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "re-leased": {
+    "logo": null,
+    "logoSource": "none",
+    "preview": "/media/items/previews/re-leased.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "hammock": {
+    "logo": "/media/items/logos/hammock.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/hammock.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "rentvine": {
+    "logo": "/media/items/logos/rentvine.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/rentvine.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "rentila": {
+    "logo": "/media/items/logos/rentila.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/rentila.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "mri-software": {
+    "logo": "/media/items/logos/mri-software.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/mri-software.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "propertyme": {
+    "logo": "/media/items/logos/propertyme.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/propertyme.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "landlord-vision": {
+    "logo": "/media/items/logos/landlord-vision.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/landlord-vision.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "console-cloud": {
+    "logo": "/media/items/logos/console-cloud.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/console-cloud.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "unitconnect": {
+    "logo": "/media/items/logos/unitconnect.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/unitconnect.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "property-tree": {
+    "logo": "/media/items/logos/property-tree.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/property-tree.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "rentpost": {
+    "logo": "/media/items/logos/rentpost.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/rentpost.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "lendlord": {
+    "logo": "/media/items/logos/lendlord.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/lendlord.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "rentastic": {
+    "logo": "/media/items/logos/rentastic.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/rentastic.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "singlekey": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "magicdoor": {
+    "logo": "/media/items/logos/magicdoor.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/magicdoor.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "smartmove": {
+    "logo": "/media/items/logos/smartmove.png",
+    "logoSource": "site-icon",
+    "preview": null,
+    "previewSource": "none"
+  },
+  "showmojo": {
+    "logo": "/media/items/logos/showmojo.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/showmojo.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "tenant-turner": {
+    "logo": "/media/items/logos/tenant-turner.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/tenant-turner.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "rentprep": {
+    "logo": "/media/items/logos/rentprep.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/rentprep.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "rently": {
+    "logo": "/media/items/logos/rently.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/rently.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "myrental": {
+    "logo": "/media/items/logos/myrental.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/myrental.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "findigs": {
+    "logo": "/media/items/logos/findigs.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/findigs.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "applyconnect": {
+    "logo": "/media/items/logos/applyconnect.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/applyconnect.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "snappt": {
+    "logo": "/media/items/logos/snappt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/snappt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "certn": {
+    "logo": "/media/items/logos/certn.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/certn.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "rentspree": {
+    "logo": "/media/items/logos/rentspree.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/rentspree.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "two-dots": {
+    "logo": "/media/items/logos/two-dots.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/two-dots.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "funnel-leasing": {
+    "logo": "/media/items/logos/funnel-leasing.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/funnel-leasing.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "knock-crm": {
+    "logo": "/media/items/logos/knock-crm.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/knock-crm.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "jetty": {
+    "logo": "/media/items/logos/jetty.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/jetty.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "zumper-pro": {
+    "logo": "/media/items/logos/zumper-pro.png",
+    "logoSource": "google-favicon",
+    "preview": null,
+    "previewSource": "none"
+  },
+  "theguarantors": {
+    "logo": "/media/items/logos/theguarantors.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/theguarantors.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "rhino": {
+    "logo": "/media/items/logos/rhino.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/rhino.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "eliseai": {
+    "logo": "/media/items/logos/eliseai.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/eliseai.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "obligo": {
+    "logo": "/media/items/logos/obligo.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/obligo.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "leaserunner": {
+    "logo": "/media/items/logos/leaserunner.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/leaserunner.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "lodgify": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "leaselock": {
+    "logo": "/media/items/logos/leaselock.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/leaselock.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "matterport": {
+    "logo": "/media/items/logos/matterport.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/matterport.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "leadsimple": {
+    "logo": "/media/items/logos/leadsimple.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/leadsimple.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "showdigs": {
+    "logo": "/media/items/logos/showdigs.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/showdigs.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "hostaway": {
+    "logo": "/media/items/logos/hostaway.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/hostaway.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "leasehawk": {
+    "logo": "/media/items/logos/leasehawk.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/leasehawk.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "guesty": {
+    "logo": "/media/items/logos/guesty.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/guesty.jpg",
+    "previewSource": "og-image"
+  },
+  "ownerrez": {
+    "logo": "/media/items/logos/ownerrez.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/ownerrez.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "hospitable": {
+    "logo": "/media/items/logos/hospitable.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/hospitable.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "airdna": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "hostfully": {
+    "logo": "/media/items/logos/hostfully.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/hostfully.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pricelabs": {
+    "logo": "/media/items/logos/pricelabs.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/pricelabs.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "igms": {
+    "logo": "/media/items/logos/igms.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/igms.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "smoobu": {
+    "logo": "/media/items/logos/smoobu.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/smoobu.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "uplisting": {
+    "logo": "/media/items/logos/uplisting.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/uplisting.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "beyond-pricing": {
+    "logo": "/media/items/logos/beyond-pricing.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/beyond-pricing.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "avantio": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "breezeway": {
+    "logo": "/media/items/logos/breezeway.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/breezeway.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "wheelhouse": {
+    "logo": "/media/items/logos/wheelhouse.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/wheelhouse.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "escapia": {
+    "logo": "/media/items/logos/escapia.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/escapia.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "lodgix": {
+    "logo": "/media/items/logos/lodgix.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/lodgix.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "streamline-vrs": {
+    "logo": "/media/items/logos/streamline-vrs.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/streamline-vrs.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "tokeet": {
+    "logo": "/media/items/logos/tokeet.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/tokeet.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "beds24": {
+    "logo": "/media/items/logos/beds24.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/beds24.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "minut": {
+    "logo": "/media/items/logos/minut.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/minut.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "cloudbeds": {
+    "logo": "/media/items/logos/cloudbeds.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/cloudbeds.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "mews": {
+    "logo": "/media/items/logos/mews.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/mews.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "enso-connect": {
+    "logo": "/media/items/logos/enso-connect.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/enso-connect.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "stayfi": {
+    "logo": "/media/items/logos/stayfi.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/stayfi.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "operto": {
+    "logo": "/media/items/logos/operto.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/operto.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "mashvisor": {
+    "logo": "/media/items/logos/mashvisor.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/mashvisor.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "touch-stay": {
+    "logo": "/media/items/logos/touch-stay.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/touch-stay.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "clearing": {
+    "logo": "/media/items/logos/clearing.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/clearing.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "payhoa": {
+    "logo": "/media/items/logos/payhoa.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/payhoa.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "enumerate": {
+    "logo": "/media/items/logos/enumerate.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/enumerate.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "townsq": {
+    "logo": "/media/items/logos/townsq.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/townsq.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "cinc-systems": {
+    "logo": "/media/items/logos/cinc-systems.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/cinc-systems.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "vantaca": {
+    "logo": "/media/items/logos/vantaca.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/vantaca.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "condo-control": {
+    "logo": "/media/items/logos/condo-control.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/condo-control.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "hoa-express": {
+    "logo": "/media/items/logos/hoa-express.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/hoa-express.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "buildinglink": {
+    "logo": "/media/items/logos/buildinglink.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/buildinglink.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "frontsteps": {
+    "logo": "/media/items/logos/frontsteps.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/frontsteps.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "hoa-sites": {
+    "logo": "/media/items/logos/hoa-sites.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/hoa-sites.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "easy-hoa": {
+    "logo": "/media/items/logos/easy-hoa.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/easy-hoa.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "hoa-life": {
+    "logo": "/media/items/logos/hoa-life.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/hoa-life.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "onr-app": {
+    "logo": "/media/items/logos/onr-app.png",
+    "logoSource": "site-icon",
+    "preview": null,
+    "previewSource": "none"
+  },
+  "runhoa": {
+    "logo": "/media/items/logos/runhoa.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/runhoa.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "nabr-network": {
+    "logo": "/media/items/logos/nabr-network.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/nabr-network.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "associationvoice": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "neigbrs-vinteum": {
+    "logo": "/media/items/logos/neigbrs-vinteum.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/neigbrs-vinteum.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "homewisedocs": {
+    "logo": "/media/items/logos/homewisedocs.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/homewisedocs.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "smartwebs": {
+    "logo": "/media/items/logos/smartwebs.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/smartwebs.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "senearthco": {
+    "logo": "/media/items/logos/senearthco.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/senearthco.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "condosites": {
+    "logo": "/media/items/logos/condosites.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/condosites.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "stratapress": {
+    "logo": "/media/items/logos/stratapress.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/stratapress.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "memberclicks": {
+    "logo": "/media/items/logos/memberclicks.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/memberclicks.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "costar-real-estate-manager": {
+    "logo": "/media/items/logos/costar-real-estate-manager.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/costar-real-estate-manager.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "argus-enterprise": {
+    "logo": "/media/items/logos/argus-enterprise.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/argus-enterprise.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "leasecake": {
+    "logo": "/media/items/logos/leasecake.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/leasecake.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "leasequery": {
+    "logo": "/media/items/logos/leasequery.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/leasequery.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "agorareal": {
+    "logo": "/media/items/logos/agorareal.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/agorareal.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "juniper-square": {
+    "logo": "/media/items/logos/juniper-square.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/juniper-square.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "occupier": {
+    "logo": "/media/items/logos/occupier.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/occupier.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "visual-lease": {
+    "logo": "/media/items/logos/visual-lease.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/visual-lease.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "proda": {
+    "logo": "/media/items/logos/proda.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/proda.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "investnext": {
+    "logo": "/media/items/logos/investnext.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/investnext.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "syndicationpro": {
+    "logo": "/media/items/logos/syndicationpro.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/syndicationpro.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "ascendixre": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "covercy": {
+    "logo": "/media/items/logos/covercy.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/covercy.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "hqo": {
+    "logo": "/media/items/logos/hqo.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/hqo.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "angus-systems": {
+    "logo": "/media/items/logos/angus-systems.png",
+    "logoSource": "google-favicon",
+    "preview": null,
+    "previewSource": "none"
+  },
+  "arch-co": {
+    "logo": "/media/items/logos/arch-co.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/arch-co.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "dealpath": {
+    "logo": "/media/items/logos/dealpath.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/dealpath.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "cove": {
+    "logo": "/media/items/logos/cove.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/cove.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "buildout": {
+    "logo": "/media/items/logos/buildout.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/buildout.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "propertymetrics": {
+    "logo": "/media/items/logos/propertymetrics.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/propertymetrics.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "realdata": {
+    "logo": "/media/items/logos/realdata.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/realdata.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "storable": {
+    "logo": "/media/items/logos/storable.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/storable.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "self-storage-manager": {
+    "logo": "/media/items/logos/self-storage-manager.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/self-storage-manager.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "propertyboss": {
+    "logo": "/media/items/logos/propertyboss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/propertyboss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "truerent": {
+    "logo": "/media/items/logos/truerent.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/truerent.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "total-management": {
+    "logo": "/media/items/logos/total-management.png",
+    "logoSource": "site-icon",
+    "preview": null,
+    "previewSource": "none"
+  },
+  "landlordmax": {
+    "logo": "/media/items/logos/landlordmax.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/landlordmax.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "evernest": {
+    "logo": "/media/items/logos/evernest.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/evernest.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "mynd": {
+    "logo": "/media/items/logos/mynd.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/mynd.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "rentware": {
+    "logo": "/media/items/logos/rentware.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/rentware.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "rentsimple": {
+    "logo": "/media/items/logos/rentsimple.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/rentsimple.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "rentmaster": {
+    "logo": "/media/items/logos/rentmaster.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/rentmaster.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "belong-home": {
+    "logo": "/media/items/logos/belong-home.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/belong-home.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "alto-software": {
+    "logo": null,
+    "logoSource": "none",
+    "preview": "/media/items/previews/alto-software.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "chintaro": {
+    "logo": "/media/items/logos/chintaro.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/chintaro.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "apex27": {
+    "logo": "/media/items/logos/apex27.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/apex27.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "reapit": {
+    "logo": "/media/items/logos/reapit.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/reapit.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "kamma": {
+    "logo": "/media/items/logos/kamma.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/kamma.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "rentgrata": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "fixflo": {
+    "logo": "/media/items/logos/fixflo.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/fixflo.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "street-co": {
+    "logo": "/media/items/logos/street-co.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/street-co.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "latchel": {
+    "logo": "/media/items/logos/latchel.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/latchel.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "zinspector": {
+    "logo": "/media/items/logos/zinspector.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/zinspector.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "happyco": {
+    "logo": "/media/items/logos/happyco.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/happyco.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "paynearme": {
+    "logo": "/media/items/logos/paynearme.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/paynearme.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "flex-rent": {
+    "logo": "/media/items/logos/flex-rent.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/flex-rent.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "smarttenant": {
+    "logo": null,
+    "logoSource": "none",
+    "preview": null,
+    "previewSource": "none"
+  },
+  "bilt-rewards": {
+    "logo": "/media/items/logos/bilt-rewards.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/bilt-rewards.jpg",
+    "previewSource": "og-image"
+  },
+  "property-meld": {
+    "logo": "/media/items/logos/property-meld.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/property-meld.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "renttrack": {
+    "logo": "/media/items/logos/renttrack.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/renttrack.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "rentlinx": {
+    "logo": "/media/items/logos/rentlinx.png",
+    "logoSource": "google-favicon",
+    "preview": null,
+    "previewSource": "none"
+  },
+  "experian-rentbureau": {
+    "logo": "/media/items/logos/experian-rentbureau.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/experian-rentbureau.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "backgroundchecks": {
+    "logo": "/media/items/logos/backgroundchecks.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/backgroundchecks.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "e-renter": {
+    "logo": "/media/items/logos/e-renter.png",
+    "logoSource": "google-favicon",
+    "preview": null,
+    "previewSource": "none"
+  },
+  "rentgrow": {
+    "logo": null,
+    "logoSource": "none",
+    "preview": "/media/items/previews/rentgrow.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "safely": {
+    "logo": "/media/items/logos/safely.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/safely.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "kigo": {
+    "logo": "/media/items/logos/kigo.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/kigo.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "rentals-united": {
+    "logo": "/media/items/logos/rentals-united.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/rentals-united.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "autohost": {
+    "logo": "/media/items/logos/autohost.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/autohost.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "truvi": {
+    "logo": "/media/items/logos/truvi.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/truvi.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "realync": {
+    "logo": "/media/items/logos/realync.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/realync.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "smily": {
+    "logo": "/media/items/logos/smily.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/smily.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "chargeautomation": {
+    "logo": "/media/items/logos/chargeautomation.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/chargeautomation.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "noiseaware": {
+    "logo": null,
+    "logoSource": "none",
+    "preview": "/media/items/previews/noiseaware.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "alltherooms": {
+    "logo": "/media/items/logos/alltherooms.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/alltherooms.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "host-gpo": {
+    "logo": "/media/items/logos/host-gpo.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/host-gpo.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "key-data": {
+    "logo": "/media/items/logos/key-data.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/key-data.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "hoa-assist": {
+    "logo": null,
+    "logoSource": "none",
+    "preview": "/media/items/previews/hoa-assist.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "condo-manager": {
+    "logo": "/media/items/logos/condo-manager.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/condo-manager.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "dpgo": {
+    "logo": "/media/items/logos/dpgo.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/dpgo.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "neighborly-software": {
+    "logo": "/media/items/logos/neighborly-software.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/neighborly-software.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "smart-property": {
+    "logo": "/media/items/logos/smart-property.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/smart-property.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "clickpay": {
+    "logo": "/media/items/logos/clickpay.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/clickpay.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "community-financials": {
+    "logo": "/media/items/logos/community-financials.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/community-financials.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "zego-paylease": {
+    "logo": "/media/items/logos/zego-paylease.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/zego-paylease.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "oneapp": {
+    "logo": "/media/items/logos/oneapp.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/oneapp.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "dealcloud": {
+    "logo": "/media/items/logos/dealcloud.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/dealcloud.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "sharplaunch": {
+    "logo": "/media/items/logos/sharplaunch.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/sharplaunch.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "rethink-cre": {
+    "logo": "/media/items/logos/rethink-cre.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/rethink-cre.jpg",
+    "previewSource": "og-image"
+  },
+  "theanalyst-pro": {
+    "logo": "/media/items/logos/theanalyst-pro.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/theanalyst-pro.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "rockport": {
+    "logo": "/media/items/logos/rockport.png",
+    "logoSource": "site-icon",
+    "preview": null,
+    "previewSource": "none"
+  },
+  "valcre": {
+    "logo": "/media/items/logos/valcre.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/valcre.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "clientlook": {
+    "logo": "/media/items/logos/clientlook.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/clientlook.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "realnex": {
+    "logo": "/media/items/logos/realnex.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/realnex.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "microcommunity": {
+    "logo": "/media/items/logos/microcommunity.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/microcommunity.jpg",
+    "previewSource": "github-og"
+  },
+  "northspyre": {
+    "logo": "/media/items/logos/northspyre.png",
+    "logoSource": "google-favicon",
+    "preview": "/media/items/previews/northspyre.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "easy-storage-solutions": {
+    "logo": "/media/items/logos/easy-storage-solutions.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/easy-storage-solutions.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "open-condo": {
+    "logo": "/media/items/logos/open-condo.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/open-condo.jpg",
+    "previewSource": "github-og"
+  },
+  "qloapps": {
+    "logo": "/media/items/logos/qloapps.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/qloapps.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "pereview": {
+    "logo": "/media/items/logos/pereview.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/pereview.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "residencecms": {
+    "logo": "/media/items/logos/residencecms.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/residencecms.jpg",
+    "previewSource": "github-og"
+  },
+  "cubby": {
+    "logo": "/media/items/logos/cubby.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/cubby.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "online-rental-pm": {
+    "logo": "/media/items/logos/online-rental-pm.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/online-rental-pm.jpg",
+    "previewSource": "github-og"
+  },
+  "movinin": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "navari-utility-billing": {
+    "logo": "/media/items/logos/navari-utility-billing.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/navari-utility-billing.jpg",
+    "previewSource": "github-og"
+  },
+  "erpnext-property": {
+    "logo": null,
+    "logoSource": "blocked",
+    "preview": null,
+    "previewSource": "blocked"
+  },
+  "storedge": {
+    "logo": "/media/items/logos/storedge.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/storedge.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "real-estate-mgmt": {
+    "logo": "/media/items/logos/real-estate-mgmt.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/real-estate-mgmt.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "quikstor": {
+    "logo": "/media/items/logos/quikstor.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/quikstor.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "qloapps-hotel-booking": {
+    "logo": "/media/items/logos/qloapps-hotel-booking.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/qloapps-hotel-booking.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "actual-budget": {
+    "logo": "/media/items/logos/actual-budget.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/actual-budget.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "firefly-iii": {
+    "logo": "/media/items/logos/firefly-iii.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/firefly-iii.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "docuseal": {
+    "logo": "/media/items/logos/docuseal.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/docuseal.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "microrealestate": {
+    "logo": "/media/items/logos/microrealestate.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/microrealestate.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "kamra-pms": {
+    "logo": "/media/items/logos/kamra-pms.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/kamra-pms.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "atlas-cmms": {
+    "logo": "/media/items/logos/atlas-cmms.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/atlas-cmms.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "documenso": {
+    "logo": "/media/items/logos/documenso.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/documenso.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "hausverwaltung": {
+    "logo": "/media/items/logos/hausverwaltung.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/hausverwaltung.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "snipe-it": {
+    "logo": "/media/items/logos/snipe-it.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/snipe-it.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "odoo-oss": {
+    "logo": "/media/items/logos/odoo-oss.png",
+    "logoSource": "site-icon",
+    "preview": "/media/items/previews/odoo-oss.jpg",
+    "previewSource": "live-screenshot"
+  },
+  "cal-com": {
+    "logo": "/media/items/logos/cal-com.png",
+    "logoSource": "github-avatar",
+    "preview": "/media/items/previews/cal-com.jpg",
+    "previewSource": "live-screenshot"
+  }
+}
