@@ -26,7 +26,10 @@
     },
     "prod": {
       "name": "rent-stilt-dir",
-      "routes": [{ "pattern": "rentstilt.windseed.app/*", "zone_name": "windseed.app" }],
+      "routes": [
+        { "pattern": "rentstilt.windseed.app/*", "zone_name": "windseed.app" },
+        { "pattern": "rentstilt-dev.windseed.app/*", "zone_name": "windseed.app" }
+      ],
       "triggers": { "crons": ["41 8 * * *"] },
       "vars": {
         "SITE_STAGE": "prod",
